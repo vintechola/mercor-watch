@@ -10143,9 +10143,13 @@
     [
      "2026-11-28T21:03:58Z",
      657
+    ],
+    [
+     "2026-11-28T21:47:34Z",
+     656
     ]
    ],
-   "slots": 657,
+   "slots": 656,
    "title": "Materials Science, Chemistry & Physics Simulation (Must own MacBook)"
   },
   "list_AAABofcbjoSEjWGfDGRHbLrd": {
@@ -10179,7 +10183,13 @@
    "rate_max": 140.0,
    "rate_min": 40.0,
    "reopen_count": 0,
-   "slots": 781,
+   "slot_hist": [
+    [
+     "2026-11-28T21:47:34Z",
+     780
+    ]
+   ],
+   "slots": 780,
    "title": "Cybersecurity & Reverse Engineering (Must own MacBook)"
   },
   "list_AAABofcbkDgiIuoxe1ZAyZq4": {
@@ -10231,10 +10241,6 @@
    "rate_min": 50.0,
    "reopen_count": 0,
    "slot_hist": [
-    [
-     "2026-11-27T23:19:35Z",
-     229
-    ],
     [
      "2026-11-28T00:08:08Z",
      221
@@ -10310,9 +10316,13 @@
     [
      "2026-11-28T20:17:02Z",
      169
+    ],
+    [
+     "2026-11-28T21:47:34Z",
+     166
     ]
    ],
-   "slots": 169,
+   "slots": 166,
    "title": "Paid Opinion Survey Participant (2 Short Surveys)"
   },
   "list_AAABogy6TN30omdL54pBvZGn": {
