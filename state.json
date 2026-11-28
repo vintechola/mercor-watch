@@ -4465,10 +4465,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-11-18T20:12:44Z",
-     57
-    ],
-    [
      "2026-11-22T16:28:28Z",
      56
     ],
@@ -4543,9 +4539,13 @@
     [
      "2026-11-27T21:23:03Z",
      38
+    ],
+    [
+     "2026-11-28T18:27:12Z",
+     37
     ]
    ],
-   "slots": 38,
+   "slots": 37,
    "slots_before": 53,
    "title": "Economics Research Expert"
   },
@@ -10203,9 +10203,13 @@
     [
      "2026-11-28T17:47:40Z",
      175
+    ],
+    [
+     "2026-11-28T18:27:12Z",
+     174
     ]
    ],
-   "slots": 175,
+   "slots": 174,
    "title": "Paid Opinion Survey Participant (2 Short Surveys)"
   },
   "list_AAABogy6TN30omdL54pBvZGn": {
