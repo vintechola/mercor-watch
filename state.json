@@ -10246,10 +10246,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-11-28T02:25:24Z",
-     204
-    ],
-    [
      "2026-11-28T03:19:15Z",
      203
     ],
@@ -10324,9 +10320,13 @@
     [
      "2026-11-28T23:13:15Z",
      156
+    ],
+    [
+     "2026-11-28T23:56:20Z",
+     155
     ]
    ],
-   "slots": 156,
+   "slots": 155,
    "title": "Paid Opinion Survey Participant (2 Short Surveys)"
   },
   "list_AAABogy6TN30omdL54pBvZGn": {
