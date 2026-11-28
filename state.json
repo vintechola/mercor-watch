@@ -207,9 +207,13 @@
     [
      "2026-11-28T19:26:57Z",
      29
+    ],
+    [
+     "2026-11-28T21:03:58Z",
+     28
     ]
    ],
-   "slots": 29,
+   "slots": 28,
    "title": "Sales and Marketing Expert"
   },
   "list_AAABn6TCgs826CBSyVRP6L2k": {
@@ -10135,7 +10139,13 @@
    "rate_max": 140.0,
    "rate_min": 40.0,
    "reopen_count": 0,
-   "slots": 658,
+   "slot_hist": [
+    [
+     "2026-11-28T21:03:58Z",
+     657
+    ]
+   ],
+   "slots": 657,
    "title": "Materials Science, Chemistry & Physics Simulation (Must own MacBook)"
   },
   "list_AAABofcbjoSEjWGfDGRHbLrd": {
@@ -10421,7 +10431,13 @@
    "rate_max": 110.0,
    "rate_min": 85.0,
    "reopen_count": 0,
-   "slots": 54,
+   "slot_hist": [
+    [
+     "2026-11-28T21:03:58Z",
+     53
+    ]
+   ],
+   "slots": 53,
    "title": "Rubrics Expert - Generalist"
   },
   "list_AAABoh_5Qv09iivLH2lAzYaF": {
