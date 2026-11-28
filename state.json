@@ -10104,6 +10104,91 @@
    "slots_before": 125,
    "title": "Generalist for Queries Testing Vision"
   },
+  "list_AAABofcbjkdYncRWCDxIdJNr": {
+   "active": true,
+   "category": "Software Engineering",
+   "closed_at": null,
+   "commitment": "hourly",
+   "first_seen": "2026-11-28T20:17:02Z",
+   "id": "list_AAABofcbjkdYncRWCDxIdJNr",
+   "location": "Remote",
+   "misses": 0,
+   "posted": "2026-11-20T03:59:00",
+   "rate_freq": "hourly",
+   "rate_max": 140.0,
+   "rate_min": 40.0,
+   "reopen_count": 0,
+   "slots": 999,
+   "title": "Quantum Computing (Algorithms, Error Correction, Circuits & Control) (Must own MacBook)"
+  },
+  "list_AAABofcbjnbKOW0Z6fBLnYxd": {
+   "active": true,
+   "category": "Software Engineering",
+   "closed_at": null,
+   "commitment": "hourly",
+   "first_seen": "2026-11-28T20:17:02Z",
+   "id": "list_AAABofcbjnbKOW0Z6fBLnYxd",
+   "location": "Remote",
+   "misses": 0,
+   "posted": "2026-11-20T03:59:00",
+   "rate_freq": "hourly",
+   "rate_max": 140.0,
+   "rate_min": 40.0,
+   "reopen_count": 0,
+   "slots": 658,
+   "title": "Materials Science, Chemistry & Physics Simulation (Must own MacBook)"
+  },
+  "list_AAABofcbjoSEjWGfDGRHbLrd": {
+   "active": true,
+   "category": "Software Engineering",
+   "closed_at": null,
+   "commitment": "hourly",
+   "first_seen": "2026-11-28T20:17:02Z",
+   "id": "list_AAABofcbjoSEjWGfDGRHbLrd",
+   "location": "Remote",
+   "misses": 0,
+   "posted": "2026-11-20T03:59:00",
+   "rate_freq": "hourly",
+   "rate_max": 140.0,
+   "rate_min": 40.0,
+   "reopen_count": 0,
+   "slots": 993,
+   "title": "Chip Design (EDA, RTL, Analog & FPGA) (Must own MacBook)"
+  },
+  "list_AAABofcbjzd6DwS3GRRA0bcA": {
+   "active": true,
+   "category": "Software Engineering",
+   "closed_at": null,
+   "commitment": "hourly",
+   "first_seen": "2026-11-28T20:17:02Z",
+   "id": "list_AAABofcbjzd6DwS3GRRA0bcA",
+   "location": "Remote",
+   "misses": 0,
+   "posted": "2026-11-20T03:59:00",
+   "rate_freq": "hourly",
+   "rate_max": 140.0,
+   "rate_min": 40.0,
+   "reopen_count": 0,
+   "slots": 781,
+   "title": "Cybersecurity & Reverse Engineering (Must own MacBook)"
+  },
+  "list_AAABofcbkDgiIuoxe1ZAyZq4": {
+   "active": true,
+   "category": "Software Engineering",
+   "closed_at": null,
+   "commitment": "hourly",
+   "first_seen": "2026-11-28T20:17:02Z",
+   "id": "list_AAABofcbkDgiIuoxe1ZAyZq4",
+   "location": "Remote",
+   "misses": 0,
+   "posted": "2026-11-20T03:59:01",
+   "rate_freq": "hourly",
+   "rate_max": 140.0,
+   "rate_min": 40.0,
+   "reopen_count": 0,
+   "slots": 995,
+   "title": "Astrophysics, High-Energy Physics & Plasma / Fluids (Must own MacBook)"
+  },
   "list_AAABofvfl94SAaye36JOwo-t": {
    "active": true,
    "category": "Life, Physical, and Social Science",
@@ -10136,10 +10221,6 @@
    "rate_min": 50.0,
    "reopen_count": 0,
    "slot_hist": [
-    [
-     "2026-11-27T22:23:35Z",
-     239
-    ],
     [
      "2026-11-27T23:19:35Z",
      229
@@ -10215,9 +10296,13 @@
     [
      "2026-11-28T19:26:57Z",
      170
+    ],
+    [
+     "2026-11-28T20:17:02Z",
+     169
     ]
    ],
-   "slots": 170,
+   "slots": 169,
    "title": "Paid Opinion Survey Participant (2 Short Surveys)"
   },
   "list_AAABogy6TN30omdL54pBvZGn": {
