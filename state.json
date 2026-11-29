@@ -5315,10 +5315,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-11-27T23:19:35Z",
-     5401
-    ],
-    [
      "2026-11-28T02:25:24Z",
      5399
     ],
@@ -5393,9 +5389,13 @@
     [
      "2026-11-29T10:32:17Z",
      5387
+    ],
+    [
+     "2026-11-29T11:27:11Z",
+     5384
     ]
    ],
-   "slots": 5387,
+   "slots": 5384,
    "slots_before": 5390,
    "title": "Retail Trader"
   },
@@ -10187,9 +10187,13 @@
     [
      "2026-11-29T10:32:17Z",
      647
+    ],
+    [
+     "2026-11-29T11:27:11Z",
+     645
     ]
    ],
-   "slots": 647,
+   "slots": 645,
    "title": "Materials Science, Chemistry & Physics Simulation (Must own MacBook)"
   },
   "list_AAABofcbjoSEjWGfDGRHbLrd": {
@@ -10249,9 +10253,13 @@
     [
      "2026-11-29T10:32:17Z",
      775
+    ],
+    [
+     "2026-11-29T11:27:11Z",
+     774
     ]
    ],
-   "slots": 775,
+   "slots": 774,
    "title": "Cybersecurity & Reverse Engineering (Must own MacBook)"
   },
   "list_AAABofcbkDgiIuoxe1ZAyZq4": {
