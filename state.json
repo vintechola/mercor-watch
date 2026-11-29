@@ -5315,10 +5315,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-11-27T22:23:35Z",
-     5403
-    ],
-    [
      "2026-11-27T23:19:35Z",
      5401
     ],
@@ -5393,9 +5389,13 @@
     [
      "2026-11-29T09:37:42Z",
      5388
+    ],
+    [
+     "2026-11-29T10:32:17Z",
+     5387
     ]
    ],
-   "slots": 5388,
+   "slots": 5387,
    "slots_before": 5390,
    "title": "Retail Trader"
   },
@@ -10183,9 +10183,13 @@
     [
      "2026-11-29T09:37:42Z",
      648
+    ],
+    [
+     "2026-11-29T10:32:17Z",
+     647
     ]
    ],
-   "slots": 648,
+   "slots": 647,
    "title": "Materials Science, Chemistry & Physics Simulation (Must own MacBook)"
   },
   "list_AAABofcbjoSEjWGfDGRHbLrd": {
@@ -10241,9 +10245,13 @@
     [
      "2026-11-29T08:41:27Z",
      776
+    ],
+    [
+     "2026-11-29T10:32:17Z",
+     775
     ]
    ],
-   "slots": 776,
+   "slots": 775,
    "title": "Cybersecurity & Reverse Engineering (Must own MacBook)"
   },
   "list_AAABofcbkDgiIuoxe1ZAyZq4": {
@@ -10499,9 +10507,13 @@
     [
      "2026-11-28T21:03:58Z",
      53
+    ],
+    [
+     "2026-11-29T10:32:17Z",
+     52
     ]
    ],
-   "slots": 53,
+   "slots": 52,
    "title": "Rubrics Expert - Generalist"
   },
   "list_AAABoh_5Qv09iivLH2lAzYaF": {
