@@ -391,15 +391,15 @@
    "title": "Voice Actor: CX Agent Voice Cloning (Swiss German)"
   },
   "list_AAABn7sbKWVBevHeOepIpIpu": {
-   "active": true,
+   "active": false,
    "category": "Software Engineering",
-   "closed_at": null,
+   "closed_at": "2026-11-29T09:37:42Z",
    "commitment": "task-based",
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABn7sbKWVBevHeOepIpIpu",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-08-01T02:15:47",
    "rate_freq": "per-task",
    "rate_max": 150.0,
@@ -963,15 +963,15 @@
    "title": "Physicist Talent Network"
   },
   "list_AAABnOP9NgGZSJmIf4dF5rx2": {
-   "active": true,
+   "active": false,
    "category": "Software Engineering",
-   "closed_at": null,
+   "closed_at": "2026-11-29T09:37:42Z",
    "commitment": "full-time",
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABnOP9NgGZSJmIf4dF5rx2",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-03-12T21:39:08",
    "rate_freq": "yearly",
    "rate_max": 45000.0,
@@ -1568,15 +1568,15 @@
    "title": "Litigation Expert"
   },
   "list_AAABnfiedfZUWZxgc0lLT79a": {
-   "active": true,
+   "active": false,
    "category": "Software Engineering",
-   "closed_at": null,
+   "closed_at": "2026-11-29T09:37:42Z",
    "commitment": "full-time",
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABnfiedfZUWZxgc0lLT79a",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-05-05T14:50:27",
    "rate_freq": "yearly",
    "rate_max": 50000.0,
@@ -5315,10 +5315,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-11-27T21:23:03Z",
-     5405
-    ],
-    [
      "2026-11-27T22:23:35Z",
      5403
     ],
@@ -5393,9 +5389,13 @@
     [
      "2026-11-29T08:41:27Z",
      5389
+    ],
+    [
+     "2026-11-29T09:37:42Z",
+     5388
     ]
    ],
-   "slots": 5389,
+   "slots": 5388,
    "slots_before": 5390,
    "title": "Retail Trader"
   },
@@ -10179,9 +10179,13 @@
     [
      "2026-11-29T08:41:27Z",
      649
+    ],
+    [
+     "2026-11-29T09:37:42Z",
+     648
     ]
    ],
-   "slots": 649,
+   "slots": 648,
    "title": "Materials Science, Chemistry & Physics Simulation (Must own MacBook)"
   },
   "list_AAABofcbjoSEjWGfDGRHbLrd": {
