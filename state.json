@@ -5323,10 +5323,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-11-28T05:26:30Z",
-     5395
-    ],
-    [
      "2026-11-28T06:24:28Z",
      5391
     ],
@@ -5401,9 +5397,13 @@
     [
      "2026-11-29T15:58:38Z",
      5384
+    ],
+    [
+     "2026-11-29T19:11:13Z",
+     5382
     ]
    ],
-   "slots": 5384,
+   "slots": 5382,
    "slots_before": 5390,
    "title": "Retail Trader"
   },
@@ -10118,9 +10118,13 @@
     [
      "2026-11-28T01:18:39Z",
      131
+    ],
+    [
+     "2026-11-29T19:11:13Z",
+     132
     ]
    ],
-   "slots": 131,
+   "slots": 132,
    "slots_before": 125,
    "title": "Generalist for Queries Testing Vision"
   },
@@ -10305,9 +10309,13 @@
     [
      "2026-11-29T16:40:14Z",
      768
+    ],
+    [
+     "2026-11-29T19:11:13Z",
+     767
     ]
    ],
-   "slots": 768,
+   "slots": 767,
    "title": "Cybersecurity & Reverse Engineering (Must own MacBook)"
   },
   "list_AAABofcbkDgiIuoxe1ZAyZq4": {
@@ -10365,10 +10373,6 @@
    "rate_min": 50.0,
    "reopen_count": 0,
    "slot_hist": [
-    [
-     "2026-11-28T16:15:26Z",
-     182
-    ],
     [
      "2026-11-28T17:03:08Z",
      177
@@ -10444,9 +10448,13 @@
     [
      "2026-11-29T18:12:21Z",
      132
+    ],
+    [
+     "2026-11-29T19:11:13Z",
+     131
     ]
    ],
-   "slots": 132,
+   "slots": 131,
    "title": "Paid Opinion Survey Participant (2 Short Surveys)"
   },
   "list_AAABogy6TN30omdL54pBvZGn": {
