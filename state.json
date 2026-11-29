@@ -5315,10 +5315,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-11-27T19:28:14Z",
-     5409
-    ],
-    [
      "2026-11-27T20:24:35Z",
      5408
     ],
@@ -5393,9 +5389,13 @@
     [
      "2026-11-29T04:48:05Z",
      5389
+    ],
+    [
+     "2026-11-29T07:52:05Z",
+     5388
     ]
    ],
-   "slots": 5389,
+   "slots": 5388,
    "slots_before": 5390,
    "title": "Retail Trader"
   },
@@ -5714,9 +5714,13 @@
     [
      "2026-11-28T00:08:08Z",
      24
+    ],
+    [
+     "2026-11-29T07:52:05Z",
+     23
     ]
    ],
-   "slots": 24,
+   "slots": 23,
    "title": "Infectious Disease Physician"
   },
   "list_AAABoWtwOLHV8_xCHd5M26Cl": {
@@ -10163,9 +10167,13 @@
     [
      "2026-11-29T02:44:59Z",
      651
+    ],
+    [
+     "2026-11-29T07:52:05Z",
+     650
     ]
    ],
-   "slots": 651,
+   "slots": 650,
    "title": "Materials Science, Chemistry & Physics Simulation (Must own MacBook)"
   },
   "list_AAABofcbjoSEjWGfDGRHbLrd": {
