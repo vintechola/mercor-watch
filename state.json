@@ -399,7 +399,7 @@
    "id": "list_AAABn7sbKWVBevHeOepIpIpu",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-08-01T02:15:47",
    "rate_freq": "per-task",
    "rate_max": 150.0,
@@ -971,7 +971,7 @@
    "id": "list_AAABnOP9NgGZSJmIf4dF5rx2",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-03-12T21:39:08",
    "rate_freq": "yearly",
    "rate_max": 45000.0,
@@ -1576,7 +1576,7 @@
    "id": "list_AAABnfiedfZUWZxgc0lLT79a",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-05-05T14:50:27",
    "rate_freq": "yearly",
    "rate_max": 50000.0,
@@ -5315,10 +5315,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-11-27T20:24:35Z",
-     5408
-    ],
-    [
      "2026-11-27T21:23:03Z",
      5405
     ],
@@ -5393,9 +5389,13 @@
     [
      "2026-11-29T07:52:05Z",
      5388
+    ],
+    [
+     "2026-11-29T08:41:27Z",
+     5389
     ]
    ],
-   "slots": 5388,
+   "slots": 5389,
    "slots_before": 5390,
    "title": "Retail Trader"
   },
@@ -6198,9 +6198,13 @@
     [
      "2026-11-27T03:42:51Z",
      20
+    ],
+    [
+     "2026-11-29T08:41:27Z",
+     19
     ]
    ],
-   "slots": 20,
+   "slots": 19,
    "title": "Dermatologist"
   },
   "list_AAABoWtwmMBbLnGYAPFKNLAQ": {
@@ -10171,9 +10175,13 @@
     [
      "2026-11-29T07:52:05Z",
      650
+    ],
+    [
+     "2026-11-29T08:41:27Z",
+     649
     ]
    ],
-   "slots": 650,
+   "slots": 649,
    "title": "Materials Science, Chemistry & Physics Simulation (Must own MacBook)"
   },
   "list_AAABofcbjoSEjWGfDGRHbLrd": {
@@ -10190,7 +10198,13 @@
    "rate_max": 140.0,
    "rate_min": 40.0,
    "reopen_count": 0,
-   "slots": 993,
+   "slot_hist": [
+    [
+     "2026-11-29T08:41:27Z",
+     992
+    ]
+   ],
+   "slots": 992,
    "title": "Chip Design (EDA, RTL, Analog & FPGA) (Must own MacBook)"
   },
   "list_AAABofcbjzd6DwS3GRRA0bcA": {
@@ -10219,9 +10233,13 @@
     [
      "2026-11-29T06:36:35Z",
      777
+    ],
+    [
+     "2026-11-29T08:41:27Z",
+     776
     ]
    ],
-   "slots": 777,
+   "slots": 776,
    "title": "Cybersecurity & Reverse Engineering (Must own MacBook)"
   },
   "list_AAABofcbkDgiIuoxe1ZAyZq4": {
