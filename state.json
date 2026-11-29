@@ -5315,10 +5315,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-11-27T17:38:33Z",
-     5411
-    ],
-    [
      "2026-11-27T18:27:06Z",
      5407
     ],
@@ -5393,9 +5389,13 @@
     [
      "2026-11-28T17:03:08Z",
      5386
+    ],
+    [
+     "2026-11-29T00:40:00Z",
+     5388
     ]
    ],
-   "slots": 5386,
+   "slots": 5388,
    "slots_before": 5390,
    "title": "Retail Trader"
   },
@@ -10151,9 +10151,13 @@
     [
      "2026-11-28T22:28:16Z",
      655
+    ],
+    [
+     "2026-11-29T00:40:00Z",
+     654
     ]
    ],
-   "slots": 655,
+   "slots": 654,
    "title": "Materials Science, Chemistry & Physics Simulation (Must own MacBook)"
   },
   "list_AAABofcbjoSEjWGfDGRHbLrd": {
@@ -10191,9 +10195,13 @@
     [
      "2026-11-28T21:47:34Z",
      780
+    ],
+    [
+     "2026-11-29T00:40:00Z",
+     779
     ]
    ],
-   "slots": 780,
+   "slots": 779,
    "title": "Cybersecurity & Reverse Engineering (Must own MacBook)"
   },
   "list_AAABofcbkDgiIuoxe1ZAyZq4": {
@@ -10245,10 +10253,6 @@
    "rate_min": 50.0,
    "reopen_count": 0,
    "slot_hist": [
-    [
-     "2026-11-28T03:19:15Z",
-     203
-    ],
     [
      "2026-11-28T04:21:26Z",
      200
@@ -10324,9 +10328,13 @@
     [
      "2026-11-28T23:56:20Z",
      155
+    ],
+    [
+     "2026-11-29T00:40:00Z",
+     152
     ]
    ],
-   "slots": 155,
+   "slots": 152,
    "title": "Paid Opinion Survey Participant (2 Short Surveys)"
   },
   "list_AAABogy6TN30omdL54pBvZGn": {
