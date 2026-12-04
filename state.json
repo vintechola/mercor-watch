@@ -5404,10 +5404,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-11-28T14:36:43Z",
-     5390
-    ],
-    [
      "2026-11-28T15:24:19Z",
      5389
     ],
@@ -5482,9 +5478,13 @@
     [
      "2026-12-04T23:10:07Z",
      5112
+    ],
+    [
+     "2026-12-04T23:59:15Z",
+     5109
     ]
    ],
-   "slots": 5112,
+   "slots": 5109,
    "slots_before": 5390,
    "title": "Retail Trader"
   },
@@ -10644,9 +10644,13 @@
     [
      "2026-12-04T23:10:07Z",
      206
+    ],
+    [
+     "2026-12-04T23:59:15Z",
+     204
     ]
    ],
-   "slots": 206,
+   "slots": 204,
    "title": "Higher Education Experts"
   },
   "list_AAABog7vaaMr5nj4ulxCxpG4": {
@@ -10657,6 +10661,7 @@
    "first_seen": "2026-11-27T21:23:03Z",
    "id": "list_AAABog7vaaMr5nj4ulxCxpG4",
    "location": null,
+   "low_alerted": true,
    "misses": 0,
    "posted": "2026-11-24T19:01:41",
    "rate_freq": "hourly",
@@ -10664,10 +10669,6 @@
    "rate_min": 50.0,
    "reopen_count": 0,
    "slot_hist": [
-    [
-     "2026-11-28T22:28:16Z",
-     161
-    ],
     [
      "2026-11-28T23:13:15Z",
      156
@@ -10743,9 +10744,13 @@
     [
      "2026-12-04T23:10:07Z",
      8
+    ],
+    [
+     "2026-12-04T23:59:15Z",
+     3
     ]
    ],
-   "slots": 8,
+   "slots": 3,
    "title": "Paid Opinion Survey Participant (2 Short Surveys)"
   },
   "list_AAABogy6TN30omdL54pBvZGn": {
@@ -10954,9 +10959,13 @@
     [
      "2026-12-04T20:27:51Z",
      217
+    ],
+    [
+     "2026-12-04T23:59:15Z",
+     216
     ]
    ],
-   "slots": 217,
+   "slots": 216,
    "title": "Data Science Experts"
   },
   "list_AAABohqflCeyCfOx2dlG4JP0": {
