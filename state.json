@@ -337,10 +337,14 @@
     [
      "2026-11-29T18:12:21Z",
      7914
+    ],
+    [
+     "2026-12-04T17:23:28Z",
+     7917
     ]
    ],
-   "slots": 7914,
-   "slots_before": 7898,
+   "slots": 7917,
+   "slots_before": 7914,
    "title": "Stanford Youth Study — US Parents & Kids (Age 9–13)"
   },
   "list_AAABn6vGkxZngsMTe7xP7rqG": {
@@ -1009,7 +1013,7 @@
    "first_seen": "2026-11-27T02:46:10Z",
    "id": "list_AAABnY3OUdmzni2lUiBJ7IiS",
    "location": "Remote",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-04-14T21:03:22",
    "rate_freq": "one-time",
    "rate_max": 1450.0,
@@ -1037,9 +1041,13 @@
     [
      "2026-11-26T02:25:52Z",
      64
+    ],
+    [
+     "2026-12-04T17:23:28Z",
+     63
     ]
    ],
-   "slots": 64,
+   "slots": 63,
    "slots_before": 41,
    "title": "Music Production Expert - Slovak"
   },
@@ -1078,9 +1086,13 @@
     [
      "2026-11-28T13:54:12Z",
      54
+    ],
+    [
+     "2026-12-04T17:23:28Z",
+     53
     ]
    ],
-   "slots": 54,
+   "slots": 53,
    "slots_before": 36,
    "title": "Music Production Expert - Hungarian"
   },
@@ -1111,9 +1123,13 @@
     [
      "2026-11-26T17:15:21Z",
      60
+    ],
+    [
+     "2026-12-04T17:23:28Z",
+     58
     ]
    ],
-   "slots": 60,
+   "slots": 58,
    "slots_before": 39,
    "title": "Music Production Expert - Norwegian"
   },
@@ -1136,9 +1152,13 @@
     [
      "2026-11-26T02:25:52Z",
      59
+    ],
+    [
+     "2026-12-04T17:23:28Z",
+     57
     ]
    ],
-   "slots": 59,
+   "slots": 57,
    "slots_before": 36,
    "title": "Music Production Expert - Urdu"
   },
@@ -1185,9 +1205,13 @@
     [
      "2026-11-28T00:08:08Z",
      53
+    ],
+    [
+     "2026-12-04T17:23:28Z",
+     52
     ]
    ],
-   "slots": 53,
+   "slots": 52,
    "slots_before": 36,
    "title": "Music Production Expert - Hebrew"
   },
@@ -1239,7 +1263,13 @@
    "rate_max": 100.0,
    "rate_min": 60.0,
    "reopen_count": 0,
-   "slots": 5,
+   "slot_hist": [
+    [
+     "2026-12-04T17:23:28Z",
+     6
+    ]
+   ],
+   "slots": 6,
    "title": "Preclinical R&D Expert – ADC & Bispecifics"
   },
   "list_AAABn_cc6cSiGnX7SqNI7arz": {
@@ -1851,9 +1881,13 @@
     [
      "2026-11-28T11:14:31Z",
      54
+    ],
+    [
+     "2026-12-04T17:23:28Z",
+     52
     ]
    ],
-   "slots": 54,
+   "slots": 52,
    "slots_before": 34,
    "title": "Music Production Expert - Telugu"
   },
@@ -1917,9 +1951,13 @@
     [
      "2026-11-27T21:23:03Z",
      48
+    ],
+    [
+     "2026-12-04T17:23:28Z",
+     47
     ]
    ],
-   "slots": 48,
+   "slots": 47,
    "slots_before": 30,
    "title": "Music Production Expert - Mandarin Chinese"
   },
@@ -2023,9 +2061,13 @@
     [
      "2026-11-29T13:19:42Z",
      51
+    ],
+    [
+     "2026-12-04T17:23:28Z",
+     49
     ]
    ],
-   "slots": 51,
+   "slots": 49,
    "slots_before": 36,
    "title": "Music Production Expert - Russian"
   },
@@ -2080,9 +2122,13 @@
     [
      "2026-11-28T03:19:15Z",
      50
+    ],
+    [
+     "2026-12-04T17:23:28Z",
+     46
     ]
    ],
-   "slots": 50,
+   "slots": 46,
    "slots_before": 35,
    "title": "Music Production Expert - Vietnamese"
   },
@@ -2175,9 +2221,13 @@
     [
      "2026-11-28T13:54:12Z",
      52
+    ],
+    [
+     "2026-12-04T17:23:28Z",
+     51
     ]
    ],
-   "slots": 52,
+   "slots": 51,
    "slots_before": 33,
    "title": "Music Production Expert - Greek"
   },
@@ -4464,6 +4514,23 @@
    "slots": 47,
    "title": "Urologists & Medical Oncologists (Prostate Cancer) – Paid Research Study"
   },
+  "list_AAABoOQ9VHgy1czLdJ5C5574": {
+   "active": true,
+   "category": "Finance",
+   "closed_at": null,
+   "commitment": "hourly",
+   "first_seen": "2026-12-04T17:23:28Z",
+   "id": "list_AAABoOQ9VHgy1czLdJ5C5574",
+   "location": null,
+   "misses": 0,
+   "posted": "2026-09-27T19:00:20",
+   "rate_freq": "hourly",
+   "rate_max": 150.0,
+   "rate_min": 100.0,
+   "reopen_count": 0,
+   "slots": 6,
+   "title": "Finance Expert"
+  },
   "list_AAABoOppU3x5v3XMbLRHP4rK": {
    "active": true,
    "category": "Life, Physical, and Social Science",
@@ -4480,10 +4547,6 @@
    "rate_min": 150.0,
    "reopen_count": 0,
    "slot_hist": [
-    [
-     "2026-11-22T16:28:28Z",
-     56
-    ],
     [
      "2026-11-22T20:17:09Z",
      55
@@ -4559,9 +4622,13 @@
     [
      "2026-11-28T18:27:12Z",
      37
+    ],
+    [
+     "2026-12-04T17:23:28Z",
+     36
     ]
    ],
-   "slots": 37,
+   "slots": 36,
    "slots_before": 53,
    "title": "Economics Research Expert"
   },
@@ -5323,10 +5390,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-11-28T06:24:28Z",
-     5391
-    ],
-    [
      "2026-11-28T07:44:15Z",
      5390
     ],
@@ -5401,9 +5464,13 @@
     [
      "2026-11-29T19:11:13Z",
      5382
+    ],
+    [
+     "2026-12-04T17:23:28Z",
+     5154
     ]
    ],
-   "slots": 5382,
+   "slots": 5154,
    "slots_before": 5390,
    "title": "Retail Trader"
   },
@@ -5478,9 +5545,13 @@
     [
      "2026-11-28T16:15:26Z",
      32
+    ],
+    [
+     "2026-12-04T17:23:28Z",
+     31
     ]
    ],
-   "slots": 32,
+   "slots": 31,
    "title": "Psychiatrist"
   },
   "list_AAABoWtv69DhD_Gd84dDAocK": {
@@ -5818,9 +5889,13 @@
     [
      "2026-11-22T15:46:12Z",
      34
+    ],
+    [
+     "2026-12-04T17:23:28Z",
+     33
     ]
    ],
-   "slots": 34,
+   "slots": 33,
    "title": "Rheumatologist"
   },
   "list_AAABoWtwVok0kLHc4h5Gp7qo": {
@@ -5950,9 +6025,13 @@
     [
      "2026-11-26T04:33:33Z",
      27
+    ],
+    [
+     "2026-12-04T17:23:28Z",
+     25
     ]
    ],
-   "slots": 27,
+   "slots": 25,
    "title": "Obstetrician-Gynecologist (OB/GYN)"
   },
   "list_AAABoWtwdnkg16LT79ZPDawT": {
@@ -6110,9 +6189,13 @@
     [
      "2026-11-28T16:15:26Z",
      19
+    ],
+    [
+     "2026-12-04T17:23:28Z",
+     18
     ]
    ],
-   "slots": 19,
+   "slots": 18,
    "title": "General Surgeon"
   },
   "list_AAABoWtwjZ8YPP1X8zpPf7U3": {
@@ -6131,10 +6214,6 @@
    "rate_min": 275.0,
    "reopen_count": 1,
    "slot_hist": [
-    [
-     "2026-11-17T23:13:36Z",
-     37
-    ],
     [
      "2026-11-18T00:59:12Z",
      36
@@ -6210,9 +6289,13 @@
     [
      "2026-11-29T14:20:23Z",
      18
+    ],
+    [
+     "2026-12-04T17:23:28Z",
+     16
     ]
    ],
-   "slots": 18,
+   "slots": 16,
    "title": "Dermatologist"
   },
   "list_AAABoWtwmMBbLnGYAPFKNLAQ": {
@@ -6286,9 +6369,13 @@
     [
      "2026-11-26T19:59:04Z",
      17
+    ],
+    [
+     "2026-12-04T17:23:28Z",
+     16
     ]
    ],
-   "slots": 17,
+   "slots": 16,
    "title": "Orthopedic Surgeon"
   },
   "list_AAABoWtwpFEaRuHYqcNK6KyX": {
@@ -6400,7 +6487,7 @@
    "id": "list_AAABoWtwvCp5G7Swt0JDu7wl",
    "location": "Remote",
    "low_alerted": true,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-10-24T01:05:12",
    "rate_freq": "hourly",
    "rate_max": 350.0,
@@ -6550,9 +6637,13 @@
     [
      "2026-11-28T17:03:08Z",
      30
+    ],
+    [
+     "2026-12-04T17:23:28Z",
+     29
     ]
    ],
-   "slots": 30,
+   "slots": 29,
    "title": "Radiologist"
   },
   "list_AAABoX8yFU3zRlBRS-lJBaPO": {
@@ -7686,7 +7777,7 @@
    "id": "list_AAABocI-OkrOixS81NNDVrWt",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-09T21:37:00",
    "rate_freq": "hourly",
    "rate_max": 90.0,
@@ -9620,9 +9711,13 @@
     [
      "2026-11-25T01:13:52Z",
      2
+    ],
+    [
+     "2026-12-04T17:23:28Z",
+     1
     ]
    ],
-   "slots": 2,
+   "slots": 1,
    "title": "Enterprise Sales Manager – AI Training Specialist"
   },
   "list_AAABodwhFg-ByligFaNMTbdJ": {
@@ -10044,7 +10139,7 @@
    "id": "list_AAABofNxJ_IwaVsIsCJL0pyn",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-19T10:54:02",
    "rate_freq": "hourly",
    "rate_max": 35.0,
@@ -10127,6 +10222,40 @@
    "slots": 132,
    "slots_before": 125,
    "title": "Generalist for Queries Testing Vision"
+  },
+  "list_AAABofcbjXJZRlgupLdGTpgP": {
+   "active": true,
+   "category": "Software Engineering",
+   "closed_at": null,
+   "commitment": "hourly",
+   "first_seen": "2026-12-04T17:23:28Z",
+   "id": "list_AAABofcbjXJZRlgupLdGTpgP",
+   "location": "Remote",
+   "misses": 0,
+   "posted": "2026-11-20T03:59:00",
+   "rate_freq": "hourly",
+   "rate_max": 140.0,
+   "rate_min": 40.0,
+   "reopen_count": 0,
+   "slots": 648,
+   "title": "Audio & Music Production (Must own MacBook)"
+  },
+  "list_AAABofcbjc-ERYffi41N_LGL": {
+   "active": true,
+   "category": "Software Engineering",
+   "closed_at": null,
+   "commitment": "hourly",
+   "first_seen": "2026-12-04T17:23:28Z",
+   "id": "list_AAABofcbjc-ERYffi41N_LGL",
+   "location": "Remote",
+   "misses": 0,
+   "posted": "2026-11-20T03:59:00",
+   "rate_freq": "hourly",
+   "rate_max": 140.0,
+   "rate_min": 40.0,
+   "reopen_count": 0,
+   "slots": 927,
+   "title": "Game Dev, NFT/AR/VR & Game Art (Must own MacBook)"
   },
   "list_AAABofcbjkdYncRWCDxIdJNr": {
    "active": true,
@@ -10231,9 +10360,13 @@
     [
      "2026-11-29T20:07:49Z",
      637
+    ],
+    [
+     "2026-12-04T17:23:28Z",
+     592
     ]
    ],
-   "slots": 637,
+   "slots": 592,
    "title": "Materials Science, Chemistry & Physics Simulation (Must own MacBook)"
   },
   "list_AAABofcbjoSEjWGfDGRHbLrd": {
@@ -10254,10 +10387,31 @@
     [
      "2026-11-29T08:41:27Z",
      992
+    ],
+    [
+     "2026-12-04T17:23:28Z",
+     988
     ]
    ],
-   "slots": 992,
+   "slots": 988,
    "title": "Chip Design (EDA, RTL, Analog & FPGA) (Must own MacBook)"
+  },
+  "list_AAABofcbjuntVWHUFgxC7bY2": {
+   "active": true,
+   "category": "Software Engineering",
+   "closed_at": null,
+   "commitment": "hourly",
+   "first_seen": "2026-12-04T17:23:28Z",
+   "id": "list_AAABofcbjuntVWHUFgxC7bY2",
+   "location": "Remote",
+   "misses": 0,
+   "posted": "2026-11-20T03:59:00",
+   "rate_freq": "hourly",
+   "rate_max": 140.0,
+   "rate_min": 40.0,
+   "reopen_count": 0,
+   "slots": 989,
+   "title": "Product Design & 3D Rendering (Must own MacBook)"
   },
   "list_AAABofcbjzd6DwS3GRRA0bcA": {
    "active": true,
@@ -10321,9 +10475,13 @@
     [
      "2026-11-29T20:07:49Z",
      766
+    ],
+    [
+     "2026-12-04T17:23:28Z",
+     739
     ]
    ],
-   "slots": 766,
+   "slots": 739,
    "title": "Cybersecurity & Reverse Engineering (Must own MacBook)"
   },
   "list_AAABofcbkDgiIuoxe1ZAyZq4": {
@@ -10344,10 +10502,31 @@
     [
      "2026-11-29T14:20:23Z",
      994
+    ],
+    [
+     "2026-12-04T17:23:28Z",
+     991
     ]
    ],
-   "slots": 994,
+   "slots": 991,
    "title": "Astrophysics, High-Energy Physics & Plasma / Fluids (Must own MacBook)"
+  },
+  "list_AAABofcigrTn7JN3rd9MdKRV": {
+   "active": true,
+   "category": "Software Engineering",
+   "closed_at": null,
+   "commitment": "hourly",
+   "first_seen": "2026-12-04T17:23:28Z",
+   "id": "list_AAABofcigrTn7JN3rd9MdKRV",
+   "location": "Remote",
+   "misses": 0,
+   "posted": "2026-11-20T04:06:36",
+   "rate_freq": "hourly",
+   "rate_max": 140.0,
+   "rate_min": 40.0,
+   "reopen_count": 0,
+   "slots": 910,
+   "title": "Architecture, Landscape & Interior / Trade Show Design (Must own MacBook)"
   },
   "list_AAABofvfl94SAaye36JOwo-t": {
    "active": true,
@@ -10381,10 +10560,6 @@
    "rate_min": 50.0,
    "reopen_count": 0,
    "slot_hist": [
-    [
-     "2026-11-28T17:47:40Z",
-     175
-    ],
     [
      "2026-11-28T18:27:12Z",
      174
@@ -10460,9 +10635,13 @@
     [
      "2026-11-29T20:07:49Z",
      129
+    ],
+    [
+     "2026-12-04T17:23:28Z",
+     21
     ]
    ],
-   "slots": 129,
+   "slots": 21,
    "title": "Paid Opinion Survey Participant (2 Short Surveys)"
   },
   "list_AAABogy6TN30omdL54pBvZGn": {
@@ -10615,6 +10794,23 @@
    "slots": 8,
    "title": "Rubrics Expert - Technology & Software"
   },
+  "list_AAABohp62k1gc8ue349JLqQK": {
+   "active": true,
+   "category": "Finance",
+   "closed_at": null,
+   "commitment": "hourly",
+   "first_seen": "2026-12-04T17:23:28Z",
+   "id": "list_AAABohp62k1gc8ue349JLqQK",
+   "location": "Remote",
+   "misses": 0,
+   "posted": "2026-11-27T00:49:49",
+   "rate_freq": "hourly",
+   "rate_max": 95.0,
+   "rate_min": 95.0,
+   "reopen_count": 0,
+   "slots": 220,
+   "title": "Insurance Experts"
+  },
   "list_AAABohqRvG_8qkyx0blHU7zI": {
    "active": true,
    "category": "Finance",
@@ -10682,6 +10878,295 @@
    "reopen_count": 0,
    "slots": 220,
    "title": "HR & Staffing Experts"
+  },
+  "list_AAABoi-m3Y5GOIkDvptDlaSc": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "part-time",
+   "first_seen": "2026-12-04T17:23:28Z",
+   "id": "list_AAABoi-m3Y5GOIkDvptDlaSc",
+   "location": "United States",
+   "misses": 0,
+   "posted": "2026-12-01T03:29:54",
+   "rate_freq": "hourly",
+   "rate_max": 100.0,
+   "rate_min": 70.0,
+   "reopen_count": 0,
+   "slots": 10,
+   "title": "Outlook Expert — Sales"
+  },
+  "list_AAABoi-smHgiT5z7oCVDcr9T": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "part-time",
+   "first_seen": "2026-12-04T17:23:28Z",
+   "id": "list_AAABoi-smHgiT5z7oCVDcr9T",
+   "location": "United States",
+   "misses": 0,
+   "posted": "2026-12-01T03:36:10",
+   "rate_freq": "hourly",
+   "rate_max": 100.0,
+   "rate_min": 70.0,
+   "reopen_count": 0,
+   "slots": 10,
+   "title": "Outlook Expert — Finance"
+  },
+  "list_AAABoi-uliZ1XEBisbpC2qM2": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "part-time",
+   "first_seen": "2026-12-04T17:23:28Z",
+   "id": "list_AAABoi-uliZ1XEBisbpC2qM2",
+   "location": "United States",
+   "misses": 0,
+   "posted": "2026-12-01T03:38:20",
+   "rate_freq": "hourly",
+   "rate_max": 100.0,
+   "rate_min": 70.0,
+   "reopen_count": 0,
+   "slots": 10,
+   "title": "Outlook Expert — Legal"
+  },
+  "list_AAABoi-wapZkELgXoF5G2oDw": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "part-time",
+   "first_seen": "2026-12-04T17:23:28Z",
+   "id": "list_AAABoi-wapZkELgXoF5G2oDw",
+   "location": "United States",
+   "misses": 0,
+   "posted": "2026-12-01T03:40:20",
+   "rate_freq": "hourly",
+   "rate_max": 100.0,
+   "rate_min": 70.0,
+   "reopen_count": 0,
+   "slots": 10,
+   "title": "Outlook Expert — Services"
+  },
+  "list_AAABojh7iiMgQQCwbapKGoaF": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "hourly",
+   "first_seen": "2026-12-04T17:23:28Z",
+   "id": "list_AAABojh7iiMgQQCwbapKGoaF",
+   "location": "Remote",
+   "misses": 0,
+   "posted": "2026-12-02T20:39:10",
+   "rate_freq": "hourly",
+   "rate_max": 50.0,
+   "rate_min": 50.0,
+   "reopen_count": 0,
+   "slots": 48,
+   "title": "Professional Video Editor"
+  },
+  "list_AAABojhC4wmMY7LH4qBA9JFT": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "hourly",
+   "first_seen": "2026-12-04T17:23:28Z",
+   "id": "list_AAABojhC4wmMY7LH4qBA9JFT",
+   "location": "Remote",
+   "misses": 0,
+   "posted": "2026-12-02T19:37:17",
+   "rate_freq": "hourly",
+   "rate_max": 100.0,
+   "rate_min": 75.0,
+   "reopen_count": 0,
+   "slots": 17,
+   "title": "Senior Product Evaluation Panelist – Enterprise/B2B Software (Pilot)"
+  },
+  "list_AAABojhKgTYwwN0ACipF7oQa": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "hourly",
+   "first_seen": "2026-12-04T17:23:28Z",
+   "id": "list_AAABojhKgTYwwN0ACipF7oQa",
+   "location": "Remote",
+   "misses": 0,
+   "posted": "2026-12-02T19:45:37",
+   "rate_freq": "hourly",
+   "rate_max": 74.0,
+   "rate_min": 45.0,
+   "reopen_count": 0,
+   "slots": 10,
+   "title": "Domain Professional – Product Evaluation Panel"
+  },
+  "list_AAABojhWMEiZElrt4-lAIqvV": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "hourly",
+   "first_seen": "2026-12-04T17:23:28Z",
+   "id": "list_AAABojhWMEiZElrt4-lAIqvV",
+   "location": "Remote",
+   "misses": 0,
+   "posted": "2026-12-02T19:58:22",
+   "rate_freq": "hourly",
+   "rate_max": 150.0,
+   "rate_min": 120.0,
+   "reopen_count": 0,
+   "slots": 18,
+   "title": "Finance Expert"
+  },
+  "list_AAABoji9pVCk3-IwIAJNO6rh": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "hourly",
+   "first_seen": "2026-12-04T17:23:28Z",
+   "id": "list_AAABoji9pVCk3-IwIAJNO6rh",
+   "location": "Remote",
+   "misses": 0,
+   "posted": "2026-12-02T21:51:22",
+   "rate_freq": "hourly",
+   "rate_max": 200.0,
+   "rate_min": 200.0,
+   "reopen_count": 0,
+   "slots": 98,
+   "title": "Commercial & M&A Legal Reviewer"
+  },
+  "list_AAABojjnxPoQIhn2Lm1PObvt": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "hourly",
+   "first_seen": "2026-12-04T17:23:28Z",
+   "id": "list_AAABojjnxPoQIhn2Lm1PObvt",
+   "location": "Remote",
+   "misses": 0,
+   "posted": "2026-12-02T22:37:23",
+   "rate_freq": "hourly",
+   "rate_max": 200.0,
+   "rate_min": 200.0,
+   "reopen_count": 0,
+   "slots": 99,
+   "title": "Corporate Accounting Expert"
+  },
+  "list_AAABojjortkfAWE3swBGSLEm": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "hourly",
+   "first_seen": "2026-12-04T17:23:28Z",
+   "id": "list_AAABojjortkfAWE3swBGSLEm",
+   "location": "Remote",
+   "misses": 0,
+   "posted": "2026-12-02T22:38:22",
+   "rate_freq": "hourly",
+   "rate_max": 200.0,
+   "rate_min": 200.0,
+   "reopen_count": 0,
+   "slots": 100,
+   "title": "Corporate Accounting Reviewer"
+  },
+  "list_AAABojjpjyCkVi3j1w5IQJBR": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "hourly",
+   "first_seen": "2026-12-04T17:23:28Z",
+   "id": "list_AAABojjpjyCkVi3j1w5IQJBR",
+   "location": "Remote",
+   "misses": 0,
+   "posted": "2026-12-02T22:39:20",
+   "rate_freq": "hourly",
+   "rate_max": 200.0,
+   "rate_min": 200.0,
+   "reopen_count": 0,
+   "slots": 100,
+   "title": "Deal Desk & Revenue Operations Expert"
+  },
+  "list_AAABojjquXzJTqjkjn9BJq65": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "hourly",
+   "first_seen": "2026-12-04T17:23:28Z",
+   "id": "list_AAABojjquXzJTqjkjn9BJq65",
+   "location": "Remote",
+   "misses": 0,
+   "posted": "2026-12-02T22:40:36",
+   "rate_freq": "hourly",
+   "rate_max": 200.0,
+   "rate_min": 200.0,
+   "reopen_count": 0,
+   "slots": 99,
+   "title": "M&A Transaction Expert"
+  },
+  "list_AAABojpFe6G80y4H_-lPTrhv": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "part-time",
+   "first_seen": "2026-12-04T17:23:28Z",
+   "id": "list_AAABojpFe6G80y4H_-lPTrhv",
+   "location": "Remote",
+   "misses": 0,
+   "posted": "2026-12-03T04:59:21",
+   "rate_freq": "hourly",
+   "rate_max": 158.0,
+   "rate_min": 158.0,
+   "reopen_count": 0,
+   "slots": 5,
+   "title": "Market Research Methodologist – Report Quality & Insights Evaluation Expert"
+  },
+  "list_AAABojpLin3KBk-as1NEso1c": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "part-time",
+   "first_seen": "2026-12-04T17:23:28Z",
+   "id": "list_AAABojpLin3KBk-as1NEso1c",
+   "location": "Remote",
+   "misses": 0,
+   "posted": "2026-12-03T05:05:58",
+   "rate_freq": "hourly",
+   "rate_max": 175.0,
+   "rate_min": 175.0,
+   "reopen_count": 0,
+   "slots": 5,
+   "title": "Consultant – Business Report Quality & Strategic Insights Expert"
+  },
+  "list_AAABojppG4DCG0TepDZCYpVk": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "part-time",
+   "first_seen": "2026-12-04T17:23:28Z",
+   "id": "list_AAABojppG4DCG0TepDZCYpVk",
+   "location": "Remote",
+   "misses": 0,
+   "posted": "2026-12-03T05:38:17",
+   "rate_freq": "hourly",
+   "rate_max": 200.0,
+   "rate_min": 200.0,
+   "reopen_count": 0,
+   "slots": 5,
+   "title": "Business Strategy & Decision-Making Expert"
+  },
+  "list_AAABojwioFcegDgjE-hJ7JVx": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "hourly",
+   "first_seen": "2026-12-04T17:23:28Z",
+   "id": "list_AAABojwioFcegDgjE-hJ7JVx",
+   "location": "Remote",
+   "misses": 0,
+   "posted": "2026-12-03T13:40:32",
+   "rate_freq": "hourly",
+   "rate_max": 50.0,
+   "rate_min": 50.0,
+   "reopen_count": 0,
+   "slots": 5,
+   "title": "Voice Actors: CX Agent Voice Cloning - Fiji English Accent"
   }
  }
 }
