@@ -5404,10 +5404,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-11-28T12:52:19Z",
-     5392
-    ],
-    [
      "2026-11-28T13:54:12Z",
      5391
     ],
@@ -5482,9 +5478,13 @@
     [
      "2026-12-04T21:18:28Z",
      5136
+    ],
+    [
+     "2026-12-04T22:12:52Z",
+     5120
     ]
    ],
-   "slots": 5136,
+   "slots": 5120,
    "slots_before": 5390,
    "title": "Retail Trader"
   },
@@ -10263,9 +10263,13 @@
     [
      "2026-12-04T21:18:28Z",
      643
+    ],
+    [
+     "2026-12-04T22:12:52Z",
+     642
     ]
    ],
-   "slots": 643,
+   "slots": 642,
    "title": "Audio & Music Production (Must own MacBook)"
   },
   "list_AAABofcbjc-ERYffi41N_LGL": {
@@ -10628,9 +10632,13 @@
     [
      "2026-12-04T21:18:28Z",
      210
+    ],
+    [
+     "2026-12-04T22:12:52Z",
+     208
     ]
    ],
-   "slots": 210,
+   "slots": 208,
    "title": "Higher Education Experts"
   },
   "list_AAABog7vaaMr5nj4ulxCxpG4": {
@@ -10648,10 +10656,6 @@
    "rate_min": 50.0,
    "reopen_count": 0,
    "slot_hist": [
-    [
-     "2026-11-28T20:17:02Z",
-     169
-    ],
     [
      "2026-11-28T21:47:34Z",
      166
@@ -10727,9 +10731,13 @@
     [
      "2026-12-04T21:18:28Z",
      17
+    ],
+    [
+     "2026-12-04T22:12:52Z",
+     9
     ]
    ],
-   "slots": 17,
+   "slots": 9,
    "title": "Paid Opinion Survey Participant (2 Short Surveys)"
   },
   "list_AAABogy6TN30omdL54pBvZGn": {
