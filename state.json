@@ -1006,14 +1006,14 @@
    "title": "Voice Actor: CX Agent Voice Cloning (USA)"
   },
   "list_AAABnY3OUdmzni2lUiBJ7IiS": {
-   "active": true,
+   "active": false,
    "category": "Finance",
-   "closed_at": null,
+   "closed_at": "2026-12-04T18:21:34Z",
    "commitment": "part-time",
    "first_seen": "2026-11-27T02:46:10Z",
    "id": "list_AAABnY3OUdmzni2lUiBJ7IiS",
    "location": "Remote",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-04-14T21:03:22",
    "rate_freq": "one-time",
    "rate_max": 1450.0,
@@ -6479,15 +6479,15 @@
    "title": "Anesthesiologist"
   },
   "list_AAABoWtwvCp5G7Swt0JDu7wl": {
-   "active": true,
+   "active": false,
    "category": "Medicine",
-   "closed_at": null,
+   "closed_at": "2026-12-04T18:21:34Z",
    "commitment": "hourly",
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoWtwvCp5G7Swt0JDu7wl",
    "location": "Remote",
    "low_alerted": true,
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-10-24T01:05:12",
    "rate_freq": "hourly",
    "rate_max": 350.0,
@@ -7769,15 +7769,15 @@
    "title": "Fab Safety and Emergency Response Expert (Japanese)"
   },
   "list_AAABocI-OkrOixS81NNDVrWt": {
-   "active": true,
+   "active": false,
    "category": "Arts & Design",
-   "closed_at": null,
+   "closed_at": "2026-12-04T18:21:34Z",
    "commitment": "hourly",
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABocI-OkrOixS81NNDVrWt",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-09T21:37:00",
    "rate_freq": "hourly",
    "rate_max": 90.0,
@@ -10131,15 +10131,15 @@
    "title": "Practising Lawyer (Korea, Spain, Germany, France, Japan) — AI Legal Writing Survey"
   },
   "list_AAABofNxJ_IwaVsIsCJL0pyn": {
-   "active": true,
+   "active": false,
    "category": "Miscellaneous",
-   "closed_at": null,
+   "closed_at": "2026-12-04T18:21:34Z",
    "commitment": "hourly",
    "first_seen": "2026-11-19T12:46:34Z",
    "id": "list_AAABofNxJ_IwaVsIsCJL0pyn",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-19T10:54:02",
    "rate_freq": "hourly",
    "rate_max": 35.0,
@@ -10364,9 +10364,13 @@
     [
      "2026-12-04T17:23:28Z",
      592
+    ],
+    [
+     "2026-12-04T18:21:34Z",
+     591
     ]
    ],
-   "slots": 592,
+   "slots": 591,
    "title": "Materials Science, Chemistry & Physics Simulation (Must own MacBook)"
   },
   "list_AAABofcbjoSEjWGfDGRHbLrd": {
@@ -10479,9 +10483,13 @@
     [
      "2026-12-04T17:23:28Z",
      739
+    ],
+    [
+     "2026-12-04T18:21:34Z",
+     738
     ]
    ],
-   "slots": 739,
+   "slots": 738,
    "title": "Cybersecurity & Reverse Engineering (Must own MacBook)"
   },
   "list_AAABofcbkDgiIuoxe1ZAyZq4": {
@@ -10542,7 +10550,13 @@
    "rate_max": 130.0,
    "rate_min": 130.0,
    "reopen_count": 0,
-   "slots": 220,
+   "slot_hist": [
+    [
+     "2026-12-04T18:21:34Z",
+     216
+    ]
+   ],
+   "slots": 216,
    "title": "Higher Education Experts"
   },
   "list_AAABog7vaaMr5nj4ulxCxpG4": {
@@ -11012,7 +11026,13 @@
    "rate_max": 150.0,
    "rate_min": 120.0,
    "reopen_count": 0,
-   "slots": 18,
+   "slot_hist": [
+    [
+     "2026-12-04T18:21:34Z",
+     17
+    ]
+   ],
+   "slots": 17,
    "title": "Finance Expert"
   },
   "list_AAABoji9pVCk3-IwIAJNO6rh": {
@@ -11097,7 +11117,13 @@
    "rate_max": 200.0,
    "rate_min": 200.0,
    "reopen_count": 0,
-   "slots": 99,
+   "slot_hist": [
+    [
+     "2026-12-04T18:21:34Z",
+     98
+    ]
+   ],
+   "slots": 98,
    "title": "M&A Transaction Expert"
   },
   "list_AAABojpFe6G80y4H_-lPTrhv": {
