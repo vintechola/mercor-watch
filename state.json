@@ -1581,7 +1581,13 @@
    "rate_max": 1450.0,
    "rate_min": 1150.0,
    "reopen_count": 0,
-   "slots": 220,
+   "slot_hist": [
+    [
+     "2026-12-04T19:38:26Z",
+     219
+    ]
+   ],
+   "slots": 219,
    "title": "Public Health Expert"
   },
   "list_AAABnbZyA4_gXfJsVdJPW44R": {
@@ -2177,9 +2183,13 @@
     [
      "2026-11-20T22:00:43Z",
      5
+    ],
+    [
+     "2026-12-04T19:38:26Z",
+     6
     ]
    ],
-   "slots": 5,
+   "slots": 6,
    "title": "Music Production Expert - German"
   },
   "list_AAABnzhzlfwG8j7sNAZH7aHL": {
@@ -5390,10 +5400,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-11-28T07:44:15Z",
-     5390
-    ],
-    [
      "2026-11-28T11:14:31Z",
      5394
     ],
@@ -5468,9 +5474,13 @@
     [
      "2026-12-04T17:23:28Z",
      5154
+    ],
+    [
+     "2026-12-04T19:38:26Z",
+     5147
     ]
    ],
-   "slots": 5154,
+   "slots": 5147,
    "slots_before": 5390,
    "title": "Retail Trader"
   },
@@ -10237,7 +10247,13 @@
    "rate_max": 140.0,
    "rate_min": 40.0,
    "reopen_count": 0,
-   "slots": 648,
+   "slot_hist": [
+    [
+     "2026-12-04T19:38:26Z",
+     646
+    ]
+   ],
+   "slots": 646,
    "title": "Audio & Music Production (Must own MacBook)"
   },
   "list_AAABofcbjc-ERYffi41N_LGL": {
@@ -10289,10 +10305,6 @@
    "rate_min": 40.0,
    "reopen_count": 0,
    "slot_hist": [
-    [
-     "2026-11-28T21:03:58Z",
-     657
-    ],
     [
      "2026-11-28T21:47:34Z",
      656
@@ -10368,9 +10380,13 @@
     [
      "2026-12-04T18:21:34Z",
      591
+    ],
+    [
+     "2026-12-04T19:38:26Z",
+     588
     ]
    ],
-   "slots": 591,
+   "slots": 588,
    "title": "Materials Science, Chemistry & Physics Simulation (Must own MacBook)"
   },
   "list_AAABofcbjoSEjWGfDGRHbLrd": {
@@ -10487,9 +10503,13 @@
     [
      "2026-12-04T18:21:34Z",
      738
+    ],
+    [
+     "2026-12-04T19:38:26Z",
+     737
     ]
    ],
-   "slots": 738,
+   "slots": 737,
    "title": "Cybersecurity & Reverse Engineering (Must own MacBook)"
   },
   "list_AAABofcbkDgiIuoxe1ZAyZq4": {
@@ -10533,7 +10553,13 @@
    "rate_max": 140.0,
    "rate_min": 40.0,
    "reopen_count": 0,
-   "slots": 910,
+   "slot_hist": [
+    [
+     "2026-12-04T19:38:26Z",
+     907
+    ]
+   ],
+   "slots": 907,
    "title": "Architecture, Landscape & Interior / Trade Show Design (Must own MacBook)"
   },
   "list_AAABofvfl94SAaye36JOwo-t": {
@@ -10554,9 +10580,13 @@
     [
      "2026-12-04T18:21:34Z",
      216
+    ],
+    [
+     "2026-12-04T19:38:26Z",
+     213
     ]
    ],
-   "slots": 216,
+   "slots": 213,
    "title": "Higher Education Experts"
   },
   "list_AAABog7vaaMr5nj4ulxCxpG4": {
@@ -10574,10 +10604,6 @@
    "rate_min": 50.0,
    "reopen_count": 0,
    "slot_hist": [
-    [
-     "2026-11-28T18:27:12Z",
-     174
-    ],
     [
      "2026-11-28T19:26:57Z",
      170
@@ -10653,9 +10679,13 @@
     [
      "2026-12-04T17:23:28Z",
      21
+    ],
+    [
+     "2026-12-04T19:38:26Z",
+     19
     ]
    ],
-   "slots": 21,
+   "slots": 19,
    "title": "Paid Opinion Survey Participant (2 Short Surveys)"
   },
   "list_AAABogy6TN30omdL54pBvZGn": {
@@ -10856,7 +10886,13 @@
    "rate_max": 120.0,
    "rate_min": 120.0,
    "reopen_count": 0,
-   "slots": 220,
+   "slot_hist": [
+    [
+     "2026-12-04T19:38:26Z",
+     218
+    ]
+   ],
+   "slots": 218,
    "title": "Data Science Experts"
   },
   "list_AAABohqflCeyCfOx2dlG4JP0": {
@@ -10873,7 +10909,13 @@
    "rate_max": 105.0,
    "rate_min": 105.0,
    "reopen_count": 0,
-   "slots": 220,
+   "slot_hist": [
+    [
+     "2026-12-04T19:38:26Z",
+     219
+    ]
+   ],
+   "slots": 219,
    "title": "Chemical Engineering Experts"
   },
   "list_AAABohql8UZlhtNdgRhBuI4Z": {
