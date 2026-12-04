@@ -1045,9 +1045,13 @@
     [
      "2026-12-04T17:23:28Z",
      63
+    ],
+    [
+     "2026-12-04T20:27:51Z",
+     62
     ]
    ],
-   "slots": 63,
+   "slots": 62,
    "slots_before": 41,
    "title": "Music Production Expert - Slovak"
   },
@@ -5400,10 +5404,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-11-28T11:14:31Z",
-     5394
-    ],
-    [
      "2026-11-28T11:59:13Z",
      5393
     ],
@@ -5478,9 +5478,13 @@
     [
      "2026-12-04T19:38:26Z",
      5147
+    ],
+    [
+     "2026-12-04T20:27:51Z",
+     5143
     ]
    ],
-   "slots": 5147,
+   "slots": 5143,
    "slots_before": 5390,
    "title": "Retail Trader"
   },
@@ -10251,9 +10255,13 @@
     [
      "2026-12-04T19:38:26Z",
      646
+    ],
+    [
+     "2026-12-04T20:27:51Z",
+     644
     ]
    ],
-   "slots": 646,
+   "slots": 644,
    "title": "Audio & Music Production (Must own MacBook)"
   },
   "list_AAABofcbjc-ERYffi41N_LGL": {
@@ -10270,7 +10278,13 @@
    "rate_max": 140.0,
    "rate_min": 40.0,
    "reopen_count": 0,
-   "slots": 927,
+   "slot_hist": [
+    [
+     "2026-12-04T20:27:51Z",
+     928
+    ]
+   ],
+   "slots": 928,
    "title": "Game Dev, NFT/AR/VR & Game Art (Must own MacBook)"
   },
   "list_AAABofcbjkdYncRWCDxIdJNr": {
@@ -10305,10 +10319,6 @@
    "rate_min": 40.0,
    "reopen_count": 0,
    "slot_hist": [
-    [
-     "2026-11-28T21:47:34Z",
-     656
-    ],
     [
      "2026-11-28T22:28:16Z",
      655
@@ -10384,9 +10394,13 @@
     [
      "2026-12-04T19:38:26Z",
      588
+    ],
+    [
+     "2026-12-04T20:27:51Z",
+     586
     ]
    ],
-   "slots": 588,
+   "slots": 586,
    "title": "Materials Science, Chemistry & Physics Simulation (Must own MacBook)"
   },
   "list_AAABofcbjoSEjWGfDGRHbLrd": {
@@ -10430,7 +10444,13 @@
    "rate_max": 140.0,
    "rate_min": 40.0,
    "reopen_count": 0,
-   "slots": 989,
+   "slot_hist": [
+    [
+     "2026-12-04T20:27:51Z",
+     988
+    ]
+   ],
+   "slots": 988,
    "title": "Product Design & 3D Rendering (Must own MacBook)"
   },
   "list_AAABofcbjzd6DwS3GRRA0bcA": {
@@ -10557,9 +10577,13 @@
     [
      "2026-12-04T19:38:26Z",
      907
+    ],
+    [
+     "2026-12-04T20:27:51Z",
+     906
     ]
    ],
-   "slots": 907,
+   "slots": 906,
    "title": "Architecture, Landscape & Interior / Trade Show Design (Must own MacBook)"
   },
   "list_AAABofvfl94SAaye36JOwo-t": {
@@ -10584,9 +10608,13 @@
     [
      "2026-12-04T19:38:26Z",
      213
+    ],
+    [
+     "2026-12-04T20:27:51Z",
+     211
     ]
    ],
-   "slots": 213,
+   "slots": 211,
    "title": "Higher Education Experts"
   },
   "list_AAABog7vaaMr5nj4ulxCxpG4": {
@@ -10890,9 +10918,13 @@
     [
      "2026-12-04T19:38:26Z",
      218
+    ],
+    [
+     "2026-12-04T20:27:51Z",
+     217
     ]
    ],
-   "slots": 218,
+   "slots": 217,
    "title": "Data Science Experts"
   },
   "list_AAABohqflCeyCfOx2dlG4JP0": {
@@ -11091,7 +11123,13 @@
    "rate_max": 200.0,
    "rate_min": 200.0,
    "reopen_count": 0,
-   "slots": 98,
+   "slot_hist": [
+    [
+     "2026-12-04T20:27:51Z",
+     97
+    ]
+   ],
+   "slots": 97,
    "title": "Commercial & M&A Legal Reviewer"
   },
   "list_AAABojjnxPoQIhn2Lm1PObvt": {
