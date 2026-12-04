@@ -5404,10 +5404,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-11-28T13:54:12Z",
-     5391
-    ],
-    [
      "2026-11-28T14:36:43Z",
      5390
     ],
@@ -5482,9 +5478,13 @@
     [
      "2026-12-04T22:12:52Z",
      5120
+    ],
+    [
+     "2026-12-04T23:10:07Z",
+     5112
     ]
    ],
-   "slots": 5120,
+   "slots": 5112,
    "slots_before": 5390,
    "title": "Retail Trader"
   },
@@ -10539,9 +10539,13 @@
     [
      "2026-12-04T21:18:28Z",
      736
+    ],
+    [
+     "2026-12-04T23:10:07Z",
+     735
     ]
    ],
-   "slots": 736,
+   "slots": 735,
    "title": "Cybersecurity & Reverse Engineering (Must own MacBook)"
   },
   "list_AAABofcbkDgiIuoxe1ZAyZq4": {
@@ -10636,9 +10640,13 @@
     [
      "2026-12-04T22:12:52Z",
      208
+    ],
+    [
+     "2026-12-04T23:10:07Z",
+     206
     ]
    ],
-   "slots": 208,
+   "slots": 206,
    "title": "Higher Education Experts"
   },
   "list_AAABog7vaaMr5nj4ulxCxpG4": {
@@ -10656,10 +10664,6 @@
    "rate_min": 50.0,
    "reopen_count": 0,
    "slot_hist": [
-    [
-     "2026-11-28T21:47:34Z",
-     166
-    ],
     [
      "2026-11-28T22:28:16Z",
      161
@@ -10735,9 +10739,13 @@
     [
      "2026-12-04T22:12:52Z",
      9
+    ],
+    [
+     "2026-12-04T23:10:07Z",
+     8
     ]
    ],
-   "slots": 9,
+   "slots": 8,
    "title": "Paid Opinion Survey Participant (2 Short Surveys)"
   },
   "list_AAABogy6TN30omdL54pBvZGn": {
@@ -11176,7 +11184,13 @@
    "rate_max": 200.0,
    "rate_min": 200.0,
    "reopen_count": 0,
-   "slots": 99,
+   "slot_hist": [
+    [
+     "2026-12-04T23:10:07Z",
+     98
+    ]
+   ],
+   "slots": 98,
    "title": "Corporate Accounting Expert"
   },
   "list_AAABojjortkfAWE3swBGSLEm": {
