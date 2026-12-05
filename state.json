@@ -5420,10 +5420,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-04T23:59:15Z",
-     5109
-    ],
-    [
      "2026-12-05T01:08:09Z",
      5103
     ],
@@ -5498,9 +5494,13 @@
     [
      "2026-12-05T19:11:12Z",
      5063
+    ],
+    [
+     "2026-12-05T20:08:18Z",
+     5060
     ]
    ],
-   "slots": 5063,
+   "slots": 5060,
    "slots_before": 5063,
    "title": "Retail Trader"
   },
@@ -9869,9 +9869,10 @@
    "id": "list_AAABoe5-EDcz8NJf_69EcIgl",
    "location": "Remote",
    "misses": 0,
+   "pay_before": 50.0,
    "posted": "2026-11-18T11:50:01",
    "rate_freq": "hourly",
-   "rate_max": 50.0,
+   "rate_max": 70.0,
    "rate_min": 50.0,
    "reopen_count": 0,
    "slots": 50,
@@ -10615,9 +10616,13 @@
     [
      "2026-12-05T18:12:14Z",
      733
+    ],
+    [
+     "2026-12-05T20:08:18Z",
+     732
     ]
    ],
-   "slots": 733,
+   "slots": 732,
    "title": "Cybersecurity & Reverse Engineering (Must own MacBook)"
   },
   "list_AAABofcbkDgiIuoxe1ZAyZq4": {
@@ -11025,9 +11030,13 @@
     [
      "2026-12-05T15:53:30Z",
      45
+    ],
+    [
+     "2026-12-05T20:08:18Z",
+     44
     ]
    ],
-   "slots": 45,
+   "slots": 44,
    "title": "Rubrics Expert - Generalist"
   },
   "list_AAABoh_5Qv09iivLH2lAzYaF": {
@@ -11139,9 +11148,13 @@
     [
      "2026-12-05T19:11:12Z",
      206
+    ],
+    [
+     "2026-12-05T20:08:18Z",
+     204
     ]
    ],
-   "slots": 206,
+   "slots": 204,
    "title": "Data Science Experts"
   },
   "list_AAABohqflCeyCfOx2dlG4JP0": {
@@ -11174,9 +11187,13 @@
     [
      "2026-12-05T19:11:12Z",
      216
+    ],
+    [
+     "2026-12-05T20:08:18Z",
+     215
     ]
    ],
-   "slots": 216,
+   "slots": 215,
    "title": "Chemical Engineering Experts"
   },
   "list_AAABohql8UZlhtNdgRhBuI4Z": {
@@ -11623,7 +11640,7 @@
    "misses": 0,
    "posted": "2026-12-05T07:46:30",
    "rate_freq": "hourly",
-   "rate_max": 110.0,
+   "rate_max": 90.0,
    "rate_min": 80.0,
    "reopen_count": 0,
    "slots": 3,
