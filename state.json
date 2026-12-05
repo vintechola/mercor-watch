@@ -5416,10 +5416,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-11-29T08:41:27Z",
-     5389
-    ],
-    [
      "2026-11-29T09:37:42Z",
      5388
     ],
@@ -5494,9 +5490,13 @@
     [
      "2026-12-05T06:28:22Z",
      5079
+    ],
+    [
+     "2026-12-05T07:45:52Z",
+     5075
     ]
    ],
-   "slots": 5079,
+   "slots": 5075,
    "slots_before": 5390,
    "title": "Retail Trader"
   },
@@ -10929,9 +10929,13 @@
     [
      "2026-12-05T04:37:57Z",
      48
+    ],
+    [
+     "2026-12-05T07:45:52Z",
+     46
     ]
    ],
-   "slots": 48,
+   "slots": 46,
    "title": "Rubrics Expert - Generalist"
   },
   "list_AAABoh_5Qv09iivLH2lAzYaF": {
@@ -11015,9 +11019,13 @@
     [
      "2026-12-05T01:08:09Z",
      215
+    ],
+    [
+     "2026-12-05T07:45:52Z",
+     214
     ]
    ],
-   "slots": 215,
+   "slots": 214,
    "title": "Data Science Experts"
   },
   "list_AAABohqflCeyCfOx2dlG4JP0": {
