@@ -5420,10 +5420,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-05T01:08:09Z",
-     5103
-    ],
-    [
      "2026-12-05T02:32:44Z",
      5095
     ],
@@ -5498,9 +5494,13 @@
     [
      "2026-12-05T20:08:18Z",
      5060
+    ],
+    [
+     "2026-12-05T20:54:22Z",
+     5057
     ]
    ],
-   "slots": 5060,
+   "slots": 5057,
    "slots_before": 5063,
    "title": "Retail Trader"
   },
@@ -10320,9 +10320,13 @@
     [
      "2026-12-05T16:39:29Z",
      634
+    ],
+    [
+     "2026-12-05T20:54:22Z",
+     633
     ]
    ],
-   "slots": 634,
+   "slots": 633,
    "title": "Audio & Music Production (Must own MacBook)"
   },
   "list_AAABofcbjc-ERYffi41N_LGL": {
@@ -10781,9 +10785,13 @@
     [
      "2026-12-05T19:11:12Z",
      191
+    ],
+    [
+     "2026-12-05T20:54:22Z",
+     190
     ]
    ],
-   "slots": 191,
+   "slots": 190,
    "title": "Higher Education Experts"
   },
   "list_AAABog7vaaMr5nj4ulxCxpG4": {
@@ -11034,9 +11042,13 @@
     [
      "2026-12-05T20:08:18Z",
      44
+    ],
+    [
+     "2026-12-05T20:54:22Z",
+     43
     ]
    ],
-   "slots": 44,
+   "slots": 43,
    "title": "Rubrics Expert - Generalist"
   },
   "list_AAABoh_5Qv09iivLH2lAzYaF": {
