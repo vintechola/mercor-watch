@@ -5416,10 +5416,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-04T19:38:26Z",
-     5147
-    ],
-    [
      "2026-12-04T20:27:51Z",
      5143
     ],
@@ -5494,9 +5490,13 @@
     [
      "2026-12-05T15:10:00Z",
      5077
+    ],
+    [
+     "2026-12-05T15:53:30Z",
+     5074
     ]
    ],
-   "slots": 5077,
+   "slots": 5074,
    "slots_before": 5063,
    "title": "Retail Trader"
   },
@@ -10732,9 +10732,13 @@
     [
      "2026-12-05T15:10:00Z",
      196
+    ],
+    [
+     "2026-12-05T15:53:30Z",
+     195
     ]
    ],
-   "slots": 196,
+   "slots": 195,
    "title": "Higher Education Experts"
   },
   "list_AAABog7vaaMr5nj4ulxCxpG4": {
@@ -10977,9 +10981,13 @@
     [
      "2026-12-05T07:45:52Z",
      46
+    ],
+    [
+     "2026-12-05T15:53:30Z",
+     45
     ]
    ],
-   "slots": 46,
+   "slots": 45,
    "title": "Rubrics Expert - Generalist"
   },
   "list_AAABoh_5Qv09iivLH2lAzYaF": {
@@ -11075,9 +11083,13 @@
     [
      "2026-12-05T09:31:41Z",
      212
+    ],
+    [
+     "2026-12-05T15:53:30Z",
+     211
     ]
    ],
-   "slots": 212,
+   "slots": 211,
    "title": "Data Science Experts"
   },
   "list_AAABohqflCeyCfOx2dlG4JP0": {
@@ -11271,9 +11283,13 @@
     [
      "2026-12-04T18:21:34Z",
      17
+    ],
+    [
+     "2026-12-05T15:53:30Z",
+     16
     ]
    ],
-   "slots": 17,
+   "slots": 16,
    "title": "Finance Expert"
   },
   "list_AAABoji9pVCk3-IwIAJNO6rh": {
