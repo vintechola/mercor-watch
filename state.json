@@ -4558,15 +4558,15 @@
    "title": "Finance Expert"
   },
   "list_AAABoOppU3x5v3XMbLRHP4rK": {
-   "active": true,
+   "active": false,
    "category": "Life, Physical, and Social Science",
-   "closed_at": null,
+   "closed_at": "2026-12-05T09:31:41Z",
    "commitment": "hourly",
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoOppU3x5v3XMbLRHP4rK",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-09-28T23:46:06",
    "rate_freq": "hourly",
    "rate_max": 160.0,
@@ -5416,10 +5416,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-11-29T10:32:17Z",
-     5387
-    ],
-    [
      "2026-11-29T11:27:11Z",
      5384
     ],
@@ -5494,9 +5490,13 @@
     [
      "2026-12-05T08:37:46Z",
      5074
+    ],
+    [
+     "2026-12-05T09:31:41Z",
+     5073
     ]
    ],
-   "slots": 5074,
+   "slots": 5073,
    "slots_before": 5390,
    "title": "Retail Trader"
   },
@@ -10314,9 +10314,13 @@
     [
      "2026-12-04T20:27:51Z",
      928
+    ],
+    [
+     "2026-12-05T09:31:41Z",
+     927
     ]
    ],
-   "slots": 928,
+   "slots": 927,
    "title": "Game Dev, NFT/AR/VR & Game Art (Must own MacBook)"
   },
   "list_AAABofcbjkdYncRWCDxIdJNr": {
@@ -11031,9 +11035,13 @@
     [
      "2026-12-05T08:37:46Z",
      213
+    ],
+    [
+     "2026-12-05T09:31:41Z",
+     212
     ]
    ],
-   "slots": 213,
+   "slots": 212,
    "title": "Data Science Experts"
   },
   "list_AAABohqflCeyCfOx2dlG4JP0": {
