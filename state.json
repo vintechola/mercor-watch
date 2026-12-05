@@ -5416,10 +5416,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-11-28T17:03:08Z",
-     5386
-    ],
-    [
      "2026-11-29T00:40:00Z",
      5388
     ],
@@ -5494,9 +5490,13 @@
     [
      "2026-12-05T02:32:44Z",
      5095
+    ],
+    [
+     "2026-12-05T03:38:57Z",
+     5089
     ]
    ],
-   "slots": 5095,
+   "slots": 5089,
    "slots_before": 5390,
    "title": "Retail Trader"
   },
@@ -10348,10 +10348,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-11-29T00:40:00Z",
-     654
-    ],
-    [
      "2026-11-29T01:55:32Z",
      652
     ],
@@ -10426,9 +10422,13 @@
     [
      "2026-12-04T21:18:28Z",
      585
+    ],
+    [
+     "2026-12-05T03:38:57Z",
+     584
     ]
    ],
-   "slots": 585,
+   "slots": 584,
    "title": "Materials Science, Chemistry & Physics Simulation (Must own MacBook)"
   },
   "list_AAABofcbjoSEjWGfDGRHbLrd": {
@@ -10563,9 +10563,13 @@
     [
      "2026-12-04T23:10:07Z",
      735
+    ],
+    [
+     "2026-12-05T03:38:57Z",
+     734
     ]
    ],
-   "slots": 735,
+   "slots": 734,
    "title": "Cybersecurity & Reverse Engineering (Must own MacBook)"
   },
   "list_AAABofcbkDgiIuoxe1ZAyZq4": {
@@ -10625,9 +10629,13 @@
     [
      "2026-12-04T21:18:28Z",
      905
+    ],
+    [
+     "2026-12-05T03:38:57Z",
+     904
     ]
    ],
-   "slots": 905,
+   "slots": 904,
    "title": "Architecture, Landscape & Interior / Trade Show Design (Must own MacBook)"
   },
   "list_AAABofvfl94SAaye36JOwo-t": {
@@ -10909,9 +10917,13 @@
     [
      "2026-11-29T15:10:25Z",
      51
+    ],
+    [
+     "2026-12-05T03:38:57Z",
+     49
     ]
    ],
-   "slots": 51,
+   "slots": 49,
    "title": "Rubrics Expert - Generalist"
   },
   "list_AAABoh_5Qv09iivLH2lAzYaF": {
