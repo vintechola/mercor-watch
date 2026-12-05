@@ -1601,9 +1601,13 @@
     [
      "2026-12-05T02:32:44Z",
      218
+    ],
+    [
+     "2026-12-05T19:11:12Z",
+     217
     ]
    ],
-   "slots": 218,
+   "slots": 217,
    "title": "Public Health Expert"
   },
   "list_AAABnbZyA4_gXfJsVdJPW44R": {
@@ -5416,10 +5420,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-04T23:10:07Z",
-     5112
-    ],
-    [
      "2026-12-04T23:59:15Z",
      5109
     ],
@@ -5494,9 +5494,13 @@
     [
      "2026-12-05T18:12:14Z",
      5066
+    ],
+    [
+     "2026-12-05T19:11:12Z",
+     5063
     ]
    ],
-   "slots": 5066,
+   "slots": 5063,
    "slots_before": 5063,
    "title": "Retail Trader"
   },
@@ -10768,9 +10772,13 @@
     [
      "2026-12-05T18:12:14Z",
      192
+    ],
+    [
+     "2026-12-05T19:11:12Z",
+     191
     ]
    ],
-   "slots": 192,
+   "slots": 191,
    "title": "Higher Education Experts"
   },
   "list_AAABog7vaaMr5nj4ulxCxpG4": {
@@ -11127,9 +11135,13 @@
     [
      "2026-12-05T18:12:14Z",
      209
+    ],
+    [
+     "2026-12-05T19:11:12Z",
+     206
     ]
    ],
-   "slots": 209,
+   "slots": 206,
    "title": "Data Science Experts"
   },
   "list_AAABohqflCeyCfOx2dlG4JP0": {
@@ -11158,9 +11170,13 @@
     [
      "2026-12-05T15:10:00Z",
      217
+    ],
+    [
+     "2026-12-05T19:11:12Z",
+     216
     ]
    ],
-   "slots": 217,
+   "slots": 216,
    "title": "Chemical Engineering Experts"
   },
   "list_AAABohql8UZlhtNdgRhBuI4Z": {
@@ -11607,8 +11623,8 @@
    "misses": 0,
    "posted": "2026-12-05T07:46:30",
    "rate_freq": "hourly",
-   "rate_max": 120.0,
-   "rate_min": 100.0,
+   "rate_max": 110.0,
+   "rate_min": 80.0,
    "reopen_count": 0,
    "slots": 3,
    "title": "Geophysics Expert — Mineral Exploration Geophysicist"
