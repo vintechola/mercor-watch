@@ -4566,7 +4566,7 @@
    "id": "list_AAABoOppU3x5v3XMbLRHP4rK",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-09-28T23:46:06",
    "rate_freq": "hourly",
    "rate_max": 160.0,
@@ -5416,10 +5416,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-11-29T09:37:42Z",
-     5388
-    ],
-    [
      "2026-11-29T10:32:17Z",
      5387
     ],
@@ -5494,9 +5490,13 @@
     [
      "2026-12-05T07:45:52Z",
      5075
+    ],
+    [
+     "2026-12-05T08:37:46Z",
+     5074
     ]
    ],
-   "slots": 5075,
+   "slots": 5074,
    "slots_before": 5390,
    "title": "Retail Trader"
   },
@@ -10352,10 +10352,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-11-29T02:44:59Z",
-     651
-    ],
-    [
      "2026-11-29T07:52:05Z",
      650
     ],
@@ -10430,9 +10426,13 @@
     [
      "2026-12-05T05:33:37Z",
      583
+    ],
+    [
+     "2026-12-05T08:37:46Z",
+     581
     ]
    ],
-   "slots": 583,
+   "slots": 581,
    "title": "Materials Science, Chemistry & Physics Simulation (Must own MacBook)"
   },
   "list_AAABofcbjoSEjWGfDGRHbLrd": {
@@ -10637,9 +10637,13 @@
     [
      "2026-12-05T03:38:57Z",
      904
+    ],
+    [
+     "2026-12-05T08:37:46Z",
+     903
     ]
    ],
-   "slots": 904,
+   "slots": 903,
    "title": "Architecture, Landscape & Interior / Trade Show Design (Must own MacBook)"
   },
   "list_AAABofvfl94SAaye36JOwo-t": {
@@ -11023,9 +11027,13 @@
     [
      "2026-12-05T07:45:52Z",
      214
+    ],
+    [
+     "2026-12-05T08:37:46Z",
+     213
     ]
    ],
-   "slots": 214,
+   "slots": 213,
    "title": "Data Science Experts"
   },
   "list_AAABohqflCeyCfOx2dlG4JP0": {
