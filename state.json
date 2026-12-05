@@ -5416,10 +5416,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-04T17:23:28Z",
-     5154
-    ],
-    [
      "2026-12-04T19:38:26Z",
      5147
     ],
@@ -5494,10 +5490,14 @@
     [
      "2026-12-05T14:27:31Z",
      5063
+    ],
+    [
+     "2026-12-05T15:10:00Z",
+     5077
     ]
    ],
-   "slots": 5063,
-   "slots_before": 5390,
+   "slots": 5077,
+   "slots_before": 5063,
    "title": "Retail Trader"
   },
   "list_AAABoWtv330pzH8496dGyKTt": {
@@ -10728,9 +10728,13 @@
     [
      "2026-12-05T14:27:31Z",
      198
+    ],
+    [
+     "2026-12-05T15:10:00Z",
+     196
     ]
    ],
-   "slots": 198,
+   "slots": 196,
    "title": "Higher Education Experts"
   },
   "list_AAABog7vaaMr5nj4ulxCxpG4": {
@@ -11098,9 +11102,13 @@
     [
      "2026-12-05T05:33:37Z",
      218
+    ],
+    [
+     "2026-12-05T15:10:00Z",
+     217
     ]
    ],
-   "slots": 218,
+   "slots": 217,
    "title": "Chemical Engineering Experts"
   },
   "list_AAABohql8UZlhtNdgRhBuI4Z": {
