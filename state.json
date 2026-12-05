@@ -5420,10 +5420,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-05T02:32:44Z",
-     5095
-    ],
-    [
      "2026-12-05T03:38:57Z",
      5089
     ],
@@ -5498,9 +5494,13 @@
     [
      "2026-12-05T20:54:22Z",
      5057
+    ],
+    [
+     "2026-12-05T21:36:44Z",
+     5054
     ]
    ],
-   "slots": 5057,
+   "slots": 5054,
    "slots_before": 5063,
    "title": "Retail Trader"
   },
@@ -10324,9 +10324,13 @@
     [
      "2026-12-05T20:54:22Z",
      633
+    ],
+    [
+     "2026-12-05T21:36:44Z",
+     632
     ]
    ],
-   "slots": 633,
+   "slots": 632,
    "title": "Audio & Music Production (Must own MacBook)"
   },
   "list_AAABofcbjc-ERYffi41N_LGL": {
@@ -11046,9 +11050,13 @@
     [
      "2026-12-05T20:54:22Z",
      43
+    ],
+    [
+     "2026-12-05T21:36:44Z",
+     42
     ]
    ],
-   "slots": 43,
+   "slots": 42,
    "title": "Rubrics Expert - Generalist"
   },
   "list_AAABoh_5Qv09iivLH2lAzYaF": {
@@ -11483,9 +11491,13 @@
     [
      "2026-12-05T02:32:44Z",
      97
+    ],
+    [
+     "2026-12-05T21:36:44Z",
+     95
     ]
    ],
-   "slots": 97,
+   "slots": 95,
    "title": "M&A Transaction Expert"
   },
   "list_AAABojpFe6G80y4H_-lPTrhv": {
