@@ -1605,9 +1605,13 @@
     [
      "2026-12-05T19:11:12Z",
      217
+    ],
+    [
+     "2026-12-05T22:23:44Z",
+     215
     ]
    ],
-   "slots": 217,
+   "slots": 215,
    "title": "Public Health Expert"
   },
   "list_AAABnbZyA4_gXfJsVdJPW44R": {
@@ -10270,7 +10274,7 @@
    "first_seen": "2026-12-04T17:23:28Z",
    "id": "list_AAABofcbjXJZRlgupLdGTpgP",
    "location": "Remote",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-20T03:59:00",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -10363,9 +10367,13 @@
     [
      "2026-12-05T18:12:14Z",
      929
+    ],
+    [
+     "2026-12-05T22:23:44Z",
+     619
     ]
    ],
-   "slots": 929,
+   "slots": 619,
    "title": "Game Dev, NFT/AR/VR & Game Art (Must own MacBook)"
   },
   "list_AAABofcbjkdYncRWCDxIdJNr": {
@@ -10382,7 +10390,13 @@
    "rate_max": 140.0,
    "rate_min": 40.0,
    "reopen_count": 0,
-   "slots": 999,
+   "slot_hist": [
+    [
+     "2026-12-05T22:23:44Z",
+     952
+    ]
+   ],
+   "slots": 952,
    "title": "Quantum Computing (Algorithms, Error Correction, Circuits & Control) (Must own MacBook)"
   },
   "list_AAABofcbjnbKOW0Z6fBLnYxd": {
@@ -10393,7 +10407,7 @@
    "first_seen": "2026-11-28T20:17:02Z",
    "id": "list_AAABofcbjnbKOW0Z6fBLnYxd",
    "location": "Remote",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-20T03:59:00",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -10506,9 +10520,13 @@
     [
      "2026-12-04T17:23:28Z",
      988
+    ],
+    [
+     "2026-12-05T22:23:44Z",
+     676
     ]
    ],
-   "slots": 988,
+   "slots": 676,
    "title": "Chip Design (EDA, RTL, Analog & FPGA) (Must own MacBook)"
   },
   "list_AAABofcbjuntVWHUFgxC7bY2": {
@@ -10529,9 +10547,13 @@
     [
      "2026-12-04T20:27:51Z",
      988
+    ],
+    [
+     "2026-12-05T22:23:44Z",
+     842
     ]
    ],
-   "slots": 988,
+   "slots": 842,
    "title": "Product Design & 3D Rendering (Must own MacBook)"
   },
   "list_AAABofcbjzd6DwS3GRRA0bcA": {
@@ -10542,7 +10564,7 @@
    "first_seen": "2026-11-28T20:17:02Z",
    "id": "list_AAABofcbjzd6DwS3GRRA0bcA",
    "location": "Remote",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-20T03:59:00",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -10659,9 +10681,13 @@
     [
      "2026-12-05T02:32:44Z",
      990
+    ],
+    [
+     "2026-12-05T22:23:44Z",
+     850
     ]
    ],
-   "slots": 990,
+   "slots": 850,
    "title": "Astrophysics, High-Energy Physics & Plasma / Fluids (Must own MacBook)"
   },
   "list_AAABofcigrTn7JN3rd9MdKRV": {
@@ -10706,9 +10732,13 @@
     [
      "2026-12-05T18:12:14Z",
      901
+    ],
+    [
+     "2026-12-05T22:23:44Z",
+     429
     ]
    ],
-   "slots": 901,
+   "slots": 429,
    "title": "Architecture, Landscape & Interior / Trade Show Design (Must own MacBook)"
   },
   "list_AAABofvfl94SAaye36JOwo-t": {
@@ -10793,9 +10823,13 @@
     [
      "2026-12-05T20:54:22Z",
      190
+    ],
+    [
+     "2026-12-05T22:23:44Z",
+     187
     ]
    ],
-   "slots": 190,
+   "slots": 187,
    "title": "Higher Education Experts"
   },
   "list_AAABog7vaaMr5nj4ulxCxpG4": {
