@@ -5416,10 +5416,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-11-29T04:48:05Z",
-     5389
-    ],
-    [
      "2026-11-29T07:52:05Z",
      5388
     ],
@@ -5494,9 +5490,13 @@
     [
      "2026-12-05T04:37:57Z",
      5086
+    ],
+    [
+     "2026-12-05T05:33:37Z",
+     5082
     ]
    ],
-   "slots": 5086,
+   "slots": 5082,
    "slots_before": 5390,
    "title": "Retail Trader"
   },
@@ -10287,9 +10287,13 @@
     [
      "2026-12-05T02:32:44Z",
      640
+    ],
+    [
+     "2026-12-05T05:33:37Z",
+     639
     ]
    ],
-   "slots": 640,
+   "slots": 639,
    "title": "Audio & Music Production (Must own MacBook)"
   },
   "list_AAABofcbjc-ERYffi41N_LGL": {
@@ -10347,10 +10351,6 @@
    "rate_min": 40.0,
    "reopen_count": 0,
    "slot_hist": [
-    [
-     "2026-11-29T01:55:32Z",
-     652
-    ],
     [
      "2026-11-29T02:44:59Z",
      651
@@ -10426,9 +10426,13 @@
     [
      "2026-12-05T03:38:57Z",
      584
+    ],
+    [
+     "2026-12-05T05:33:37Z",
+     583
     ]
    ],
-   "slots": 584,
+   "slots": 583,
    "title": "Materials Science, Chemistry & Physics Simulation (Must own MacBook)"
   },
   "list_AAABofcbjoSEjWGfDGRHbLrd": {
@@ -11034,9 +11038,13 @@
     [
      "2026-12-04T19:38:26Z",
      219
+    ],
+    [
+     "2026-12-05T05:33:37Z",
+     218
     ]
    ],
-   "slots": 219,
+   "slots": 218,
    "title": "Chemical Engineering Experts"
   },
   "list_AAABohql8UZlhtNdgRhBuI4Z": {
