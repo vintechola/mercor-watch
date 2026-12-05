@@ -5416,10 +5416,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-04T21:18:28Z",
-     5136
-    ],
-    [
      "2026-12-04T22:12:52Z",
      5120
     ],
@@ -5494,9 +5490,13 @@
     [
      "2026-12-05T16:39:29Z",
      5073
+    ],
+    [
+     "2026-12-05T17:27:59Z",
+     5070
     ]
    ],
-   "slots": 5073,
+   "slots": 5070,
    "slots_before": 5063,
    "title": "Retail Trader"
   },
@@ -10338,9 +10338,13 @@
     [
      "2026-12-05T09:31:41Z",
      927
+    ],
+    [
+     "2026-12-05T17:27:59Z",
+     928
     ]
    ],
-   "slots": 927,
+   "slots": 928,
    "title": "Game Dev, NFT/AR/VR & Game Art (Must own MacBook)"
   },
   "list_AAABofcbjkdYncRWCDxIdJNr": {
@@ -11095,9 +11099,13 @@
     [
      "2026-12-05T15:53:30Z",
      211
+    ],
+    [
+     "2026-12-05T17:27:59Z",
+     210
     ]
    ],
-   "slots": 211,
+   "slots": 210,
    "title": "Data Science Experts"
   },
   "list_AAABohqflCeyCfOx2dlG4JP0": {
