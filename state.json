@@ -211,9 +211,13 @@
     [
      "2026-11-28T21:03:58Z",
      28
+    ],
+    [
+     "2026-12-05T01:08:09Z",
+     26
     ]
    ],
-   "slots": 28,
+   "slots": 26,
    "title": "Sales and Marketing Expert"
   },
   "list_AAABn6TCgs826CBSyVRP6L2k": {
@@ -5404,10 +5408,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-11-28T15:24:19Z",
-     5389
-    ],
-    [
      "2026-11-28T16:15:26Z",
      5387
     ],
@@ -5482,9 +5482,13 @@
     [
      "2026-12-04T23:59:15Z",
      5109
+    ],
+    [
+     "2026-12-05T01:08:09Z",
+     5103
     ]
    ],
-   "slots": 5109,
+   "slots": 5103,
    "slots_before": 5390,
    "title": "Retail Trader"
   },
@@ -10267,9 +10271,13 @@
     [
      "2026-12-04T22:12:52Z",
      642
+    ],
+    [
+     "2026-12-05T01:08:09Z",
+     641
     ]
    ],
-   "slots": 642,
+   "slots": 641,
    "title": "Audio & Music Production (Must own MacBook)"
   },
   "list_AAABofcbjc-ERYffi41N_LGL": {
@@ -10662,7 +10670,7 @@
    "id": "list_AAABog7vaaMr5nj4ulxCxpG4",
    "location": null,
    "low_alerted": true,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-24T19:01:41",
    "rate_freq": "hourly",
    "rate_max": 60.0,
@@ -10963,9 +10971,13 @@
     [
      "2026-12-04T23:59:15Z",
      216
+    ],
+    [
+     "2026-12-05T01:08:09Z",
+     215
     ]
    ],
-   "slots": 216,
+   "slots": 215,
    "title": "Data Science Experts"
   },
   "list_AAABohqflCeyCfOx2dlG4JP0": {
