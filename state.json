@@ -2267,9 +2267,13 @@
     [
      "2026-12-04T17:23:28Z",
      51
+    ],
+    [
+     "2026-12-06T18:09:02Z",
+     50
     ]
    ],
-   "slots": 51,
+   "slots": 50,
    "slots_before": 33,
    "title": "Music Production Expert - Greek"
   },
@@ -11771,6 +11775,40 @@
    "reopen_count": 0,
    "slots": 3,
    "title": "Geophysics Expert — Mineral Exploration Geophysicist"
+  },
+  "list_AAABoke9AO-GUfXFyONDeJGR": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "hourly",
+   "first_seen": "2026-12-06T18:09:02Z",
+   "id": "list_AAABoke9AO-GUfXFyONDeJGR",
+   "location": "Remote",
+   "misses": 0,
+   "posted": "2026-12-05T19:44:59",
+   "rate_freq": "hourly",
+   "rate_max": 150.0,
+   "rate_min": 150.0,
+   "reopen_count": 0,
+   "slots": 3,
+   "title": "Private Credit Investment Professional (Senior Associate / VP)"
+  },
+  "list_AAABoke9JTRBGLMNp4dHn4wj": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "hourly",
+   "first_seen": "2026-12-06T18:09:02Z",
+   "id": "list_AAABoke9JTRBGLMNp4dHn4wj",
+   "location": "Remote",
+   "misses": 0,
+   "posted": "2026-12-05T19:45:08",
+   "rate_freq": "hourly",
+   "rate_max": 150.0,
+   "rate_min": 150.0,
+   "reopen_count": 0,
+   "slots": 1,
+   "title": "Net Lease & Sale-Leaseback Investment Professional (Senior Associate / VP)"
   }
  }
 }
