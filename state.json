@@ -5428,10 +5428,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-05T20:08:18Z",
-     5060
-    ],
-    [
      "2026-12-05T20:54:22Z",
      5057
     ],
@@ -5506,9 +5502,13 @@
     [
      "2026-12-06T15:02:10Z",
      5046
+    ],
+    [
+     "2026-12-06T15:49:19Z",
+     5042
     ]
    ],
-   "slots": 5046,
+   "slots": 5042,
    "slots_before": 5039,
    "title": "Retail Trader"
   },
@@ -11464,9 +11464,13 @@
     [
      "2026-12-06T07:58:44Z",
      14
+    ],
+    [
+     "2026-12-06T15:49:19Z",
+     13
     ]
    ],
-   "slots": 14,
+   "slots": 13,
    "title": "Finance Expert"
   },
   "list_AAABoji9pVCk3-IwIAJNO6rh": {
@@ -11550,7 +11554,13 @@
    "rate_max": 200.0,
    "rate_min": 200.0,
    "reopen_count": 0,
-   "slots": 100,
+   "slot_hist": [
+    [
+     "2026-12-06T15:49:19Z",
+     99
+    ]
+   ],
+   "slots": 99,
    "title": "Deal Desk & Revenue Operations Expert"
   },
   "list_AAABojjquXzJTqjkjn9BJq65": {
