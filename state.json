@@ -1580,14 +1580,14 @@
    "title": "Applied Health & Medicine Benchmark Specialist"
   },
   "list_AAABnbZvN90BjMOYKy1PJ6Q2": {
-   "active": true,
+   "active": false,
    "category": "Life, Physical, and Social Science",
-   "closed_at": null,
+   "closed_at": "2026-12-06T09:36:59Z",
    "commitment": "part-time",
    "first_seen": "2026-11-27T02:46:10Z",
    "id": "list_AAABnbZvN90BjMOYKy1PJ6Q2",
    "location": "Remote",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-04-22T18:23:55",
    "rate_freq": "one-time",
    "rate_max": 1450.0,
@@ -5424,10 +5424,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-05T15:10:00Z",
-     5077
-    ],
-    [
      "2026-12-05T15:53:30Z",
      5074
     ],
@@ -5502,9 +5498,13 @@
     [
      "2026-12-06T08:44:26Z",
      5041
+    ],
+    [
+     "2026-12-06T09:36:59Z",
+     5040
     ]
    ],
-   "slots": 5041,
+   "slots": 5040,
    "slots_before": 5037,
    "title": "Retail Trader"
   },
@@ -10742,14 +10742,14 @@
    "title": "Architecture, Landscape & Interior / Trade Show Design (Must own MacBook)"
   },
   "list_AAABofvfl94SAaye36JOwo-t": {
-   "active": true,
+   "active": false,
    "category": "Life, Physical, and Social Science",
-   "closed_at": null,
+   "closed_at": "2026-12-06T09:36:59Z",
    "commitment": "hourly",
    "first_seen": "2026-11-24T18:27:13Z",
    "id": "list_AAABofvfl94SAaye36JOwo-t",
    "location": "Remote",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-21T02:11:37",
    "rate_freq": "hourly",
    "rate_max": 130.0,
@@ -11127,14 +11127,14 @@
    "title": "Rubrics Expert - Technology & Software"
   },
   "list_AAABohp62k1gc8ue349JLqQK": {
-   "active": true,
+   "active": false,
    "category": "Finance",
-   "closed_at": null,
+   "closed_at": "2026-12-06T09:36:59Z",
    "commitment": "hourly",
    "first_seen": "2026-12-04T17:23:28Z",
    "id": "list_AAABohp62k1gc8ue349JLqQK",
    "location": "Remote",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-27T00:49:49",
    "rate_freq": "hourly",
    "rate_max": 95.0,
@@ -11144,14 +11144,14 @@
    "title": "Insurance Experts"
   },
   "list_AAABohqRvG_8qkyx0blHU7zI": {
-   "active": true,
+   "active": false,
    "category": "Finance",
-   "closed_at": null,
+   "closed_at": "2026-12-06T09:36:59Z",
    "commitment": "hourly",
    "first_seen": "2026-11-27T02:46:10Z",
    "id": "list_AAABohqRvG_8qkyx0blHU7zI",
    "location": "Remote",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-27T01:14:48",
    "rate_freq": "hourly",
    "rate_max": 150.0,
@@ -11161,14 +11161,14 @@
    "title": "Investment Banking Experts"
   },
   "list_AAABohqcDWwaXV8VM_tDTpZR": {
-   "active": true,
+   "active": false,
    "category": "Data Analysis",
-   "closed_at": null,
+   "closed_at": "2026-12-06T09:36:59Z",
    "commitment": "hourly",
    "first_seen": "2026-11-27T02:46:10Z",
    "id": "list_AAABohqcDWwaXV8VM_tDTpZR",
    "location": "Remote",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-27T01:26:04",
    "rate_freq": "hourly",
    "rate_max": 120.0,
@@ -11232,14 +11232,14 @@
    "title": "Data Science Experts"
   },
   "list_AAABohqflCeyCfOx2dlG4JP0": {
-   "active": true,
+   "active": false,
    "category": "Other Engineering",
-   "closed_at": null,
+   "closed_at": "2026-12-06T09:36:59Z",
    "commitment": "hourly",
    "first_seen": "2026-11-27T02:46:10Z",
    "id": "list_AAABohqflCeyCfOx2dlG4JP0",
    "location": "Remote",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-27T01:29:55",
    "rate_freq": "hourly",
    "rate_max": 105.0,
