@@ -1587,7 +1587,7 @@
    "first_seen": "2026-11-27T02:46:10Z",
    "id": "list_AAABnbZvN90BjMOYKy1PJ6Q2",
    "location": "Remote",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-04-22T18:23:55",
    "rate_freq": "one-time",
    "rate_max": 1450.0,
@@ -5424,10 +5424,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-05T14:27:31Z",
-     5063
-    ],
-    [
      "2026-12-05T15:10:00Z",
      5077
     ],
@@ -5502,10 +5498,14 @@
     [
      "2026-12-06T07:58:44Z",
      5037
+    ],
+    [
+     "2026-12-06T08:44:26Z",
+     5041
     ]
    ],
-   "slots": 5037,
-   "slots_before": 5049,
+   "slots": 5041,
+   "slots_before": 5037,
    "title": "Retail Trader"
   },
   "list_AAABoWtv330pzH8496dGyKTt": {
@@ -10749,7 +10749,7 @@
    "first_seen": "2026-11-24T18:27:13Z",
    "id": "list_AAABofvfl94SAaye36JOwo-t",
    "location": "Remote",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-21T02:11:37",
    "rate_freq": "hourly",
    "rate_max": 130.0,
@@ -11134,7 +11134,7 @@
    "first_seen": "2026-12-04T17:23:28Z",
    "id": "list_AAABohp62k1gc8ue349JLqQK",
    "location": "Remote",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-27T00:49:49",
    "rate_freq": "hourly",
    "rate_max": 95.0,
@@ -11151,7 +11151,7 @@
    "first_seen": "2026-11-27T02:46:10Z",
    "id": "list_AAABohqRvG_8qkyx0blHU7zI",
    "location": "Remote",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-27T01:14:48",
    "rate_freq": "hourly",
    "rate_max": 150.0,
@@ -11168,7 +11168,7 @@
    "first_seen": "2026-11-27T02:46:10Z",
    "id": "list_AAABohqcDWwaXV8VM_tDTpZR",
    "location": "Remote",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-27T01:26:04",
    "rate_freq": "hourly",
    "rate_max": 120.0,
@@ -11239,7 +11239,7 @@
    "first_seen": "2026-11-27T02:46:10Z",
    "id": "list_AAABohqflCeyCfOx2dlG4JP0",
    "location": "Remote",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-27T01:29:55",
    "rate_freq": "hourly",
    "rate_max": 105.0,
@@ -11571,9 +11571,13 @@
     [
      "2026-12-05T21:36:44Z",
      95
+    ],
+    [
+     "2026-12-06T08:44:26Z",
+     94
     ]
    ],
-   "slots": 95,
+   "slots": 94,
    "title": "M&A Transaction Expert"
   },
   "list_AAABojpFe6G80y4H_-lPTrhv": {
