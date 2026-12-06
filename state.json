@@ -5424,10 +5424,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-05T07:45:52Z",
-     5075
-    ],
-    [
      "2026-12-05T08:37:46Z",
      5074
     ],
@@ -5502,9 +5498,13 @@
     [
      "2026-12-06T01:52:50Z",
      5053
+    ],
+    [
+     "2026-12-06T02:43:54Z",
+     5052
     ]
    ],
-   "slots": 5053,
+   "slots": 5052,
    "slots_before": 5049,
    "title": "Retail Trader"
   },
@@ -10757,10 +10757,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-04T18:21:34Z",
-     216
-    ],
-    [
      "2026-12-04T19:38:26Z",
      213
     ],
@@ -10835,9 +10831,13 @@
     [
      "2026-12-06T01:52:50Z",
      185
+    ],
+    [
+     "2026-12-06T02:43:54Z",
+     183
     ]
    ],
-   "slots": 185,
+   "slots": 183,
    "title": "Higher Education Experts"
   },
   "list_AAABog7vaaMr5nj4ulxCxpG4": {
@@ -11043,14 +11043,14 @@
    "title": "Rubrics Expert - Legal"
   },
   "list_AAABoh_5IzK-FjrYsTBDUpmc": {
-   "active": true,
+   "active": false,
    "category": "Miscellaneous",
-   "closed_at": null,
+   "closed_at": "2026-12-06T02:43:54Z",
    "commitment": "hourly",
    "first_seen": "2026-11-28T05:26:30Z",
    "id": "list_AAABoh_5IzK-FjrYsTBDUpmc",
    "location": "Remote",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-28T02:25:51",
    "rate_freq": "hourly",
    "rate_max": 110.0,
@@ -11400,9 +11400,13 @@
     [
      "2026-12-06T01:52:50Z",
      16
+    ],
+    [
+     "2026-12-06T02:43:54Z",
+     15
     ]
    ],
-   "slots": 16,
+   "slots": 15,
    "title": "Senior Product Evaluation Panelist – Enterprise/B2B Software (Pilot)"
   },
   "list_AAABojhKgTYwwN0ACipF7oQa": {
