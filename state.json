@@ -5440,10 +5440,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-06T06:40:39Z",
-     5039
-    ],
-    [
      "2026-12-06T07:58:44Z",
      5037
     ],
@@ -5518,9 +5514,13 @@
     [
      "2026-12-07T00:29:00Z",
      5018
+    ],
+    [
+     "2026-12-07T01:53:26Z",
+     5017
     ]
    ],
-   "slots": 5018,
+   "slots": 5017,
    "slots_before": 5039,
    "title": "Retail Trader"
   },
@@ -10760,9 +10760,13 @@
     [
      "2026-12-06T22:59:56Z",
      427
+    ],
+    [
+     "2026-12-07T01:53:26Z",
+     426
     ]
    ],
-   "slots": 427,
+   "slots": 426,
    "title": "Architecture, Landscape & Interior / Trade Show Design (Must own MacBook)"
   },
   "list_AAABofvfl94SAaye36JOwo-t": {
@@ -11621,9 +11625,13 @@
     [
      "2026-12-06T08:44:26Z",
      94
+    ],
+    [
+     "2026-12-07T01:53:26Z",
+     93
     ]
    ],
-   "slots": 94,
+   "slots": 93,
    "title": "M&A Transaction Expert"
   },
   "list_AAABojpFe6G80y4H_-lPTrhv": {
