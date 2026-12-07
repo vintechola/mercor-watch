@@ -5440,10 +5440,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-06T07:58:44Z",
-     5037
-    ],
-    [
      "2026-12-06T08:44:26Z",
      5041
     ],
@@ -5518,9 +5514,13 @@
     [
      "2026-12-07T01:53:26Z",
      5017
+    ],
+    [
+     "2026-12-07T02:49:56Z",
+     5016
     ]
    ],
-   "slots": 5017,
+   "slots": 5016,
    "slots_before": 5039,
    "title": "Retail Trader"
   },
@@ -6251,9 +6251,13 @@
     [
      "2026-12-04T17:23:28Z",
      18
+    ],
+    [
+     "2026-12-07T02:49:56Z",
+     17
     ]
    ],
-   "slots": 18,
+   "slots": 17,
    "title": "General Surgeon"
   },
   "list_AAABoWtwjZ8YPP1X8zpPf7U3": {
@@ -9743,7 +9747,7 @@
    "first_seen": "2026-11-14T07:49:59Z",
    "id": "list_AAABodjkhcin__KeNFZHg54O",
    "location": "Remote (US)",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-14T07:10:18",
    "rate_freq": "hourly",
    "rate_max": 125.0,
@@ -11550,9 +11554,13 @@
     [
      "2026-12-05T04:37:57Z",
      97
+    ],
+    [
+     "2026-12-07T02:49:56Z",
+     96
     ]
    ],
-   "slots": 97,
+   "slots": 96,
    "title": "Corporate Accounting Expert"
   },
   "list_AAABojjortkfAWE3swBGSLEm": {
