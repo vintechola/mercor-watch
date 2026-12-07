@@ -7088,14 +7088,14 @@
    "title": "Senior Software Engineer, Backend (Node.js, TypeScript, Rust)"
   },
   "list_AAABoYQqZfrpr7vPO4JFA62D": {
-   "active": true,
+   "active": false,
    "category": "Business Operations",
-   "closed_at": null,
+   "closed_at": "2026-12-07T10:26:33Z",
    "commitment": "hourly",
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoYQqZfrpr7vPO4JFA62D",
    "location": "Remote",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-10-28T20:18:54",
    "rate_freq": "hourly",
    "rate_max": 350.0,
@@ -7105,14 +7105,14 @@
    "title": "Luxury Automotive Strategy Expert"
   },
   "list_AAABoYr34sDSXamCPtFMIrdv": {
-   "active": true,
+   "active": false,
    "category": null,
-   "closed_at": null,
+   "closed_at": "2026-12-07T10:26:33Z",
    "commitment": "hourly",
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoYr34sDSXamCPtFMIrdv",
    "location": "Remote (United States)",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-10-30T04:01:04",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -7122,14 +7122,14 @@
    "title": "Mathematics Domain Expert"
   },
   "list_AAABoYr3SG3-4yi5ct9Bgp3k": {
-   "active": true,
+   "active": false,
    "category": null,
-   "closed_at": null,
+   "closed_at": "2026-12-07T10:26:33Z",
    "commitment": "hourly",
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoYr3SG3-4yi5ct9Bgp3k",
    "location": "Remote (United States)",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-10-30T04:00:24",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -7139,14 +7139,14 @@
    "title": "Physics Domain Expert"
   },
   "list_AAABoYr3mMPdrm41A5tHTK36": {
-   "active": true,
+   "active": false,
    "category": null,
-   "closed_at": null,
+   "closed_at": "2026-12-07T10:26:33Z",
    "commitment": "hourly",
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoYr3mMPdrm41A5tHTK36",
    "location": "Remote (United States)",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-10-30T04:00:45",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -7156,14 +7156,14 @@
    "title": "Chemistry Domain Expert"
   },
   "list_AAABoYr3vuO4cXwvq0FKEZxq": {
-   "active": true,
+   "active": false,
    "category": null,
-   "closed_at": null,
+   "closed_at": "2026-12-07T10:26:33Z",
    "commitment": "hourly",
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoYr3vuO4cXwvq0FKEZxq",
    "location": "Remote (United States)",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-10-30T04:00:55",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -9925,15 +9925,15 @@
    "title": "Voice Actor: CX Agent Voice Cloning (Dutch)"
   },
   "list_AAABoeIksoinQkS__UxOZ7G1": {
-   "active": true,
+   "active": false,
    "category": "Data Analysis",
-   "closed_at": null,
+   "closed_at": "2026-12-07T10:26:33Z",
    "commitment": "hourly",
    "first_seen": "2026-11-16T09:23:58Z",
    "id": "list_AAABoeIksoinQkS__UxOZ7G1",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-16T02:16:58",
    "rate_freq": "hourly",
    "rate_max": 75.0,
@@ -9981,14 +9981,14 @@
    "title": "AI Evaluation Rubric Reviewer"
   },
   "list_AAABoeaZZ5aPp9cXNF9DVrUb": {
-   "active": true,
+   "active": false,
    "category": "Miscellaneous",
-   "closed_at": null,
+   "closed_at": "2026-12-07T10:26:33Z",
    "commitment": "hourly",
    "first_seen": "2026-11-17T00:04:17Z",
    "id": "list_AAABoeaZZ5aPp9cXNF9DVrUb",
    "location": "Remote",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-16T23:02:55",
    "rate_freq": "hourly",
    "rate_max": 85.0,
@@ -11584,9 +11584,13 @@
     [
      "2026-12-07T02:49:56Z",
      96
+    ],
+    [
+     "2026-12-07T10:26:33Z",
+     95
     ]
    ],
-   "slots": 96,
+   "slots": 95,
    "title": "Corporate Accounting Expert"
   },
   "list_AAABojjortkfAWE3swBGSLEm": {
