@@ -5470,10 +5470,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-06T22:15:20Z",
-     5027
-    ],
-    [
      "2026-12-06T22:59:56Z",
      5024
     ],
@@ -5548,9 +5544,13 @@
     [
      "2026-12-07T21:28:08Z",
      4980
+    ],
+    [
+     "2026-12-07T22:31:01Z",
+     4972
     ]
    ],
-   "slots": 4980,
+   "slots": 4972,
    "slots_before": 5039,
    "title": "Retail Trader"
   },
@@ -10441,9 +10441,13 @@
     [
      "2026-12-07T17:54:02Z",
      620
+    ],
+    [
+     "2026-12-07T22:31:01Z",
+     621
     ]
    ],
-   "slots": 620,
+   "slots": 621,
    "title": "Game Dev, NFT/AR/VR & Game Art (Must own MacBook)"
   },
   "list_AAABofcbjkdYncRWCDxIdJNr": {
@@ -10637,9 +10641,13 @@
     [
      "2026-12-07T17:54:02Z",
      844
+    ],
+    [
+     "2026-12-07T22:31:01Z",
+     845
     ]
    ],
-   "slots": 844,
+   "slots": 845,
    "title": "Product Design & 3D Rendering (Must own MacBook)"
   },
   "list_AAABofcbjzd6DwS3GRRA0bcA": {
@@ -11507,9 +11515,13 @@
     [
      "2026-12-07T14:55:11Z",
      45
+    ],
+    [
+     "2026-12-07T22:31:01Z",
+     37
     ]
    ],
-   "slots": 45,
+   "slots": 37,
    "title": "Professional Video Editor"
   },
   "list_AAABojhC4wmMY7LH4qBA9JFT": {
