@@ -5470,10 +5470,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-06T21:25:54Z",
-     5031
-    ],
-    [
      "2026-12-06T22:15:20Z",
      5027
     ],
@@ -5548,9 +5544,13 @@
     [
      "2026-12-07T20:25:35Z",
      4983
+    ],
+    [
+     "2026-12-07T21:28:08Z",
+     4980
     ]
    ],
-   "slots": 4983,
+   "slots": 4980,
    "slots_before": 5039,
    "title": "Retail Trader"
   },
@@ -6129,9 +6129,13 @@
     [
      "2026-12-04T17:23:28Z",
      25
+    ],
+    [
+     "2026-12-07T21:28:08Z",
+     24
     ]
    ],
-   "slots": 25,
+   "slots": 24,
    "title": "Obstetrician-Gynecologist (OB/GYN)"
   },
   "list_AAABoWtwdnkg16LT79ZPDawT": {
