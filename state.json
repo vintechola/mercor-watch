@@ -5470,10 +5470,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-06T22:59:56Z",
-     5024
-    ],
-    [
      "2026-12-06T23:40:31Z",
      5023
     ],
@@ -5548,10 +5544,14 @@
     [
      "2026-12-07T22:31:01Z",
      4972
+    ],
+    [
+     "2026-12-07T23:32:26Z",
+     4982
     ]
    ],
-   "slots": 4972,
-   "slots_before": 5039,
+   "slots": 4982,
+   "slots_before": 4972,
    "title": "Retail Trader"
   },
   "list_AAABoWtv330pzH8496dGyKTt": {
@@ -6301,9 +6301,13 @@
     [
      "2026-12-07T02:49:56Z",
      17
+    ],
+    [
+     "2026-12-07T23:32:26Z",
+     16
     ]
    ],
-   "slots": 17,
+   "slots": 16,
    "title": "General Surgeon"
   },
   "list_AAABoWtwjZ8YPP1X8zpPf7U3": {
@@ -10645,9 +10649,13 @@
     [
      "2026-12-07T22:31:01Z",
      845
+    ],
+    [
+     "2026-12-07T23:32:26Z",
+     846
     ]
    ],
-   "slots": 845,
+   "slots": 846,
    "title": "Product Design & 3D Rendering (Must own MacBook)"
   },
   "list_AAABofcbjzd6DwS3GRRA0bcA": {
@@ -10858,9 +10866,13 @@
     [
      "2026-12-07T17:54:02Z",
      421
+    ],
+    [
+     "2026-12-07T23:32:26Z",
+     419
     ]
    ],
-   "slots": 421,
+   "slots": 419,
    "title": "Architecture, Landscape & Interior / Trade Show Design (Must own MacBook)"
   },
   "list_AAABofvfl94SAaye36JOwo-t": {
@@ -11606,9 +11618,13 @@
     [
      "2026-12-07T11:30:21Z",
      11
+    ],
+    [
+     "2026-12-07T23:32:26Z",
+     10
     ]
    ],
-   "slots": 11,
+   "slots": 10,
    "title": "Finance Expert"
   },
   "list_AAABoji9pVCk3-IwIAJNO6rh": {
