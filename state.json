@@ -1110,9 +1110,13 @@
     [
      "2026-12-06T17:24:02Z",
      54
+    ],
+    [
+     "2026-12-07T09:09:47Z",
+     53
     ]
    ],
-   "slots": 54,
+   "slots": 53,
    "slots_before": 36,
    "title": "Music Production Expert - Hungarian"
   },
@@ -5454,10 +5458,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-06T13:17:14Z",
-     5050
-    ],
-    [
      "2026-12-06T14:16:21Z",
      5049
     ],
@@ -5532,9 +5532,13 @@
     [
      "2026-12-07T07:38:54Z",
      5008
+    ],
+    [
+     "2026-12-07T09:09:47Z",
+     5007
     ]
    ],
-   "slots": 5008,
+   "slots": 5007,
    "slots_before": 5039,
    "title": "Retail Trader"
   },
@@ -5757,9 +5761,13 @@
     [
      "2026-11-27T20:24:35Z",
      33
+    ],
+    [
+     "2026-12-07T09:09:47Z",
+     32
     ]
    ],
-   "slots": 33,
+   "slots": 32,
    "title": "Ophthalmologist"
   },
   "list_AAABoWtwGWHBJHEIwBFOP4OG": {
@@ -7087,7 +7095,7 @@
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoYQqZfrpr7vPO4JFA62D",
    "location": "Remote",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-10-28T20:18:54",
    "rate_freq": "hourly",
    "rate_max": 350.0,
@@ -7104,7 +7112,7 @@
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoYr34sDSXamCPtFMIrdv",
    "location": "Remote (United States)",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-10-30T04:01:04",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -7121,7 +7129,7 @@
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoYr3SG3-4yi5ct9Bgp3k",
    "location": "Remote (United States)",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-10-30T04:00:24",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -7138,7 +7146,7 @@
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoYr3mMPdrm41A5tHTK36",
    "location": "Remote (United States)",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-10-30T04:00:45",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -7155,7 +7163,7 @@
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoYr3vuO4cXwvq0FKEZxq",
    "location": "Remote (United States)",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-10-30T04:00:55",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -9925,7 +9933,7 @@
    "id": "list_AAABoeIksoinQkS__UxOZ7G1",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-16T02:16:58",
    "rate_freq": "hourly",
    "rate_max": 75.0,
@@ -9980,7 +9988,7 @@
    "first_seen": "2026-11-17T00:04:17Z",
    "id": "list_AAABoeaZZ5aPp9cXNF9DVrUb",
    "location": "Remote",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-16T23:02:55",
    "rate_freq": "hourly",
    "rate_max": 85.0,
