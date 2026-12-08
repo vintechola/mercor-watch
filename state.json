@@ -5495,10 +5495,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-07T11:30:21Z",
-     5008
-    ],
-    [
      "2026-12-07T12:34:54Z",
      5007
     ],
@@ -5573,9 +5569,13 @@
     [
      "2026-12-08T09:27:42Z",
      4955
+    ],
+    [
+     "2026-12-08T10:30:18Z",
+     4949
     ]
    ],
-   "slots": 4955,
+   "slots": 4949,
    "slots_before": 4970,
    "title": "Retail Trader"
   },
@@ -10387,9 +10387,13 @@
     [
      "2026-12-08T09:27:42Z",
      547
+    ],
+    [
+     "2026-12-08T10:30:18Z",
+     546
     ]
    ],
-   "slots": 547,
+   "slots": 546,
    "title": "Quant Trading & Market Analytics (Must own MacBook)"
   },
   "list_AAABofcbjXJZRlgupLdGTpgP": {
@@ -10541,9 +10545,13 @@
     [
      "2026-12-08T09:27:42Z",
      3860
+    ],
+    [
+     "2026-12-08T10:30:18Z",
+     3862
     ]
    ],
-   "slots": 3860,
+   "slots": 3862,
    "title": "Finance (Deal Rooms, Accounting, ERP & BI) (Must own MacBook)"
   },
   "list_AAABofcbjkdYncRWCDxIdJNr": {
@@ -10605,9 +10613,13 @@
     [
      "2026-12-08T09:27:42Z",
      2992
+    ],
+    [
+     "2026-12-08T10:30:18Z",
+     2990
     ]
    ],
-   "slots": 2992,
+   "slots": 2990,
    "title": "Creative, UI/UX & 3D Flagships (Must own MacBook)"
   },
   "list_AAABofcbjmitKQUACNFDIrEv": {
@@ -10833,9 +10845,13 @@
     [
      "2026-12-08T09:27:42Z",
      1674
+    ],
+    [
+     "2026-12-08T10:30:18Z",
+     1675
     ]
    ],
-   "slots": 1674,
+   "slots": 1675,
    "title": "Biology, Bioinformatics & Medical Imaging (Must own MacBook)"
   },
   "list_AAABofcbjuntVWHUFgxC7bY2": {
@@ -10903,9 +10919,13 @@
     [
      "2026-12-08T09:27:42Z",
      8648
+    ],
+    [
+     "2026-12-08T10:30:18Z",
+     8646
     ]
    ],
-   "slots": 8648,
+   "slots": 8646,
    "title": "Alignment & Enterprise SaaS Operations (Must own MacBook)"
   },
   "list_AAABofcbjzd6DwS3GRRA0bcA": {
@@ -11106,9 +11126,13 @@
     [
      "2026-12-08T09:27:42Z",
      7894
+    ],
+    [
+     "2026-12-08T10:30:18Z",
+     7892
     ]
    ],
-   "slots": 7894,
+   "slots": 7892,
    "title": "Software Engineering (Brownfield Repos, CI/CD, Cloud & Infra) (Must own MacBook)"
   },
   "list_AAABofciengQ5SgzKihAqqm3": {
