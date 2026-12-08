@@ -243,9 +243,13 @@
     [
      "2026-12-08T16:57:14Z",
      15
+    ],
+    [
+     "2026-12-08T18:40:18Z",
+     14
     ]
    ],
-   "slots": 15,
+   "slots": 14,
    "title": "Sales and Marketing Expert"
   },
   "list_AAABn6TCgs826CBSyVRP6L2k": {
@@ -4909,14 +4913,14 @@
    "title": "Pediatrician (MD)"
   },
   "list_AAABoTSnXon2NKOaCWVFA6I-": {
-   "active": true,
+   "active": false,
    "category": "Language and Audio",
-   "closed_at": null,
+   "closed_at": "2026-12-08T18:40:18Z",
    "commitment": "hourly",
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoTSnXon2NKOaCWVFA6I-",
    "location": "Remote",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-10-13T09:45:46",
    "rate_freq": "hourly",
    "rate_max": 30.0,
@@ -5499,10 +5503,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-07T21:28:08Z",
-     4980
-    ],
-    [
      "2026-12-07T22:31:01Z",
      4972
     ],
@@ -5577,9 +5577,13 @@
     [
      "2026-12-08T17:49:38Z",
      4893
+    ],
+    [
+     "2026-12-08T18:40:18Z",
+     4884
     ]
    ],
-   "slots": 4893,
+   "slots": 4884,
    "slots_before": 4970,
    "title": "Retail Trader"
   },
@@ -10617,9 +10621,13 @@
     [
      "2026-12-08T17:49:38Z",
      3845
+    ],
+    [
+     "2026-12-08T18:40:18Z",
+     3841
     ]
    ],
-   "slots": 3845,
+   "slots": 3841,
    "title": "Finance (Deal Rooms, Accounting, ERP & BI) (Must own MacBook)"
   },
   "list_AAABofcbjkdYncRWCDxIdJNr": {
@@ -10752,9 +10760,13 @@
     [
      "2026-12-08T17:49:38Z",
      2287
+    ],
+    [
+     "2026-12-08T18:40:18Z",
+     2286
     ]
    ],
-   "slots": 2287,
+   "slots": 2286,
    "title": "Recursive Self-Improvement (RSI — ML / RL Research Eng) (Must own MacBook)"
   },
   "list_AAABofcbjnbKOW0Z6fBLnYxd": {
@@ -10773,10 +10785,6 @@
    "rate_min": 40.0,
    "reopen_count": 1,
    "slot_hist": [
-    [
-     "2026-11-29T11:27:11Z",
-     645
-    ],
     [
      "2026-11-29T12:16:02Z",
      644
@@ -10852,9 +10860,13 @@
     [
      "2026-12-08T16:57:14Z",
      1501
+    ],
+    [
+     "2026-12-08T18:40:18Z",
+     1500
     ]
    ],
-   "slots": 1501,
+   "slots": 1500,
    "title": "Materials Science, Chemistry & Physics Simulation (Must own MacBook)"
   },
   "list_AAABofcbjoSEjWGfDGRHbLrd": {
@@ -11092,9 +11104,13 @@
     [
      "2026-12-08T16:57:14Z",
      8635
+    ],
+    [
+     "2026-12-08T18:40:18Z",
+     8632
     ]
    ],
-   "slots": 8635,
+   "slots": 8632,
    "slots_before": 8646,
    "title": "Alignment & Enterprise SaaS Operations (Must own MacBook)"
   },
@@ -11281,9 +11297,13 @@
     [
      "2026-12-08T16:57:14Z",
      1596
+    ],
+    [
+     "2026-12-08T18:40:18Z",
+     1595
     ]
    ],
-   "slots": 1596,
+   "slots": 1595,
    "title": "Legal & Compliance (Must own MacBook)"
   },
   "list_AAABofcib7nDRu3y2XdFEZNw": {
@@ -11344,9 +11364,13 @@
     [
      "2026-12-08T17:49:38Z",
      7880
+    ],
+    [
+     "2026-12-08T18:40:18Z",
+     7878
     ]
    ],
-   "slots": 7880,
+   "slots": 7878,
    "title": "Software Engineering (Brownfield Repos, CI/CD, Cloud & Infra) (Must own MacBook)"
   },
   "list_AAABofciengQ5SgzKihAqqm3": {
@@ -12182,9 +12206,13 @@
     [
      "2026-12-08T16:57:14Z",
      13
+    ],
+    [
+     "2026-12-08T18:40:18Z",
+     12
     ]
    ],
-   "slots": 13,
+   "slots": 12,
    "title": "Senior Product Evaluation Panelist – Enterprise/B2B Software (Pilot)"
   },
   "list_AAABojhKgTYwwN0ACipF7oQa": {
@@ -12212,6 +12240,7 @@
    "first_seen": "2026-12-04T17:23:28Z",
    "id": "list_AAABojhWMEiZElrt4-lAIqvV",
    "location": "Remote",
+   "low_alerted": true,
    "misses": 0,
    "posted": "2026-12-02T19:58:22",
    "rate_freq": "hourly",
@@ -12258,9 +12287,13 @@
     [
      "2026-12-08T09:27:42Z",
      7
+    ],
+    [
+     "2026-12-08T18:40:18Z",
+     4
     ]
    ],
-   "slots": 7,
+   "slots": 4,
    "title": "Finance Expert"
   },
   "list_AAABoji9pVCk3-IwIAJNO6rh": {
