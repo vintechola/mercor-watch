@@ -5491,10 +5491,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-07T01:53:26Z",
-     5017
-    ],
-    [
      "2026-12-07T02:49:56Z",
      5016
     ],
@@ -5569,9 +5565,13 @@
     [
      "2026-12-08T01:51:02Z",
      4977
+    ],
+    [
+     "2026-12-08T02:48:24Z",
+     4974
     ]
    ],
-   "slots": 4977,
+   "slots": 4974,
    "slots_before": 4972,
    "title": "Retail Trader"
   },
@@ -11147,14 +11147,14 @@
    "title": "Senior Game Designer (AI Prototyping)"
   },
   "list_AAABoh_4WjDD4dn2ePFCorY-": {
-   "active": true,
+   "active": false,
    "category": "Medicine",
-   "closed_at": null,
+   "closed_at": "2026-12-08T02:48:24Z",
    "commitment": "hourly",
    "first_seen": "2026-11-28T05:26:30Z",
    "id": "list_AAABoh_4WjDD4dn2ePFCorY-",
    "location": "Remote",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-28T02:24:59",
    "rate_freq": "hourly",
    "rate_max": 180.0,
@@ -11164,14 +11164,14 @@
    "title": "Rubrics Expert - Healthcare"
   },
   "list_AAABoh_4fP6K-S6bZ1lJTrc3": {
-   "active": true,
+   "active": false,
    "category": "Finance",
-   "closed_at": null,
+   "closed_at": "2026-12-08T02:48:24Z",
    "commitment": "hourly",
    "first_seen": "2026-11-28T05:26:30Z",
    "id": "list_AAABoh_4fP6K-S6bZ1lJTrc3",
    "location": "Remote",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-28T02:25:08",
    "rate_freq": "hourly",
    "rate_max": 120.0,
@@ -11181,14 +11181,14 @@
    "title": "Rubrics Expert - Financial Services"
   },
   "list_AAABoh_4zcXSVbrFJSFOmKTv": {
-   "active": true,
+   "active": false,
    "category": "Law",
-   "closed_at": null,
+   "closed_at": "2026-12-08T02:48:24Z",
    "commitment": "hourly",
    "first_seen": "2026-11-28T05:26:30Z",
    "id": "list_AAABoh_4zcXSVbrFJSFOmKTv",
    "location": "Remote",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-28T02:25:29",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -11265,14 +11265,14 @@
    "title": "Rubrics Expert - Generalist"
   },
   "list_AAABoh_5Qv09iivLH2lAzYaF": {
-   "active": true,
+   "active": false,
    "category": "Software Engineering",
-   "closed_at": null,
+   "closed_at": "2026-12-08T02:48:24Z",
    "commitment": "hourly",
    "first_seen": "2026-11-28T05:26:30Z",
    "id": "list_AAABoh_5Qv09iivLH2lAzYaF",
    "location": "Remote",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-28T02:25:59",
    "rate_freq": "hourly",
    "rate_max": 120.0,
@@ -11719,9 +11719,13 @@
     [
      "2026-12-07T20:25:35Z",
      94
+    ],
+    [
+     "2026-12-08T02:48:24Z",
+     93
     ]
    ],
-   "slots": 94,
+   "slots": 93,
    "title": "Corporate Accounting Expert"
   },
   "list_AAABojjortkfAWE3swBGSLEm": {
