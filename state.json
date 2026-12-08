@@ -5491,10 +5491,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-07T00:29:00Z",
-     5018
-    ],
-    [
      "2026-12-07T01:53:26Z",
      5017
     ],
@@ -5569,9 +5565,13 @@
     [
      "2026-12-08T00:26:35Z",
      4981
+    ],
+    [
+     "2026-12-08T01:51:02Z",
+     4977
     ]
    ],
-   "slots": 4981,
+   "slots": 4977,
    "slots_before": 4972,
    "title": "Retail Trader"
   },
@@ -11154,7 +11154,7 @@
    "first_seen": "2026-11-28T05:26:30Z",
    "id": "list_AAABoh_4WjDD4dn2ePFCorY-",
    "location": "Remote",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-28T02:24:59",
    "rate_freq": "hourly",
    "rate_max": 180.0,
@@ -11171,7 +11171,7 @@
    "first_seen": "2026-11-28T05:26:30Z",
    "id": "list_AAABoh_4fP6K-S6bZ1lJTrc3",
    "location": "Remote",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-28T02:25:08",
    "rate_freq": "hourly",
    "rate_max": 120.0,
@@ -11188,7 +11188,7 @@
    "first_seen": "2026-11-28T05:26:30Z",
    "id": "list_AAABoh_4zcXSVbrFJSFOmKTv",
    "location": "Remote",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-28T02:25:29",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -11272,7 +11272,7 @@
    "first_seen": "2026-11-28T05:26:30Z",
    "id": "list_AAABoh_5Qv09iivLH2lAzYaF",
    "location": "Remote",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-28T02:25:59",
    "rate_freq": "hourly",
    "rate_max": 120.0,
@@ -11522,6 +11522,7 @@
    "first_seen": "2026-12-04T17:23:28Z",
    "id": "list_AAABojh7iiMgQQCwbapKGoaF",
    "location": "Remote",
+   "low_alerted": false,
    "misses": 0,
    "posted": "2026-12-02T20:39:10",
    "rate_freq": "hourly",
@@ -11556,9 +11557,14 @@
     [
      "2026-12-08T00:26:35Z",
      36
+    ],
+    [
+     "2026-12-08T01:51:02Z",
+     52
     ]
    ],
-   "slots": 36,
+   "slots": 52,
+   "slots_before": 36,
    "title": "Professional Video Editor"
   },
   "list_AAABojhC4wmMY7LH4qBA9JFT": {
@@ -11811,7 +11817,13 @@
    "rate_max": 158.0,
    "rate_min": 158.0,
    "reopen_count": 0,
-   "slots": 5,
+   "slot_hist": [
+    [
+     "2026-12-08T01:51:02Z",
+     4
+    ]
+   ],
+   "slots": 4,
    "title": "Market Research Methodologist – Report Quality & Insights Evaluation Expert"
   },
   "list_AAABojpLin3KBk-as1NEso1c": {
@@ -11832,9 +11844,13 @@
     [
      "2026-12-07T20:25:35Z",
      4
+    ],
+    [
+     "2026-12-08T01:51:02Z",
+     3
     ]
    ],
-   "slots": 4,
+   "slots": 3,
    "title": "Consultant – Business Report Quality & Strategic Insights Expert"
   },
   "list_AAABojppG4DCG0TepDZCYpVk": {
