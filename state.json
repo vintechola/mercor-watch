@@ -231,9 +231,13 @@
     [
      "2026-12-07T20:25:35Z",
      19
+    ],
+    [
+     "2026-12-08T00:26:35Z",
+     20
     ]
    ],
-   "slots": 19,
+   "slots": 20,
    "title": "Sales and Marketing Expert"
   },
   "list_AAABn6TCgs826CBSyVRP6L2k": {
@@ -3103,6 +3107,23 @@
    "slots": 1,
    "title": "Bilingual French Generalist Expert — AI Safety"
   },
+  "list_AAABoGoj_ailAMkwhyxJFbC3": {
+   "active": true,
+   "category": "Miscellaneous",
+   "closed_at": null,
+   "commitment": "part-time",
+   "first_seen": "2026-12-08T00:26:35Z",
+   "id": "list_AAABoGoj_ailAMkwhyxJFbC3",
+   "location": "Remote — Western Europe preferred",
+   "misses": 0,
+   "posted": "2026-09-04T01:58:59",
+   "rate_freq": "hourly",
+   "rate_max": 52.0,
+   "rate_min": 48.0,
+   "reopen_count": 0,
+   "slots": 1,
+   "title": "Bilingual German Generalist Expert — AI Safety"
+  },
   "list_AAABoGoju-Gn415PNTlD5qqF": {
    "active": true,
    "category": "Miscellaneous",
@@ -5470,10 +5491,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-06T23:40:31Z",
-     5023
-    ],
-    [
      "2026-12-07T00:29:00Z",
      5018
     ],
@@ -5548,9 +5565,13 @@
     [
      "2026-12-07T23:32:26Z",
      4982
+    ],
+    [
+     "2026-12-08T00:26:35Z",
+     4981
     ]
    ],
-   "slots": 4982,
+   "slots": 4981,
    "slots_before": 4972,
    "title": "Retail Trader"
   },
@@ -11531,9 +11552,13 @@
     [
      "2026-12-07T22:31:01Z",
      37
+    ],
+    [
+     "2026-12-08T00:26:35Z",
+     36
     ]
    ],
-   "slots": 37,
+   "slots": 36,
    "title": "Professional Video Editor"
   },
   "list_AAABojhC4wmMY7LH4qBA9JFT": {
@@ -11622,9 +11647,13 @@
     [
      "2026-12-07T23:32:26Z",
      10
+    ],
+    [
+     "2026-12-08T00:26:35Z",
+     9
     ]
    ],
-   "slots": 10,
+   "slots": 9,
    "title": "Finance Expert"
   },
   "list_AAABoji9pVCk3-IwIAJNO6rh": {
@@ -11826,9 +11855,13 @@
     [
      "2026-12-07T20:25:35Z",
      4
+    ],
+    [
+     "2026-12-08T00:26:35Z",
+     2
     ]
    ],
-   "slots": 4,
+   "slots": 2,
    "title": "Business Strategy & Decision-Making Expert"
   },
   "list_AAABojwioFcegDgjE-hJ7JVx": {
