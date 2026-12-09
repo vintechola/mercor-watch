@@ -5507,10 +5507,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-08T03:45:33Z",
-     4973
-    ],
-    [
      "2026-12-08T04:48:12Z",
      4971
     ],
@@ -5585,9 +5581,13 @@
     [
      "2026-12-08T23:34:06Z",
      4827
+    ],
+    [
+     "2026-12-09T00:32:29Z",
+     4822
     ]
    ],
-   "slots": 4827,
+   "slots": 4822,
    "slots_before": 4970,
    "title": "Retail Trader"
   },
@@ -6811,13 +6811,20 @@
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoX8yFU3zRlBRS-lJBaPO",
    "location": "United States (remote)",
+   "low_alerted": true,
    "misses": 0,
    "posted": "2026-10-27T21:09:11",
    "rate_freq": "per-task",
    "rate_max": 200.0,
    "rate_min": 120.0,
    "reopen_count": 0,
-   "slots": 100000,
+   "slot_hist": [
+    [
+     "2026-12-09T00:32:29Z",
+     1
+    ]
+   ],
+   "slots": 1,
    "title": "(US Only) iPhone Users: Earn Money for Sharing Your Fitness Data"
   },
   "list_AAABoXlvyUH1tzlT-IpJg6wm": {
@@ -10683,9 +10690,13 @@
     [
      "2026-12-08T22:32:19Z",
      3820
+    ],
+    [
+     "2026-12-09T00:32:29Z",
+     3821
     ]
    ],
-   "slots": 3820,
+   "slots": 3821,
    "title": "Finance (Deal Rooms, Accounting, ERP & BI) (Must own MacBook)"
   },
   "list_AAABofcbjkdYncRWCDxIdJNr": {
@@ -10800,10 +10811,14 @@
     [
      "2026-12-08T23:34:06Z",
      2982
+    ],
+    [
+     "2026-12-09T00:32:29Z",
+     2986
     ]
    ],
-   "slots": 2982,
-   "slots_before": 2975,
+   "slots": 2986,
+   "slots_before": 2982,
    "title": "Creative, UI/UX & 3D Flagships (Must own MacBook)"
   },
   "list_AAABofcbjmitKQUACNFDIrEv": {
@@ -11094,9 +11109,13 @@
     [
      "2026-12-08T23:34:06Z",
      1614
+    ],
+    [
+     "2026-12-09T00:32:29Z",
+     1616
     ]
    ],
-   "slots": 1614,
+   "slots": 1616,
    "slots_before": 1611,
    "title": "Medical and HealthCare (Must own MacBook)"
   },
@@ -11155,9 +11174,13 @@
     [
      "2026-12-08T23:34:06Z",
      1675
+    ],
+    [
+     "2026-12-09T00:32:29Z",
+     1676
     ]
    ],
-   "slots": 1675,
+   "slots": 1676,
    "slots_before": 1670,
    "title": "Biology, Bioinformatics & Medical Imaging (Must own MacBook)"
   },
@@ -11279,9 +11302,13 @@
     [
      "2026-12-08T23:34:06Z",
      8704
+    ],
+    [
+     "2026-12-09T00:32:29Z",
+     8702
     ]
    ],
-   "slots": 8704,
+   "slots": 8702,
    "slots_before": 8695,
    "title": "Alignment & Enterprise SaaS Operations (Must own MacBook)"
   },
@@ -11301,10 +11328,6 @@
    "rate_min": 40.0,
    "reopen_count": 1,
    "slot_hist": [
-    [
-     "2026-11-29T15:10:25Z",
-     770
-    ],
     [
      "2026-11-29T15:58:38Z",
      769
@@ -11380,9 +11403,13 @@
     [
      "2026-12-08T23:34:06Z",
      3572
+    ],
+    [
+     "2026-12-09T00:32:29Z",
+     3571
     ]
    ],
-   "slots": 3572,
+   "slots": 3571,
    "slots_before": 3568,
    "title": "Cybersecurity & Reverse Engineering (Must own MacBook)"
   },
@@ -11498,9 +11525,13 @@
     [
      "2026-12-08T23:34:06Z",
      1582
+    ],
+    [
+     "2026-12-09T00:32:29Z",
+     1583
     ]
    ],
-   "slots": 1582,
+   "slots": 1583,
    "slots_before": 1595,
    "title": "Legal & Compliance (Must own MacBook)"
   },
