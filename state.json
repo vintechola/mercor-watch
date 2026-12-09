@@ -5507,10 +5507,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-08T04:48:12Z",
-     4971
-    ],
-    [
      "2026-12-08T05:44:22Z",
      4970
     ],
@@ -5585,9 +5581,13 @@
     [
      "2026-12-09T00:32:29Z",
      4822
+    ],
+    [
+     "2026-12-09T01:57:02Z",
+     4817
     ]
    ],
-   "slots": 4822,
+   "slots": 4817,
    "slots_before": 4970,
    "title": "Retail Trader"
   },
@@ -10694,9 +10694,13 @@
     [
      "2026-12-09T00:32:29Z",
      3821
+    ],
+    [
+     "2026-12-09T01:57:02Z",
+     3819
     ]
    ],
-   "slots": 3821,
+   "slots": 3819,
    "title": "Finance (Deal Rooms, Accounting, ERP & BI) (Must own MacBook)"
   },
   "list_AAABofcbjkdYncRWCDxIdJNr": {
@@ -10815,9 +10819,13 @@
     [
      "2026-12-09T00:32:29Z",
      2986
+    ],
+    [
+     "2026-12-09T01:57:02Z",
+     2983
     ]
    ],
-   "slots": 2986,
+   "slots": 2983,
    "slots_before": 2982,
    "title": "Creative, UI/UX & 3D Flagships (Must own MacBook)"
   },
@@ -11113,9 +11121,13 @@
     [
      "2026-12-09T00:32:29Z",
      1616
+    ],
+    [
+     "2026-12-09T01:57:02Z",
+     1615
     ]
    ],
-   "slots": 1616,
+   "slots": 1615,
    "slots_before": 1611,
    "title": "Medical and HealthCare (Must own MacBook)"
   },
@@ -11306,9 +11318,13 @@
     [
      "2026-12-09T00:32:29Z",
      8702
+    ],
+    [
+     "2026-12-09T01:57:02Z",
+     8698
     ]
    ],
-   "slots": 8702,
+   "slots": 8698,
    "slots_before": 8695,
    "title": "Alignment & Enterprise SaaS Operations (Must own MacBook)"
   },
@@ -11529,9 +11545,13 @@
     [
      "2026-12-09T00:32:29Z",
      1583
+    ],
+    [
+     "2026-12-09T01:57:02Z",
+     1582
     ]
    ],
-   "slots": 1583,
+   "slots": 1582,
    "slots_before": 1595,
    "title": "Legal & Compliance (Must own MacBook)"
   },
@@ -11618,9 +11638,13 @@
     [
      "2026-12-08T23:34:06Z",
      7892
+    ],
+    [
+     "2026-12-09T01:57:02Z",
+     7889
     ]
    ],
-   "slots": 7892,
+   "slots": 7889,
    "slots_before": 7872,
    "title": "Software Engineering (Brownfield Repos, CI/CD, Cloud & Infra) (Must own MacBook)"
   },
@@ -12654,9 +12678,13 @@
     [
      "2026-12-08T19:50:22Z",
      92
+    ],
+    [
+     "2026-12-09T01:57:02Z",
+     91
     ]
    ],
-   "slots": 92,
+   "slots": 91,
    "title": "Corporate Accounting Expert"
   },
   "list_AAABojjortkfAWE3swBGSLEm": {
