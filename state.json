@@ -5507,10 +5507,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-08T08:10:23Z",
-     4961
-    ],
-    [
      "2026-12-08T09:27:42Z",
      4955
     ],
@@ -5585,9 +5581,13 @@
     [
      "2026-12-09T04:18:26Z",
      4804
+    ],
+    [
+     "2026-12-09T05:58:17Z",
+     4801
     ]
    ],
-   "slots": 4804,
+   "slots": 4801,
    "slots_before": 4970,
    "title": "Retail Trader"
   },
@@ -10716,9 +10716,13 @@
     [
      "2026-12-09T04:18:26Z",
      3831
+    ],
+    [
+     "2026-12-09T05:58:17Z",
+     3829
     ]
    ],
-   "slots": 3831,
+   "slots": 3829,
    "slots_before": 3819,
    "title": "Finance (Deal Rooms, Accounting, ERP & BI) (Must own MacBook)"
   },
@@ -10850,9 +10854,13 @@
     [
      "2026-12-09T04:18:26Z",
      2989
+    ],
+    [
+     "2026-12-09T05:58:17Z",
+     2988
     ]
    ],
-   "slots": 2989,
+   "slots": 2988,
    "slots_before": 2983,
    "title": "Creative, UI/UX & 3D Flagships (Must own MacBook)"
   },
@@ -10919,9 +10927,13 @@
     [
      "2026-12-09T02:58:02Z",
      2299
+    ],
+    [
+     "2026-12-09T05:58:17Z",
+     2298
     ]
    ],
-   "slots": 2299,
+   "slots": 2298,
    "slots_before": 2295,
    "title": "Recursive Self-Improvement (RSI — ML / RL Research Eng) (Must own MacBook)"
   },
@@ -11635,10 +11647,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-08T06:44:36Z",
-     7901
-    ],
-    [
      "2026-12-08T08:10:23Z",
      7896
     ],
@@ -11713,9 +11721,13 @@
     [
      "2026-12-09T04:18:26Z",
      7893
+    ],
+    [
+     "2026-12-09T05:58:17Z",
+     7888
     ]
    ],
-   "slots": 7893,
+   "slots": 7888,
    "slots_before": 7889,
    "title": "Software Engineering (Brownfield Repos, CI/CD, Cloud & Infra) (Must own MacBook)"
   },
@@ -13096,6 +13108,74 @@
    "reopen_count": 0,
    "slots": 1,
    "title": "Net Lease & Sale-Leaseback Investment Professional (Senior Associate / VP)"
+  },
+  "list_AAABolki41Gt1aMT_bVKI6NK": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "part-time",
+   "first_seen": "2026-12-09T05:58:17Z",
+   "id": "list_AAABolki41Gt1aMT_bVKI6NK",
+   "location": "United States (remote)",
+   "misses": 0,
+   "posted": "2026-12-09T04:49:48",
+   "rate_freq": "hourly",
+   "rate_max": 120.0,
+   "rate_min": 100.0,
+   "reopen_count": 0,
+   "slots": 2,
+   "title": "Revenue Operations Expert – AI Agent Evaluation"
+  },
+  "list_AAABolki_mxwcmq12SFK8ZTs": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "part-time",
+   "first_seen": "2026-12-09T05:58:17Z",
+   "id": "list_AAABolki_mxwcmq12SFK8ZTs",
+   "location": "United States (remote)",
+   "misses": 0,
+   "posted": "2026-12-09T04:49:55",
+   "rate_freq": "hourly",
+   "rate_max": 140.0,
+   "rate_min": 120.0,
+   "reopen_count": 0,
+   "slots": 2,
+   "title": "Sales Leader – AI Agent Evaluation"
+  },
+  "list_AAABolkis8fvSQ5YadlDJL9A": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "part-time",
+   "first_seen": "2026-12-09T05:58:17Z",
+   "id": "list_AAABolkis8fvSQ5YadlDJL9A",
+   "location": "United States (remote)",
+   "misses": 0,
+   "posted": "2026-12-09T04:49:36",
+   "rate_freq": "hourly",
+   "rate_max": 130.0,
+   "rate_min": 110.0,
+   "reopen_count": 0,
+   "slots": 2,
+   "title": "GTM Engineer / Growth Operator – AI Agent Evaluation"
+  },
+  "list_AAABolkjFFcbW5RZMJVG85hL": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "part-time",
+   "first_seen": "2026-12-09T05:58:17Z",
+   "id": "list_AAABolkjFFcbW5RZMJVG85hL",
+   "location": "United States (remote)",
+   "misses": 0,
+   "posted": "2026-12-09T04:50:01",
+   "rate_freq": "hourly",
+   "rate_max": 70.0,
+   "rate_min": 55.0,
+   "reopen_count": 0,
+   "slots": 2,
+   "title": "SDR / BDR – AI Agent Evaluation"
   }
  }
 }
