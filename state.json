@@ -5515,10 +5515,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-08T11:33:38Z",
-     4945
-    ],
-    [
      "2026-12-08T12:39:18Z",
      4941
     ],
@@ -5593,9 +5589,13 @@
     [
      "2026-12-09T09:36:55Z",
      4789
+    ],
+    [
+     "2026-12-09T12:57:14Z",
+     4788
     ]
    ],
-   "slots": 4789,
+   "slots": 4788,
    "slots_before": 4970,
    "title": "Retail Trader"
   },
@@ -10781,9 +10781,13 @@
     [
      "2026-12-08T20:42:31Z",
      3089
+    ],
+    [
+     "2026-12-09T12:57:14Z",
+     3088
     ]
    ],
-   "slots": 3089,
+   "slots": 3088,
    "slots_before": 951,
    "title": "Quantum Computing (Algorithms, Error Correction, Circuits & Control) (Must own MacBook)"
   },
@@ -10803,10 +10807,6 @@
    "rate_min": 40.0,
    "reopen_count": 0,
    "slot_hist": [
-    [
-     "2026-12-08T10:30:18Z",
-     2990
-    ],
     [
      "2026-12-08T12:39:18Z",
      2989
@@ -10882,9 +10882,13 @@
     [
      "2026-12-09T11:20:11Z",
      2971
+    ],
+    [
+     "2026-12-09T12:57:14Z",
+     2969
     ]
    ],
-   "slots": 2971,
+   "slots": 2969,
    "slots_before": 2983,
    "title": "Creative, UI/UX & 3D Flagships (Must own MacBook)"
   },
@@ -10959,9 +10963,13 @@
     [
      "2026-12-09T09:36:55Z",
      2299
+    ],
+    [
+     "2026-12-09T12:57:14Z",
+     2300
     ]
    ],
-   "slots": 2299,
+   "slots": 2300,
    "slots_before": 2295,
    "title": "Recursive Self-Improvement (RSI — ML / RL Research Eng) (Must own MacBook)"
   },
@@ -10981,10 +10989,6 @@
    "rate_min": 40.0,
    "reopen_count": 1,
    "slot_hist": [
-    [
-     "2026-12-04T18:21:34Z",
-     591
-    ],
     [
      "2026-12-04T19:38:26Z",
      588
@@ -11060,9 +11064,13 @@
     [
      "2026-12-09T11:20:11Z",
      1518
+    ],
+    [
+     "2026-12-09T12:57:14Z",
+     1519
     ]
    ],
-   "slots": 1518,
+   "slots": 1519,
    "slots_before": 1515,
    "title": "Materials Science, Chemistry & Physics Simulation (Must own MacBook)"
   },
@@ -11383,10 +11391,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-08T08:10:23Z",
-     8655
-    ],
-    [
      "2026-12-08T09:27:42Z",
      8648
     ],
@@ -11461,9 +11465,13 @@
     [
      "2026-12-09T11:20:11Z",
      8709
+    ],
+    [
+     "2026-12-09T12:57:14Z",
+     8701
     ]
    ],
-   "slots": 8709,
+   "slots": 8701,
    "slots_before": 8698,
    "title": "Alignment & Enterprise SaaS Operations (Must own MacBook)"
   },
@@ -11731,10 +11739,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-08T11:33:38Z",
-     7891
-    ],
-    [
      "2026-12-08T12:39:18Z",
      7890
     ],
@@ -11809,9 +11813,13 @@
     [
      "2026-12-09T11:20:11Z",
      7895
+    ],
+    [
+     "2026-12-09T12:57:14Z",
+     7893
     ]
    ],
-   "slots": 7895,
+   "slots": 7893,
    "slots_before": 7893,
    "title": "Software Engineering (Brownfield Repos, CI/CD, Cloud & Infra) (Must own MacBook)"
   },
