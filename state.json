@@ -5519,10 +5519,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-08T15:51:31Z",
-     4915
-    ],
-    [
      "2026-12-08T16:57:14Z",
      4904
     ],
@@ -5597,9 +5593,13 @@
     [
      "2026-12-09T17:54:38Z",
      4750
+    ],
+    [
+     "2026-12-09T18:48:50Z",
+     4746
     ]
    ],
-   "slots": 4750,
+   "slots": 4746,
    "slots_before": 4970,
    "title": "Retail Trader"
   },
@@ -10479,9 +10479,13 @@
     [
      "2026-12-09T16:23:26Z",
      561
+    ],
+    [
+     "2026-12-09T18:48:50Z",
+     562
     ]
    ],
-   "slots": 561,
+   "slots": 562,
    "slots_before": 558,
    "title": "Quant Trading & Market Analytics (Must own MacBook)"
   },
@@ -10501,10 +10505,6 @@
    "rate_min": 40.0,
    "reopen_count": 1,
    "slot_hist": [
-    [
-     "2026-12-05T01:08:09Z",
-     641
-    ],
     [
      "2026-12-05T02:32:44Z",
      640
@@ -10580,9 +10580,13 @@
     [
      "2026-12-09T17:54:38Z",
      224
+    ],
+    [
+     "2026-12-09T18:48:50Z",
+     221
     ]
    ],
-   "slots": 224,
+   "slots": 221,
    "slots_before": 221,
    "title": "Audio & Music Production (Must own MacBook)"
   },
@@ -10686,10 +10690,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-08T12:39:18Z",
-     3858
-    ],
-    [
      "2026-12-08T13:54:56Z",
      3854
     ],
@@ -10764,9 +10764,13 @@
     [
      "2026-12-09T17:54:38Z",
      3819
+    ],
+    [
+     "2026-12-09T18:48:50Z",
+     3820
     ]
    ],
-   "slots": 3819,
+   "slots": 3820,
    "slots_before": 3819,
    "title": "Finance (Deal Rooms, Accounting, ERP & BI) (Must own MacBook)"
   },
@@ -10827,10 +10831,6 @@
    "rate_min": 40.0,
    "reopen_count": 0,
    "slot_hist": [
-    [
-     "2026-12-08T14:52:29Z",
-     2984
-    ],
     [
      "2026-12-08T15:51:31Z",
      2978
@@ -10906,9 +10906,13 @@
     [
      "2026-12-09T17:54:38Z",
      2962
+    ],
+    [
+     "2026-12-09T18:48:50Z",
+     2958
     ]
    ],
-   "slots": 2962,
+   "slots": 2958,
    "slots_before": 2983,
    "title": "Creative, UI/UX & 3D Flagships (Must own MacBook)"
   },
@@ -10995,9 +10999,13 @@
     [
      "2026-12-09T17:54:38Z",
      2302
+    ],
+    [
+     "2026-12-09T18:48:50Z",
+     2303
     ]
    ],
-   "slots": 2302,
+   "slots": 2303,
    "slots_before": 2295,
    "title": "Recursive Self-Improvement (RSI — ML / RL Research Eng) (Must own MacBook)"
   },
@@ -11017,10 +11025,6 @@
    "rate_min": 40.0,
    "reopen_count": 1,
    "slot_hist": [
-    [
-     "2026-12-04T21:18:28Z",
-     585
-    ],
     [
      "2026-12-05T03:38:57Z",
      584
@@ -11096,9 +11100,13 @@
     [
      "2026-12-09T17:54:38Z",
      1519
+    ],
+    [
+     "2026-12-09T18:48:50Z",
+     1520
     ]
    ],
-   "slots": 1519,
+   "slots": 1520,
    "slots_before": 1515,
    "title": "Materials Science, Chemistry & Physics Simulation (Must own MacBook)"
   },
@@ -11194,10 +11202,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-08T12:39:18Z",
-     1626
-    ],
-    [
      "2026-12-08T13:54:56Z",
      1625
     ],
@@ -11272,9 +11276,13 @@
     [
      "2026-12-09T17:54:38Z",
      1623
+    ],
+    [
+     "2026-12-09T18:48:50Z",
+     1624
     ]
    ],
-   "slots": 1623,
+   "slots": 1624,
    "slots_before": 1620,
    "title": "Medical and HealthCare (Must own MacBook)"
   },
@@ -11409,9 +11417,13 @@
     [
      "2026-12-09T14:47:22Z",
      114
+    ],
+    [
+     "2026-12-09T18:48:50Z",
+     115
     ]
    ],
-   "slots": 114,
+   "slots": 115,
    "title": "Product Design & 3D Rendering (Must own MacBook)"
   },
   "list_AAABofcbjupzaGdCqQVJCZcf": {
@@ -11430,10 +11442,6 @@
    "rate_min": 40.0,
    "reopen_count": 0,
    "slot_hist": [
-    [
-     "2026-12-08T13:54:56Z",
-     8645
-    ],
     [
      "2026-12-08T14:52:29Z",
      8639
@@ -11509,10 +11517,14 @@
     [
      "2026-12-09T17:54:38Z",
      8684
+    ],
+    [
+     "2026-12-09T18:48:50Z",
+     8690
     ]
    ],
-   "slots": 8684,
-   "slots_before": 8698,
+   "slots": 8690,
+   "slots_before": 8684,
    "title": "Alignment & Enterprise SaaS Operations (Must own MacBook)"
   },
   "list_AAABofcbjzd6DwS3GRRA0bcA": {
@@ -11783,10 +11795,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-08T15:51:31Z",
-     7881
-    ],
-    [
      "2026-12-08T16:57:14Z",
      7882
     ],
@@ -11861,9 +11869,13 @@
     [
      "2026-12-09T17:54:38Z",
      7887
+    ],
+    [
+     "2026-12-09T18:48:50Z",
+     7885
     ]
    ],
-   "slots": 7887,
+   "slots": 7885,
    "slots_before": 7893,
    "title": "Software Engineering (Brownfield Repos, CI/CD, Cloud & Infra) (Must own MacBook)"
   },
@@ -11969,10 +11981,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-05T13:37:06Z",
-     902
-    ],
-    [
      "2026-12-05T18:12:14Z",
      901
     ],
@@ -12047,9 +12055,13 @@
     [
      "2026-12-09T17:54:38Z",
      566
+    ],
+    [
+     "2026-12-09T18:48:50Z",
+     565
     ]
    ],
-   "slots": 566,
+   "slots": 565,
    "slots_before": 418,
    "title": "Architecture, Landscape & Interior / Trade Show Design (Must own MacBook)"
   },
