@@ -5519,10 +5519,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-08T13:54:56Z",
-     4932
-    ],
-    [
      "2026-12-08T14:52:29Z",
      4925
     ],
@@ -5597,9 +5593,13 @@
     [
      "2026-12-09T14:47:22Z",
      4779
+    ],
+    [
+     "2026-12-09T16:23:26Z",
+     4761
     ]
    ],
-   "slots": 4779,
+   "slots": 4761,
    "slots_before": 4970,
    "title": "Retail Trader"
   },
@@ -10475,10 +10475,14 @@
     [
      "2026-12-09T14:47:22Z",
      558
+    ],
+    [
+     "2026-12-09T16:23:26Z",
+     561
     ]
    ],
-   "slots": 558,
-   "slots_before": 552,
+   "slots": 561,
+   "slots_before": 558,
    "title": "Quant Trading & Market Analytics (Must own MacBook)"
   },
   "list_AAABofcbjXJZRlgupLdGTpgP": {
@@ -10652,9 +10656,13 @@
     [
      "2026-12-09T09:36:55Z",
      121
+    ],
+    [
+     "2026-12-09T16:23:26Z",
+     122
     ]
    ],
-   "slots": 121,
+   "slots": 122,
    "title": "Game Dev, NFT/AR/VR & Game Art (Must own MacBook)"
   },
   "list_AAABofcbjf0kkd8nl9lPk7_M": {
@@ -10673,10 +10681,6 @@
    "rate_min": 40.0,
    "reopen_count": 0,
    "slot_hist": [
-    [
-     "2026-12-08T10:30:18Z",
-     3862
-    ],
     [
      "2026-12-08T11:33:38Z",
      3860
@@ -10752,9 +10756,13 @@
     [
      "2026-12-09T14:47:22Z",
      3823
+    ],
+    [
+     "2026-12-09T16:23:26Z",
+     3824
     ]
    ],
-   "slots": 3823,
+   "slots": 3824,
    "slots_before": 3819,
    "title": "Finance (Deal Rooms, Accounting, ERP & BI) (Must own MacBook)"
   },
@@ -10975,9 +10983,13 @@
     [
      "2026-12-09T12:57:14Z",
      2300
+    ],
+    [
+     "2026-12-09T16:23:26Z",
+     2301
     ]
    ],
-   "slots": 2300,
+   "slots": 2301,
    "slots_before": 2295,
    "title": "Recursive Self-Improvement (RSI — ML / RL Research Eng) (Must own MacBook)"
   },
@@ -11148,9 +11160,13 @@
     [
      "2026-12-09T11:20:11Z",
      519
+    ],
+    [
+     "2026-12-09T16:23:26Z",
+     520
     ]
    ],
-   "slots": 519,
+   "slots": 520,
    "title": "Chip Design (EDA, RTL, Analog & FPGA) (Must own MacBook)"
   },
   "list_AAABofcbjqcGs6bsQeZNdLm3": {
@@ -11169,10 +11185,6 @@
    "rate_min": 40.0,
    "reopen_count": 0,
    "slot_hist": [
-    [
-     "2026-12-08T09:27:42Z",
-     1631
-    ],
     [
      "2026-12-08T11:33:38Z",
      1629
@@ -11248,9 +11260,13 @@
     [
      "2026-12-09T14:47:22Z",
      1623
+    ],
+    [
+     "2026-12-09T16:23:26Z",
+     1622
     ]
    ],
-   "slots": 1623,
+   "slots": 1622,
    "slots_before": 1620,
    "title": "Medical and HealthCare (Must own MacBook)"
   },
@@ -11407,10 +11423,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-08T10:30:18Z",
-     8646
-    ],
-    [
      "2026-12-08T12:39:18Z",
      8649
     ],
@@ -11485,9 +11497,13 @@
     [
      "2026-12-09T14:47:22Z",
      8696
+    ],
+    [
+     "2026-12-09T16:23:26Z",
+     8687
     ]
    ],
-   "slots": 8696,
+   "slots": 8687,
    "slots_before": 8698,
    "title": "Alignment & Enterprise SaaS Operations (Must own MacBook)"
   },
@@ -11732,9 +11748,13 @@
     [
      "2026-12-09T11:20:11Z",
      1582
+    ],
+    [
+     "2026-12-09T16:23:26Z",
+     1581
     ]
    ],
-   "slots": 1582,
+   "slots": 1581,
    "slots_before": 1582,
    "title": "Legal & Compliance (Must own MacBook)"
   },
@@ -11754,10 +11774,6 @@
    "rate_min": 40.0,
    "reopen_count": 0,
    "slot_hist": [
-    [
-     "2026-12-08T13:54:56Z",
-     7889
-    ],
     [
      "2026-12-08T14:52:29Z",
      7884
@@ -11833,9 +11849,13 @@
     [
      "2026-12-09T14:47:22Z",
      7892
+    ],
+    [
+     "2026-12-09T16:23:26Z",
+     7890
     ]
    ],
-   "slots": 7892,
+   "slots": 7890,
    "slots_before": 7893,
    "title": "Software Engineering (Brownfield Repos, CI/CD, Cloud & Infra) (Must own MacBook)"
   },
@@ -11910,9 +11930,13 @@
     [
      "2026-12-09T14:47:22Z",
      830
+    ],
+    [
+     "2026-12-09T16:23:26Z",
+     831
     ]
    ],
-   "slots": 830,
+   "slots": 831,
    "slots_before": 826,
    "title": "Hardware Design (Mechanical CAD, CAE, BIM & PCB) (Must own MacBook)"
   },
@@ -13205,7 +13229,7 @@
    "first_seen": "2026-12-06T18:09:02Z",
    "id": "list_AAABoke9AO-GUfXFyONDeJGR",
    "location": "Remote",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-12-05T19:44:59",
    "rate_freq": "hourly",
    "rate_max": 150.0,
