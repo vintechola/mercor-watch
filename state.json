@@ -137,20 +137,21 @@
    "title": "Accounting Expert"
   },
   "list_AAABn2445JJgOdUpk4dC65kk": {
-   "active": false,
+   "active": true,
    "category": "Language and Audio",
-   "closed_at": "2026-11-27T19:28:14Z",
+   "closed_at": null,
    "commitment": "hourly",
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABn2445JJgOdUpk4dC65kk",
    "location": "Remote",
-   "misses": 2,
+   "low_alerted": false,
+   "misses": 0,
    "posted": "2026-07-17T03:57:30",
    "rate_freq": "hourly",
    "rate_max": 100.0,
    "rate_min": 50.0,
-   "reopen_count": 0,
-   "slots": 1,
+   "reopen_count": 1,
+   "slots": 5,
    "title": "Voice Actor: CX Agent Voice Cloning (African American)"
   },
   "list_AAABn4KNStkBMy2K25lN2ati": {
@@ -405,20 +406,21 @@
    "title": "Data Scientist Talent Network"
   },
   "list_AAABn7QE-IGAlH7zJwpKN6uM": {
-   "active": false,
+   "active": true,
    "category": "Language and Audio",
-   "closed_at": "2026-11-24T18:27:13Z",
+   "closed_at": null,
    "commitment": "hourly",
    "first_seen": "2026-11-23T21:54:11Z",
    "id": "list_AAABn7QE-IGAlH7zJwpKN6uM",
    "location": "Remote",
-   "misses": 2,
+   "low_alerted": false,
+   "misses": 0,
    "posted": "2026-07-30T17:14:12",
    "rate_freq": "hourly",
    "rate_max": 100.0,
    "rate_min": 50.0,
-   "reopen_count": 0,
-   "slots": 1,
+   "reopen_count": 1,
+   "slots": 4,
    "title": "Voice Actor: CX Agent Voice Cloning (Australian English)"
   },
   "list_AAABn7QFFl-KZetwbZ5BB6R1": {
@@ -1029,20 +1031,21 @@
    "title": "Customer Success Engineer (India)"
   },
   "list_AAABnQw10KNPyjduO8lAFo-e": {
-   "active": false,
+   "active": true,
    "category": "Language and Audio",
-   "closed_at": "2026-11-24T18:27:13Z",
+   "closed_at": null,
    "commitment": "hourly",
    "first_seen": "2026-11-23T21:03:30Z",
    "id": "list_AAABnQw10KNPyjduO8lAFo-e",
    "location": "Remote",
-   "misses": 2,
+   "low_alerted": false,
+   "misses": 0,
    "posted": "2026-03-20T17:05:47",
    "rate_freq": "hourly",
    "rate_max": 200.0,
    "rate_min": 50.0,
-   "reopen_count": 0,
-   "slots": 1,
+   "reopen_count": 1,
+   "slots": 4,
    "title": "Voice Actor: CX Agent Voice Cloning (USA)"
   },
   "list_AAABnY3OUdmzni2lUiBJ7IiS": {
@@ -1863,20 +1866,21 @@
    "title": "Voice Actor: CX Agent Voice Cloning (Spanish - Peru)"
   },
   "list_AAABnxIY9_U0wUIMB3JBp7IO": {
-   "active": false,
+   "active": true,
    "category": "Language and Audio",
-   "closed_at": "2026-11-27T19:28:14Z",
+   "closed_at": null,
    "commitment": "hourly",
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABnxIY9_U0wUIMB3JBp7IO",
    "location": "Remote",
-   "misses": 2,
+   "low_alerted": false,
+   "misses": 0,
    "posted": "2026-06-29T06:37:34",
    "rate_freq": "hourly",
    "rate_max": 100.0,
    "rate_min": 50.0,
-   "reopen_count": 0,
-   "slots": 1,
+   "reopen_count": 1,
+   "slots": 5,
    "title": "Voice Actor: CX Agent Voice Cloning (Southern USA)"
   },
   "list_AAABnzh0-n7dhIrcl7ZCpq5r": {
@@ -5523,10 +5527,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-08T20:42:31Z",
-     4862
-    ],
-    [
      "2026-12-08T21:37:08Z",
      4848
     ],
@@ -5601,9 +5601,13 @@
     [
      "2026-12-09T23:14:21Z",
      4883
+    ],
+    [
+     "2026-12-10T00:23:29Z",
+     4873
     ]
    ],
-   "slots": 4883,
+   "slots": 4873,
    "slots_before": 4723,
    "title": "Retail Trader"
   },
@@ -9509,20 +9513,20 @@
    "title": "Law Expert"
   },
   "list_AAABoddartrKlmqr13pC7I-j": {
-   "active": false,
+   "active": true,
    "category": null,
-   "closed_at": "2026-11-20T04:22:47Z",
+   "closed_at": null,
    "commitment": "hourly",
    "first_seen": "2026-11-14T19:36:44Z",
    "id": "list_AAABoddartrKlmqr13pC7I-j",
    "location": "Remote (US preferred, open worldwide)",
-   "low_alerted": true,
-   "misses": 2,
+   "low_alerted": false,
+   "misses": 0,
    "posted": "2026-11-14T00:00:07",
    "rate_freq": "hourly",
    "rate_max": 95.0,
    "rate_min": 95.0,
-   "reopen_count": 0,
+   "reopen_count": 1,
    "slot_hist": [
     [
      "2026-11-18T16:27:14Z",
@@ -9605,7 +9609,7 @@
      1
     ]
    ],
-   "slots": 1,
+   "slots": 26,
    "title": "Accounting Expert"
   },
   "list_AAABoddaxN8U-VxGZ5BD-Y_n": {
@@ -9710,20 +9714,20 @@
    "title": "FP&A Expert"
   },
   "list_AAABoddbQUy7LCQO6PFLPLqP": {
-   "active": false,
+   "active": true,
    "category": null,
-   "closed_at": "2026-11-19T12:46:34Z",
+   "closed_at": null,
    "commitment": "hourly",
    "first_seen": "2026-11-14T19:36:44Z",
    "id": "list_AAABoddbQUy7LCQO6PFLPLqP",
    "location": "Remote (US preferred, open worldwide)",
-   "low_alerted": true,
-   "misses": 2,
+   "low_alerted": false,
+   "misses": 0,
    "posted": "2026-11-14T00:00:44",
    "rate_freq": "hourly",
    "rate_max": 110.0,
    "rate_min": 110.0,
-   "reopen_count": 0,
+   "reopen_count": 1,
    "slot_hist": [
     [
      "2026-11-17T14:49:56Z",
@@ -9806,7 +9810,7 @@
      2
     ]
    ],
-   "slots": 2,
+   "slots": 43,
    "title": "Investment Banking Expert"
   },
   "list_AAABoddbbisYP56FZhpJV7as": {
@@ -10716,10 +10720,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-08T18:40:18Z",
-     3841
-    ],
-    [
      "2026-12-08T19:50:22Z",
      3837
     ],
@@ -10794,9 +10794,13 @@
     [
      "2026-12-09T23:14:21Z",
      3959
+    ],
+    [
+     "2026-12-10T00:23:29Z",
+     3957
     ]
    ],
-   "slots": 3959,
+   "slots": 3957,
    "slots_before": 3952,
    "title": "Finance (Deal Rooms, Accounting, ERP & BI) (Must own MacBook)"
   },
@@ -10857,10 +10861,6 @@
    "rate_min": 40.0,
    "reopen_count": 0,
    "slot_hist": [
-    [
-     "2026-12-08T20:42:31Z",
-     2981
-    ],
     [
      "2026-12-08T21:37:08Z",
      2978
@@ -10936,9 +10936,13 @@
     [
      "2026-12-09T23:14:21Z",
      3048
+    ],
+    [
+     "2026-12-10T00:23:29Z",
+     3043
     ]
    ],
-   "slots": 3048,
+   "slots": 3043,
    "slots_before": 2965,
    "title": "Creative, UI/UX & 3D Flagships (Must own MacBook)"
   },
@@ -11509,10 +11513,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-08T19:50:22Z",
-     8645
-    ],
-    [
      "2026-12-08T20:42:31Z",
      8681
     ],
@@ -11587,9 +11587,13 @@
     [
      "2026-12-09T23:14:21Z",
      8901
+    ],
+    [
+     "2026-12-10T00:23:29Z",
+     8900
     ]
    ],
-   "slots": 8901,
+   "slots": 8900,
    "slots_before": 8901,
    "title": "Alignment & Enterprise SaaS Operations (Must own MacBook)"
   },
@@ -11764,10 +11768,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-08T16:57:14Z",
-     1596
-    ],
-    [
      "2026-12-08T18:40:18Z",
      1595
     ],
@@ -11842,9 +11842,13 @@
     [
      "2026-12-09T23:14:21Z",
      1639
+    ],
+    [
+     "2026-12-10T00:23:29Z",
+     1638
     ]
    ],
-   "slots": 1639,
+   "slots": 1638,
    "slots_before": 1636,
    "title": "Legal & Compliance (Must own MacBook)"
   },
@@ -11864,10 +11868,6 @@
    "rate_min": 40.0,
    "reopen_count": 0,
    "slot_hist": [
-    [
-     "2026-12-08T20:42:31Z",
-     7874
-    ],
     [
      "2026-12-08T21:37:08Z",
      7876
@@ -11943,9 +11943,13 @@
     [
      "2026-12-09T23:14:21Z",
      8288
+    ],
+    [
+     "2026-12-10T00:23:29Z",
+     8289
     ]
    ],
-   "slots": 8288,
+   "slots": 8289,
    "slots_before": 8257,
    "title": "Software Engineering (Brownfield Repos, CI/CD, Cloud & Infra) (Must own MacBook)"
   },
@@ -12040,9 +12044,13 @@
     [
      "2026-12-09T22:04:30Z",
      860
+    ],
+    [
+     "2026-12-10T00:23:29Z",
+     861
     ]
    ],
-   "slots": 860,
+   "slots": 861,
    "slots_before": 832,
    "title": "Hardware Design (Mechanical CAD, CAE, BIM & PCB) (Must own MacBook)"
   },
@@ -12840,9 +12848,13 @@
     [
      "2026-12-09T22:04:30Z",
      20
+    ],
+    [
+     "2026-12-10T00:23:29Z",
+     17
     ]
    ],
-   "slots": 20,
+   "slots": 17,
    "slots_before": 36,
    "title": "Professional Video Editor"
   },
