@@ -1666,14 +1666,14 @@
    "title": "Public Health Expert"
   },
   "list_AAABnbZyA4_gXfJsVdJPW44R": {
-   "active": true,
+   "active": false,
    "category": "Law",
-   "closed_at": null,
+   "closed_at": "2026-12-10T23:03:50Z",
    "commitment": "part-time",
    "first_seen": "2026-11-27T02:46:10Z",
    "id": "list_AAABnbZyA4_gXfJsVdJPW44R",
    "location": "Remote",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-04-22T18:26:59",
    "rate_freq": "one-time",
    "rate_max": 2150.0,
@@ -5550,10 +5550,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-09T17:54:38Z",
-     4750
-    ],
-    [
      "2026-12-09T18:48:50Z",
      4746
     ],
@@ -5628,9 +5624,13 @@
     [
      "2026-12-10T21:56:44Z",
      4799
+    ],
+    [
+     "2026-12-10T23:03:50Z",
+     4787
     ]
    ],
-   "slots": 4799,
+   "slots": 4787,
    "slots_before": 4839,
    "title": "Retail Trader"
   },
@@ -10448,10 +10448,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-08T16:57:14Z",
-     548
-    ],
-    [
      "2026-12-08T17:49:38Z",
      550
     ],
@@ -10526,9 +10522,13 @@
     [
      "2026-12-10T19:13:13Z",
      606
+    ],
+    [
+     "2026-12-10T23:03:50Z",
+     607
     ]
    ],
-   "slots": 606,
+   "slots": 607,
    "slots_before": 601,
    "title": "Quant Trading & Market Analytics (Must own MacBook)"
   },
@@ -10548,10 +10548,6 @@
    "rate_min": 40.0,
    "reopen_count": 1,
    "slot_hist": [
-    [
-     "2026-12-05T21:36:44Z",
-     632
-    ],
     [
      "2026-12-08T06:44:36Z",
      222
@@ -10627,9 +10623,13 @@
     [
      "2026-12-10T19:13:13Z",
      323
+    ],
+    [
+     "2026-12-10T23:03:50Z",
+     324
     ]
    ],
-   "slots": 323,
+   "slots": 324,
    "slots_before": 313,
    "title": "Audio & Music Production (Must own MacBook)"
   },
@@ -10751,10 +10751,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-09T11:20:11Z",
-     3827
-    ],
-    [
      "2026-12-09T14:47:22Z",
      3823
     ],
@@ -10829,10 +10825,14 @@
     [
      "2026-12-10T21:56:44Z",
      4069
+    ],
+    [
+     "2026-12-10T23:03:50Z",
+     4085
     ]
    ],
-   "slots": 4069,
-   "slots_before": 4065,
+   "slots": 4085,
+   "slots_before": 4069,
    "title": "Finance (Deal Rooms, Accounting, ERP & BI) (Must own MacBook)"
   },
   "list_AAABofcbjkdYncRWCDxIdJNr": {
@@ -10925,10 +10925,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-09T11:20:11Z",
-     2971
-    ],
-    [
      "2026-12-09T12:57:14Z",
      2969
     ],
@@ -11003,10 +10999,14 @@
     [
      "2026-12-10T21:56:44Z",
      3143
+    ],
+    [
+     "2026-12-10T23:03:50Z",
+     3148
     ]
    ],
-   "slots": 3143,
-   "slots_before": 3137,
+   "slots": 3148,
+   "slots_before": 3143,
    "title": "Creative, UI/UX & 3D Flagships (Must own MacBook)"
   },
   "list_AAABofcbjmitKQUACNFDIrEv": {
@@ -11025,10 +11025,6 @@
    "rate_min": 40.0,
    "reopen_count": 0,
    "slot_hist": [
-    [
-     "2026-12-08T20:42:31Z",
-     2291
-    ],
     [
      "2026-12-08T22:32:19Z",
      2293
@@ -11104,10 +11100,14 @@
     [
      "2026-12-10T21:56:44Z",
      2379
+    ],
+    [
+     "2026-12-10T23:03:50Z",
+     2389
     ]
    ],
-   "slots": 2379,
-   "slots_before": 2372,
+   "slots": 2389,
+   "slots_before": 2379,
    "title": "Recursive Self-Improvement (RSI — ML / RL Research Eng) (Must own MacBook)"
   },
   "list_AAABofcbjnbKOW0Z6fBLnYxd": {
@@ -11126,10 +11126,6 @@
    "rate_min": 40.0,
    "reopen_count": 1,
    "slot_hist": [
-    [
-     "2026-12-08T23:34:06Z",
-     1513
-    ],
     [
      "2026-12-09T02:58:02Z",
      1515
@@ -11205,9 +11201,13 @@
     [
      "2026-12-10T19:13:13Z",
      1637
+    ],
+    [
+     "2026-12-10T23:03:50Z",
+     1639
     ]
    ],
-   "slots": 1637,
+   "slots": 1639,
    "slots_before": 1629,
    "title": "Materials Science, Chemistry & Physics Simulation (Must own MacBook)"
   },
@@ -11227,10 +11227,6 @@
    "rate_min": 40.0,
    "reopen_count": 0,
    "slot_hist": [
-    [
-     "2026-12-07T17:54:02Z",
-     677
-    ],
     [
      "2026-12-07T20:25:35Z",
      679
@@ -11306,9 +11302,13 @@
     [
      "2026-12-10T20:39:16Z",
      536
+    ],
+    [
+     "2026-12-10T23:03:50Z",
+     537
     ]
    ],
-   "slots": 536,
+   "slots": 537,
    "slots_before": 531,
    "title": "Chip Design (EDA, RTL, Analog & FPGA) (Must own MacBook)"
   },
@@ -11328,10 +11328,6 @@
    "rate_min": 40.0,
    "reopen_count": 0,
    "slot_hist": [
-    [
-     "2026-12-09T04:18:26Z",
-     1620
-    ],
     [
      "2026-12-09T07:35:01Z",
      1624
@@ -11407,10 +11403,14 @@
     [
      "2026-12-10T20:39:16Z",
      1762
+    ],
+    [
+     "2026-12-10T23:03:50Z",
+     1767
     ]
    ],
-   "slots": 1762,
-   "slots_before": 1755,
+   "slots": 1767,
+   "slots_before": 1762,
    "title": "Medical and HealthCare (Must own MacBook)"
   },
   "list_AAABofcbjsKip_XMQKdBCreP": {
@@ -11429,10 +11429,6 @@
    "rate_min": 40.0,
    "reopen_count": 0,
    "slot_hist": [
-    [
-     "2026-12-08T16:57:14Z",
-     1673
-    ],
     [
      "2026-12-08T19:50:22Z",
      1670
@@ -11508,10 +11504,14 @@
     [
      "2026-12-10T21:56:44Z",
      1739
+    ],
+    [
+     "2026-12-10T23:03:50Z",
+     1743
     ]
    ],
-   "slots": 1739,
-   "slots_before": 1733,
+   "slots": 1743,
+   "slots_before": 1739,
    "title": "Biology, Bioinformatics & Medical Imaging (Must own MacBook)"
   },
   "list_AAABofcbjuntVWHUFgxC7bY2": {
@@ -11624,10 +11624,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-09T14:47:22Z",
-     8696
-    ],
-    [
      "2026-12-09T16:23:26Z",
      8687
     ],
@@ -11702,10 +11698,14 @@
     [
      "2026-12-10T21:56:44Z",
      9053
+    ],
+    [
+     "2026-12-10T23:03:50Z",
+     9067
     ]
    ],
-   "slots": 9053,
-   "slots_before": 9050,
+   "slots": 9067,
+   "slots_before": 9053,
    "title": "Alignment & Enterprise SaaS Operations (Must own MacBook)"
   },
   "list_AAABofcbjzd6DwS3GRRA0bcA": {
@@ -11724,10 +11724,6 @@
    "rate_min": 40.0,
    "reopen_count": 1,
    "slot_hist": [
-    [
-     "2026-12-08T21:37:08Z",
-     3568
-    ],
     [
      "2026-12-08T23:34:06Z",
      3572
@@ -11803,9 +11799,13 @@
     [
      "2026-12-10T20:39:16Z",
      3607
+    ],
+    [
+     "2026-12-10T23:03:50Z",
+     3608
     ]
    ],
-   "slots": 3607,
+   "slots": 3608,
    "slots_before": 3606,
    "title": "Cybersecurity & Reverse Engineering (Must own MacBook)"
   },
@@ -12000,10 +12000,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-09T17:54:38Z",
-     7887
-    ],
-    [
      "2026-12-09T18:48:50Z",
      7885
     ],
@@ -12078,10 +12074,14 @@
     [
      "2026-12-10T21:56:44Z",
      8586
+    ],
+    [
+     "2026-12-10T23:03:50Z",
+     8604
     ]
    ],
-   "slots": 8586,
-   "slots_before": 8576,
+   "slots": 8604,
+   "slots_before": 8586,
    "title": "Software Engineering (Brownfield Repos, CI/CD, Cloud & Infra) (Must own MacBook)"
   },
   "list_AAABofciengQ5SgzKihAqqm3": {
@@ -12202,10 +12202,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-08T12:39:18Z",
-     568
-    ],
-    [
      "2026-12-08T16:57:14Z",
      569
     ],
@@ -12280,9 +12276,13 @@
     [
      "2026-12-10T20:39:16Z",
      550
+    ],
+    [
+     "2026-12-10T23:03:50Z",
+     552
     ]
    ],
-   "slots": 550,
+   "slots": 552,
    "slots_before": 565,
    "title": "Architecture, Landscape & Interior / Trade Show Design (Must own MacBook)"
   },
@@ -12302,10 +12302,6 @@
    "rate_min": 130.0,
    "reopen_count": 1,
    "slot_hist": [
-    [
-     "2026-12-04T22:12:52Z",
-     208
-    ],
     [
      "2026-12-04T23:10:07Z",
      206
@@ -12381,9 +12377,13 @@
     [
      "2026-12-06T07:58:44Z",
      179
+    ],
+    [
+     "2026-12-10T23:03:50Z",
+     121
     ]
    ],
-   "slots": 124,
+   "slots": 121,
    "title": "Higher Education Experts"
   },
   "list_AAABog7vaaMr5nj4ulxCxpG4": {
@@ -13061,9 +13061,13 @@
     [
      "2026-12-10T05:37:40Z",
      11
+    ],
+    [
+     "2026-12-10T23:03:50Z",
+     10
     ]
    ],
-   "slots": 11,
+   "slots": 10,
    "title": "Senior Product Evaluation Panelist – Enterprise/B2B Software (Pilot)"
   },
   "list_AAABojhKgTYwwN0ACipF7oQa": {
