@@ -4662,9 +4662,13 @@
     [
      "2026-12-10T03:59:10Z",
      5
+    ],
+    [
+     "2026-12-10T09:30:03Z",
+     4
     ]
    ],
-   "slots": 5,
+   "slots": 4,
    "title": "Finance Expert"
   },
   "list_AAABoOppU3x5v3XMbLRHP4rK": {
@@ -5534,10 +5538,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-09T01:57:02Z",
-     4817
-    ],
-    [
      "2026-12-09T02:58:02Z",
      4815
     ],
@@ -5612,9 +5612,13 @@
     [
      "2026-12-10T07:19:59Z",
      4845
+    ],
+    [
+     "2026-12-10T09:30:03Z",
+     4841
     ]
    ],
-   "slots": 4845,
+   "slots": 4841,
    "slots_before": 4723,
    "title": "Retail Trader"
   },
@@ -10634,10 +10638,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-05T09:31:41Z",
-     927
-    ],
-    [
      "2026-12-05T17:27:59Z",
      928
     ],
@@ -10712,9 +10712,13 @@
     [
      "2026-12-10T07:19:59Z",
      102
+    ],
+    [
+     "2026-12-10T09:30:03Z",
+     100
     ]
    ],
-   "slots": 102,
+   "slots": 100,
    "slots_before": 134,
    "title": "Game Dev, NFT/AR/VR & Game Art (Must own MacBook)"
   },
@@ -10893,10 +10897,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-09T01:57:02Z",
-     2983
-    ],
-    [
      "2026-12-09T02:58:02Z",
      2991
     ],
@@ -10971,9 +10971,13 @@
     [
      "2026-12-10T07:19:59Z",
      3107
+    ],
+    [
+     "2026-12-10T09:30:03Z",
+     3106
     ]
    ],
-   "slots": 3107,
+   "slots": 3106,
    "slots_before": 3096,
    "title": "Creative, UI/UX & 3D Flagships (Must own MacBook)"
   },
@@ -11580,10 +11584,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-09T00:32:29Z",
-     8702
-    ],
-    [
      "2026-12-09T01:57:02Z",
      8698
     ],
@@ -11658,9 +11658,13 @@
     [
      "2026-12-10T07:19:59Z",
      8985
+    ],
+    [
+     "2026-12-10T09:30:03Z",
+     8982
     ]
    ],
-   "slots": 8985,
+   "slots": 8982,
    "slots_before": 8957,
    "title": "Alignment & Enterprise SaaS Operations (Must own MacBook)"
   },
@@ -11680,10 +11684,6 @@
    "rate_min": 40.0,
    "reopen_count": 1,
    "slot_hist": [
-    [
-     "2026-12-05T18:12:14Z",
-     733
-    ],
     [
      "2026-12-05T20:08:18Z",
      732
@@ -11759,9 +11759,13 @@
     [
      "2026-12-10T07:19:59Z",
      3611
+    ],
+    [
+     "2026-12-10T09:30:03Z",
+     3608
     ]
    ],
-   "slots": 3611,
+   "slots": 3608,
    "slots_before": 3605,
    "title": "Cybersecurity & Reverse Engineering (Must own MacBook)"
   },
@@ -11816,9 +11820,13 @@
     [
      "2026-12-10T03:59:10Z",
      2956
+    ],
+    [
+     "2026-12-10T09:30:03Z",
+     2955
     ]
    ],
-   "slots": 2956,
+   "slots": 2955,
    "slots_before": 851,
    "title": "Astrophysics, High-Energy Physics & Plasma / Fluids (Must own MacBook)"
   },
@@ -11940,10 +11948,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-09T02:58:02Z",
-     7895
-    ],
-    [
      "2026-12-09T04:18:26Z",
      7893
     ],
@@ -12018,9 +12022,13 @@
     [
      "2026-12-10T07:19:59Z",
      8462
+    ],
+    [
+     "2026-12-10T09:30:03Z",
+     8461
     ]
    ],
-   "slots": 8462,
+   "slots": 8461,
    "slots_before": 8399,
    "title": "Software Engineering (Brownfield Repos, CI/CD, Cloud & Infra) (Must own MacBook)"
   },
