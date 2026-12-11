@@ -5554,10 +5554,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-10T05:37:40Z",
-     4852
-    ],
-    [
      "2026-12-10T07:19:59Z",
      4845
     ],
@@ -5632,9 +5628,13 @@
     [
      "2026-12-11T11:55:34Z",
      4793
+    ],
+    [
+     "2026-12-11T13:11:23Z",
+     4788
     ]
    ],
-   "slots": 4793,
+   "slots": 4788,
    "slots_before": 4780,
    "title": "Retail Trader"
   },
@@ -10755,10 +10755,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-09T23:14:21Z",
-     3959
-    ],
-    [
      "2026-12-10T00:23:29Z",
      3957
     ],
@@ -10833,9 +10829,13 @@
     [
      "2026-12-11T11:55:34Z",
      4111
+    ],
+    [
+     "2026-12-11T13:11:23Z",
+     4112
     ]
    ],
-   "slots": 4111,
+   "slots": 4112,
    "slots_before": 4098,
    "title": "Finance (Deal Rooms, Accounting, ERP & BI) (Must own MacBook)"
   },
@@ -11244,10 +11244,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-08T22:32:19Z",
-     684
-    ],
-    [
      "2026-12-09T07:35:01Z",
      685
     ],
@@ -11322,9 +11318,13 @@
     [
      "2026-12-11T11:55:34Z",
      530
+    ],
+    [
+     "2026-12-11T13:11:23Z",
+     528
     ]
    ],
-   "slots": 530,
+   "slots": 528,
    "slots_before": 531,
    "title": "Chip Design (EDA, RTL, Analog & FPGA) (Must own MacBook)"
   },
@@ -11547,10 +11547,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-07T23:32:26Z",
-     846
-    ],
-    [
      "2026-12-08T08:10:23Z",
      847
     ],
@@ -11625,9 +11621,13 @@
     [
      "2026-12-11T11:55:34Z",
      98
+    ],
+    [
+     "2026-12-11T13:11:23Z",
+     96
     ]
    ],
-   "slots": 98,
+   "slots": 96,
    "slots_before": 115,
    "title": "Product Design & 3D Rendering (Must own MacBook)"
   },
@@ -11647,10 +11647,6 @@
    "rate_min": 40.0,
    "reopen_count": 0,
    "slot_hist": [
-    [
-     "2026-12-10T00:23:29Z",
-     8900
-    ],
     [
      "2026-12-10T02:17:09Z",
      8930
@@ -11726,9 +11722,13 @@
     [
      "2026-12-11T11:55:34Z",
      9096
+    ],
+    [
+     "2026-12-11T13:11:23Z",
+     9097
     ]
    ],
-   "slots": 9096,
+   "slots": 9097,
    "slots_before": 9091,
    "title": "Alignment & Enterprise SaaS Operations (Must own MacBook)"
   },
@@ -11748,10 +11748,6 @@
    "rate_min": 40.0,
    "reopen_count": 1,
    "slot_hist": [
-    [
-     "2026-12-10T02:17:09Z",
-     3628
-    ],
     [
      "2026-12-10T03:59:10Z",
      3611
@@ -11827,9 +11823,13 @@
     [
      "2026-12-11T11:55:34Z",
      3560
+    ],
+    [
+     "2026-12-11T13:11:23Z",
+     3554
     ]
    ],
-   "slots": 3560,
+   "slots": 3554,
    "slots_before": 3606,
    "title": "Cybersecurity & Reverse Engineering (Must own MacBook)"
   },
@@ -12238,10 +12238,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-09T17:54:38Z",
-     566
-    ],
-    [
      "2026-12-09T18:48:50Z",
      565
     ],
@@ -12316,9 +12312,13 @@
     [
      "2026-12-11T10:26:54Z",
      540
+    ],
+    [
+     "2026-12-11T13:11:23Z",
+     536
     ]
    ],
-   "slots": 540,
+   "slots": 536,
    "slots_before": 565,
    "title": "Architecture, Landscape & Interior / Trade Show Design (Must own MacBook)"
   },
