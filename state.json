@@ -5554,10 +5554,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-11T11:55:34Z",
-     4793
-    ],
-    [
      "2026-12-11T13:11:23Z",
      4788
     ],
@@ -5632,9 +5628,13 @@
     [
      "2026-12-12T13:00:01Z",
      4732
+    ],
+    [
+     "2026-12-12T14:24:20Z",
+     4720
     ]
    ],
-   "slots": 4732,
+   "slots": 4720,
    "slots_before": 4725,
    "title": "Retail Trader"
   },
@@ -10761,10 +10761,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-10T21:56:44Z",
-     4069
-    ],
-    [
      "2026-12-10T23:03:50Z",
      4085
     ],
@@ -10839,9 +10835,13 @@
     [
      "2026-12-12T10:57:08Z",
      4330
+    ],
+    [
+     "2026-12-12T14:24:20Z",
+     4332
     ]
    ],
-   "slots": 4330,
+   "slots": 4332,
    "slots_before": 4181,
    "title": "Finance (Deal Rooms, Accounting, ERP & BI) (Must own MacBook)"
   },
@@ -10955,10 +10955,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-10T21:56:44Z",
-     3143
-    ],
-    [
      "2026-12-10T23:03:50Z",
      3148
     ],
@@ -11033,9 +11029,13 @@
     [
      "2026-12-12T10:57:08Z",
      3645
+    ],
+    [
+     "2026-12-12T14:24:20Z",
+     3647
     ]
    ],
-   "slots": 3645,
+   "slots": 3647,
    "slots_before": 3206,
    "title": "Creative, UI/UX & 3D Flagships (Must own MacBook)"
   },
@@ -11055,10 +11055,6 @@
    "rate_min": 40.0,
    "reopen_count": 0,
    "slot_hist": [
-    [
-     "2026-12-09T20:59:18Z",
-     2343
-    ],
     [
      "2026-12-09T22:04:30Z",
      2349
@@ -11134,9 +11130,13 @@
     [
      "2026-12-12T10:57:08Z",
      2461
+    ],
+    [
+     "2026-12-12T14:24:20Z",
+     2460
     ]
    ],
-   "slots": 2461,
+   "slots": 2460,
    "slots_before": 2401,
    "title": "Recursive Self-Improvement (RSI — ML / RL Research Eng) (Must own MacBook)"
   },
@@ -11359,10 +11359,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-10T20:39:16Z",
-     1762
-    ],
-    [
      "2026-12-10T23:03:50Z",
      1767
     ],
@@ -11437,10 +11433,14 @@
     [
      "2026-12-12T10:57:08Z",
      1898
+    ],
+    [
+     "2026-12-12T14:24:20Z",
+     1902
     ]
    ],
-   "slots": 1898,
-   "slots_before": 1799,
+   "slots": 1902,
+   "slots_before": 1898,
    "title": "Medical and HealthCare (Must own MacBook)"
   },
   "list_AAABofcbjsKip_XMQKdBCreP": {
@@ -11662,10 +11662,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-11T08:48:36Z",
-     9089
-    ],
-    [
      "2026-12-11T10:26:54Z",
      9091
     ],
@@ -11740,10 +11736,14 @@
     [
      "2026-12-12T13:00:01Z",
      9681
+    ],
+    [
+     "2026-12-12T14:24:20Z",
+     9688
     ]
    ],
-   "slots": 9681,
-   "slots_before": 9146,
+   "slots": 9688,
+   "slots_before": 9681,
    "title": "Alignment & Enterprise SaaS Operations (Must own MacBook)"
   },
   "list_AAABofcbjzd6DwS3GRRA0bcA": {
@@ -11762,10 +11762,6 @@
    "rate_min": 40.0,
    "reopen_count": 1,
    "slot_hist": [
-    [
-     "2026-12-11T06:52:23Z",
-     3577
-    ],
     [
      "2026-12-11T08:48:36Z",
      3570
@@ -11841,9 +11837,13 @@
     [
      "2026-12-12T13:00:01Z",
      3535
+    ],
+    [
+     "2026-12-12T14:24:20Z",
+     3534
     ]
    ],
-   "slots": 3535,
+   "slots": 3534,
    "slots_before": 3511,
    "title": "Cybersecurity & Reverse Engineering (Must own MacBook)"
   },
@@ -11938,9 +11938,13 @@
     [
      "2026-12-12T10:57:08Z",
      2949
+    ],
+    [
+     "2026-12-12T14:24:20Z",
+     2950
     ]
    ],
-   "slots": 2949,
+   "slots": 2950,
    "slots_before": 2945,
    "title": "Astrophysics, High-Energy Physics & Plasma / Fluids (Must own MacBook)"
   },
@@ -12264,10 +12268,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-10T19:13:13Z",
-     551
-    ],
-    [
      "2026-12-10T20:39:16Z",
      550
     ],
@@ -12342,9 +12342,13 @@
     [
      "2026-12-12T11:58:24Z",
      538
+    ],
+    [
+     "2026-12-12T14:24:20Z",
+     537
     ]
    ],
-   "slots": 538,
+   "slots": 537,
    "slots_before": 517,
    "title": "Architecture, Landscape & Interior / Trade Show Design (Must own MacBook)"
   },
