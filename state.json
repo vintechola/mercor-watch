@@ -5554,10 +5554,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-10T21:56:44Z",
-     4799
-    ],
-    [
      "2026-12-10T23:03:50Z",
      4787
     ],
@@ -5632,9 +5628,13 @@
     [
      "2026-12-12T00:43:23Z",
      4752
+    ],
+    [
+     "2026-12-12T02:34:29Z",
+     4747
     ]
    ],
-   "slots": 4752,
+   "slots": 4747,
    "slots_before": 4750,
    "title": "Retail Trader"
   },
@@ -10553,10 +10553,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-09T11:20:11Z",
-     223
-    ],
-    [
      "2026-12-09T17:54:38Z",
      224
     ],
@@ -10631,10 +10627,14 @@
     [
      "2026-12-11T23:45:13Z",
      324
+    ],
+    [
+     "2026-12-12T02:34:29Z",
+     327
     ]
    ],
-   "slots": 324,
-   "slots_before": 325,
+   "slots": 327,
+   "slots_before": 324,
    "title": "Audio & Music Production (Must own MacBook)"
   },
   "list_AAABofcbjc-ERYffi41N_LGL": {
@@ -10653,10 +10653,6 @@
    "rate_min": 40.0,
    "reopen_count": 0,
    "slot_hist": [
-    [
-     "2026-12-10T16:20:54Z",
-     100
-    ],
     [
      "2026-12-10T17:59:03Z",
      98
@@ -10732,9 +10728,13 @@
     [
      "2026-12-12T00:43:23Z",
      46
+    ],
+    [
+     "2026-12-12T02:34:29Z",
+     44
     ]
    ],
-   "slots": 46,
+   "slots": 44,
    "slots_before": 97,
    "title": "Game Dev, NFT/AR/VR & Game Art (Must own MacBook)"
   },
@@ -10754,10 +10754,6 @@
    "rate_min": 40.0,
    "reopen_count": 0,
    "slot_hist": [
-    [
-     "2026-12-10T16:20:54Z",
-     4054
-    ],
     [
      "2026-12-10T17:59:03Z",
      4055
@@ -10833,10 +10829,14 @@
     [
      "2026-12-11T23:45:13Z",
      4170
+    ],
+    [
+     "2026-12-12T02:34:29Z",
+     4178
     ]
    ],
-   "slots": 4170,
-   "slots_before": 4164,
+   "slots": 4178,
+   "slots_before": 4170,
    "title": "Finance (Deal Rooms, Accounting, ERP & BI) (Must own MacBook)"
   },
   "list_AAABofcbjkdYncRWCDxIdJNr": {
@@ -10941,10 +10941,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-10T09:30:03Z",
-     3106
-    ],
-    [
      "2026-12-10T12:40:55Z",
      3104
     ],
@@ -11019,9 +11015,13 @@
     [
      "2026-12-12T00:43:23Z",
      3201
+    ],
+    [
+     "2026-12-12T02:34:29Z",
+     3203
     ]
    ],
-   "slots": 3201,
+   "slots": 3203,
    "slots_before": 3197,
    "title": "Creative, UI/UX & 3D Flagships (Must own MacBook)"
   },
@@ -11143,10 +11143,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-09T19:57:18Z",
-     1521
-    ],
-    [
      "2026-12-09T20:59:18Z",
      1554
     ],
@@ -11221,9 +11217,13 @@
     [
      "2026-12-11T23:45:13Z",
      1643
+    ],
+    [
+     "2026-12-12T02:34:29Z",
+     1644
     ]
    ],
-   "slots": 1643,
+   "slots": 1644,
    "slots_before": 1629,
    "title": "Materials Science, Chemistry & Physics Simulation (Must own MacBook)"
   },
@@ -11345,10 +11345,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-10T07:19:59Z",
-     1731
-    ],
-    [
      "2026-12-10T12:40:55Z",
      1732
     ],
@@ -11423,9 +11419,13 @@
     [
      "2026-12-12T00:43:23Z",
      1793
+    ],
+    [
+     "2026-12-12T02:34:29Z",
+     1795
     ]
    ],
-   "slots": 1793,
+   "slots": 1795,
    "slots_before": 1785,
    "title": "Medical and HealthCare (Must own MacBook)"
   },
@@ -11648,10 +11648,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-10T19:13:13Z",
-     9050
-    ],
-    [
      "2026-12-10T21:56:44Z",
      9053
     ],
@@ -11726,10 +11722,14 @@
     [
      "2026-12-12T00:43:23Z",
      9139
+    ],
+    [
+     "2026-12-12T02:34:29Z",
+     9147
     ]
    ],
-   "slots": 9139,
-   "slots_before": 9124,
+   "slots": 9147,
+   "slots_before": 9139,
    "title": "Alignment & Enterprise SaaS Operations (Must own MacBook)"
   },
   "list_AAABofcbjzd6DwS3GRRA0bcA": {
@@ -11748,10 +11748,6 @@
    "rate_min": 40.0,
    "reopen_count": 1,
    "slot_hist": [
-    [
-     "2026-12-10T19:13:13Z",
-     3608
-    ],
     [
      "2026-12-10T20:39:16Z",
      3607
@@ -11827,9 +11823,13 @@
     [
      "2026-12-11T23:45:13Z",
      3518
+    ],
+    [
+     "2026-12-12T02:34:29Z",
+     3517
     ]
    ],
-   "slots": 3518,
+   "slots": 3517,
    "slots_before": 3606,
    "title": "Cybersecurity & Reverse Engineering (Must own MacBook)"
   },
@@ -11939,10 +11939,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-09T20:59:18Z",
-     1636
-    ],
-    [
      "2026-12-09T22:04:30Z",
      1641
     ],
@@ -12017,9 +12013,13 @@
     [
      "2026-12-11T22:45:24Z",
      1650
+    ],
+    [
+     "2026-12-12T02:34:29Z",
+     1652
     ]
    ],
-   "slots": 1650,
+   "slots": 1652,
    "slots_before": 1670,
    "title": "Legal & Compliance (Must own MacBook)"
   },
@@ -12039,10 +12039,6 @@
    "rate_min": 40.0,
    "reopen_count": 0,
    "slot_hist": [
-    [
-     "2026-12-10T19:13:13Z",
-     8576
-    ],
     [
      "2026-12-10T20:39:16Z",
      8585
@@ -12118,10 +12114,14 @@
     [
      "2026-12-12T00:43:23Z",
      8775
+    ],
+    [
+     "2026-12-12T02:34:29Z",
+     8785
     ]
    ],
-   "slots": 8775,
-   "slots_before": 8769,
+   "slots": 8785,
+   "slots_before": 8775,
    "title": "Software Engineering (Brownfield Repos, CI/CD, Cloud & Infra) (Must own MacBook)"
   },
   "list_AAABofciengQ5SgzKihAqqm3": {
@@ -12140,10 +12140,6 @@
    "rate_min": 40.0,
    "reopen_count": 0,
    "slot_hist": [
-    [
-     "2026-12-10T00:23:29Z",
-     861
-    ],
     [
      "2026-12-10T02:17:09Z",
      868
@@ -12219,9 +12215,13 @@
     [
      "2026-12-11T23:45:13Z",
      913
+    ],
+    [
+     "2026-12-12T02:34:29Z",
+     912
     ]
    ],
-   "slots": 913,
+   "slots": 912,
    "slots_before": 915,
    "title": "Hardware Design (Mechanical CAD, CAE, BIM & PCB) (Must own MacBook)"
   },
@@ -12343,10 +12343,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-05T11:29:15Z",
-     201
-    ],
-    [
      "2026-12-05T13:37:06Z",
      200
     ],
@@ -12421,9 +12417,13 @@
     [
      "2026-12-11T14:57:37Z",
      115
+    ],
+    [
+     "2026-12-12T02:34:29Z",
+     113
     ]
    ],
-   "slots": 115,
+   "slots": 113,
    "title": "Higher Education Experts"
   },
   "list_AAABog7vaaMr5nj4ulxCxpG4": {
@@ -12967,15 +12967,15 @@
    "title": "Outlook Expert — Services"
   },
   "list_AAABojh7iiMgQQCwbapKGoaF": {
-   "active": true,
+   "active": false,
    "category": null,
-   "closed_at": null,
+   "closed_at": "2026-12-12T02:34:29Z",
    "commitment": "hourly",
    "first_seen": "2026-12-04T17:23:28Z",
    "id": "list_AAABojh7iiMgQQCwbapKGoaF",
    "location": "Remote",
    "low_alerted": true,
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-12-02T20:39:10",
    "rate_freq": "hourly",
    "rate_max": 50.0,
@@ -13826,6 +13826,23 @@
    "reopen_count": 0,
    "slots": 18,
    "title": "Clinician (Internal Medicine / Family Medicine)"
+  },
+  "list_AAABomgRF59flVqLTIFJi5oc": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "task-based",
+   "first_seen": "2026-12-12T02:34:29Z",
+   "id": "list_AAABomgRF59flVqLTIFJi5oc",
+   "location": "United States",
+   "misses": 0,
+   "posted": "2026-12-12T02:24:40",
+   "rate_freq": "one-time",
+   "rate_max": 20.0,
+   "rate_min": 20.0,
+   "reopen_count": 0,
+   "slots": 380,
+   "title": "Parrhasius – Creative Professionals Survey"
   }
  }
 }
