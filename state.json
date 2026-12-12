@@ -1499,14 +1499,14 @@
    "title": "Investment Banking & M&A - Finance Domain Expert"
   },
   "list_AAABn_hJu3e9hgqimAtByK05": {
-   "active": true,
+   "active": false,
    "category": "Software Engineering",
-   "closed_at": null,
+   "closed_at": "2026-12-12T09:58:41Z",
    "commitment": "task-based",
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABn_hJu3e9hgqimAtByK05",
    "location": "Remote",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-08-12T23:23:30",
    "rate_freq": "per-task",
    "rate_max": 500.0,
@@ -5554,10 +5554,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-11T05:15:28Z",
-     4790
-    ],
-    [
      "2026-12-11T06:52:23Z",
      4785
     ],
@@ -5632,9 +5628,13 @@
     [
      "2026-12-12T08:37:21Z",
      4740
+    ],
+    [
+     "2026-12-12T09:58:41Z",
+     4721
     ]
    ],
-   "slots": 4740,
+   "slots": 4721,
    "slots_before": 4745,
    "title": "Retail Trader"
   },
@@ -7749,14 +7749,14 @@
    "title": "Loan Underwriter / Loan Officer — Paid Research Survey (US)"
   },
   "list_AAABoaeNrWp59rmBuyZIepKI": {
-   "active": true,
+   "active": false,
    "category": "Business Operations",
-   "closed_at": null,
+   "closed_at": "2026-12-12T09:58:41Z",
    "commitment": "hourly",
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoaeNrWp59rmBuyZIepKI",
    "location": "Remote (US)",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-04T17:14:02",
    "rate_freq": "hourly",
    "rate_max": 65.0,
@@ -10660,10 +10660,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-10T20:39:16Z",
-     96
-    ],
-    [
      "2026-12-10T21:56:44Z",
      94
     ],
@@ -10738,9 +10734,13 @@
     [
      "2026-12-12T08:37:21Z",
      42
+    ],
+    [
+     "2026-12-12T09:58:41Z",
+     41
     ]
    ],
-   "slots": 42,
+   "slots": 41,
    "slots_before": 97,
    "title": "Game Dev, NFT/AR/VR & Game Art (Must own MacBook)"
   },
@@ -11759,10 +11759,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-11T01:58:21Z",
-     3601
-    ],
-    [
      "2026-12-11T03:31:00Z",
      3586
     ],
@@ -11837,9 +11833,13 @@
     [
      "2026-12-12T08:37:21Z",
      3512
+    ],
+    [
+     "2026-12-12T09:58:41Z",
+     3511
     ]
    ],
-   "slots": 3512,
+   "slots": 3511,
    "slots_before": 3606,
    "title": "Cybersecurity & Reverse Engineering (Must own MacBook)"
   },
@@ -12256,10 +12256,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-10T14:42:15Z",
-     553
-    ],
-    [
      "2026-12-10T16:20:54Z",
      554
     ],
@@ -12334,9 +12330,13 @@
     [
      "2026-12-12T08:37:21Z",
      519
+    ],
+    [
+     "2026-12-12T09:58:41Z",
+     517
     ]
    ],
-   "slots": 519,
+   "slots": 517,
    "slots_before": 565,
    "title": "Architecture, Landscape & Interior / Trade Show Design (Must own MacBook)"
   },
@@ -13146,15 +13146,15 @@
    "title": "Domain Professional – Product Evaluation Panel"
   },
   "list_AAABojhWMEiZElrt4-lAIqvV": {
-   "active": true,
+   "active": false,
    "category": null,
-   "closed_at": null,
+   "closed_at": "2026-12-12T09:58:41Z",
    "commitment": "hourly",
    "first_seen": "2026-12-04T17:23:28Z",
    "id": "list_AAABojhWMEiZElrt4-lAIqvV",
    "location": "Remote",
    "low_alerted": true,
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-12-02T19:58:22",
    "rate_freq": "hourly",
    "rate_max": 150.0,
