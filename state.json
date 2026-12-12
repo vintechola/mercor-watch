@@ -5554,10 +5554,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-11T08:48:36Z",
-     4784
-    ],
-    [
      "2026-12-11T10:26:54Z",
      4780
     ],
@@ -5632,9 +5628,13 @@
     [
      "2026-12-12T10:57:08Z",
      4731
+    ],
+    [
+     "2026-12-12T11:58:24Z",
+     4725
     ]
    ],
-   "slots": 4731,
+   "slots": 4725,
    "slots_before": 4721,
    "title": "Retail Trader"
   },
@@ -11662,10 +11662,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-11T03:31:00Z",
-     9078
-    ],
-    [
      "2026-12-11T06:52:23Z",
      9081
     ],
@@ -11740,9 +11736,13 @@
     [
      "2026-12-12T10:57:08Z",
      9681
+    ],
+    [
+     "2026-12-12T11:58:24Z",
+     9682
     ]
    ],
-   "slots": 9681,
+   "slots": 9682,
    "slots_before": 9146,
    "title": "Alignment & Enterprise SaaS Operations (Must own MacBook)"
   },
@@ -12264,10 +12264,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-10T17:59:03Z",
-     552
-    ],
-    [
      "2026-12-10T19:13:13Z",
      551
     ],
@@ -12342,9 +12338,13 @@
     [
      "2026-12-12T10:57:08Z",
      539
+    ],
+    [
+     "2026-12-12T11:58:24Z",
+     538
     ]
    ],
-   "slots": 539,
+   "slots": 538,
    "slots_before": 517,
    "title": "Architecture, Landscape & Interior / Trade Show Design (Must own MacBook)"
   },
