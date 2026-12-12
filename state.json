@@ -5554,10 +5554,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-11T10:26:54Z",
-     4780
-    ],
-    [
      "2026-12-11T11:55:34Z",
      4793
     ],
@@ -5632,10 +5628,14 @@
     [
      "2026-12-12T11:58:24Z",
      4725
+    ],
+    [
+     "2026-12-12T13:00:01Z",
+     4732
     ]
    ],
-   "slots": 4725,
-   "slots_before": 4721,
+   "slots": 4732,
+   "slots_before": 4725,
    "title": "Retail Trader"
   },
   "list_AAABoWtv330pzH8496dGyKTt": {
@@ -11662,10 +11662,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-11T06:52:23Z",
-     9081
-    ],
-    [
      "2026-12-11T08:48:36Z",
      9089
     ],
@@ -11740,9 +11736,13 @@
     [
      "2026-12-12T11:58:24Z",
      9682
+    ],
+    [
+     "2026-12-12T13:00:01Z",
+     9681
     ]
    ],
-   "slots": 9682,
+   "slots": 9681,
    "slots_before": 9146,
    "title": "Alignment & Enterprise SaaS Operations (Must own MacBook)"
   },
@@ -11762,10 +11762,6 @@
    "rate_min": 40.0,
    "reopen_count": 1,
    "slot_hist": [
-    [
-     "2026-12-11T05:15:28Z",
-     3583
-    ],
     [
      "2026-12-11T06:52:23Z",
      3577
@@ -11841,9 +11837,13 @@
     [
      "2026-12-12T10:57:08Z",
      3536
+    ],
+    [
+     "2026-12-12T13:00:01Z",
+     3535
     ]
    ],
-   "slots": 3536,
+   "slots": 3535,
    "slots_before": 3511,
    "title": "Cybersecurity & Reverse Engineering (Must own MacBook)"
   },
@@ -12062,10 +12062,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-11T00:12:45Z",
-     8611
-    ],
-    [
      "2026-12-11T01:58:21Z",
      8627
     ],
@@ -12140,9 +12136,13 @@
     [
      "2026-12-12T10:57:08Z",
      9623
+    ],
+    [
+     "2026-12-12T13:00:01Z",
+     9624
     ]
    ],
-   "slots": 9623,
+   "slots": 9624,
    "slots_before": 8793,
    "title": "Software Engineering (Brownfield Repos, CI/CD, Cloud & Infra) (Must own MacBook)"
   },
